@@ -24,7 +24,6 @@
       crossorigin /><link rel="stylesheet" href="/assets/site.css" /><link
       rel="stylesheet"
       href="/assets/atividades.css" /><script src="/assets/site.js" defer></script
-    ><script src="/assets/quiz.js" defer></script
   ></head>
   <body class="show" id="inicio"
     ><a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -106,20 +105,15 @@
           ><div class="pitch"
             ><p>Pegadinhas, humor e conhecimento em uma disputa entre equipes.</p
             ><div class="actions"
-              ><button class="btn primary" id="open" type="button"
-                ><svg
-                  aria-hidden="true"
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path fill="currentColor" d="M6 4v16l14-8z" />
-                </svg>
-                Jogar agora</button
+              ><a
+                class="btn primary launch"
+                href="https://show-do-burrao.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Jogar agora (abre em nova aba)"
+                ><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M5 4v16a1 1 0 0 0 1.5.86l14-8a1 1 0 0 0 0-1.72l-14-8A1 1 0 0 0 5 4Z" /></svg
+                >Jogar agora</a
               ><a class="btn secondary" href="#como-jogar"
                 ><svg
                   aria-hidden="true"
@@ -169,7 +163,7 @@
             >
               <rect x="9" y="3" width="12" height="16" rx="2" transform="rotate(10 15 11)" />
               <path d="m6 5-3 1q-1 .3-1 2l2 12q.3 2 2 1l5-1" /></svg
-            >12 perguntas</span
+            >81 perguntas</span
           ><span
             ><svg
               aria-hidden="true"
@@ -183,30 +177,32 @@
             >
               <rect x="2" y="4" width="20" height="13" rx="2" />
               <path d="M12 17v4m-4 0h8" /></svg
-            >Para projetar</span
+            >Duas telas</span
           ></div
         ></div
       >
       <section class="how" id="como-jogar"
         ><div class="wrap"
           ><h2>Como jogar</h2
-          ><div class="steps">
-            <article
+          ><div class="steps"
+            ><article
               ><h3><b>1</b>Forme as equipes</h3
               ><p
-                >Reúna de duas a cinco equipes. Escolha quantas rodadas vão jogar e combine um tempo para
-                conversar.</p
+                >Reúna de duas a cinco equipes. Escolha os avatares, o tempo, as categorias e o número de
+                rodadas.</p
               ></article
-            >
-            <article
-              ><h3><b>2</b>Discuta as pistas</h3
+            ><article
+              ><h3><b>2</b>Prepare a projeção</h3
               ><p
-                >Leia em voz alta. A equipe da vez debate as quatro alternativas e escolhe uma resposta.</p
+                >No computador do apresentador, abra a tela dos jogadores e mova essa janela para o
+                projetor.</p
               ></article
-            >
-            <article
-              ><h3><b>3</b>Confira a resposta</h3
-              ><p>Cada acerto vale um ponto. Leia a explicação com a turma antes de passar a vez.</p></article
+            ><article
+              ><h3><b>3</b>Conduza o quiz</h3
+              ><p
+                >Leia a pergunta, ouça a equipe e marque a alternativa escolhida. Confira a explicação e o
+                placar antes de passar a vez.</p
+              ></article
             ></div
           ></div
         ></section
@@ -245,22 +241,6 @@
             stroke-linejoin="round"
           >
             <path d="M4 12h16m-7-7 7 7-7 7" /></svg></a></div
-      ><dialog id="playbox" aria-labelledby="game-name"
-        ><div class="dialog-top"
-          ><strong id="game-name">Show do Burrão</strong
-          ><button class="close" type="button" aria-label="Fechar jogo"
-            ><svg
-              aria-hidden="true"
-              class="ico"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="m5 5 14 14M5 19 19 5" /></svg></button></div
-        ><div id="round" aria-live="polite"></div></dialog
     ></main>
     <footer id="contato"
       ><div class="wrap footer-inner"

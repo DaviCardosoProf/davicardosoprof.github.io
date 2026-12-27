@@ -26,7 +26,6 @@
       crossorigin /><link rel="stylesheet" href="/assets/site.css" /><link
       rel="stylesheet"
       href="/assets/atividades.css" /><script src="/assets/site.js" defer></script
-    ><script src="/assets/vida.js" defer></script
   ></head>
   <body class="life" id="inicio"
     ><a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -66,7 +65,7 @@
           >
             <path d="m5 5 14 14M5 19 19 5" /></svg></button
         ><nav id="nav" aria-label="Navegação principal"
-          ><a href="#inicio" aria-current="page">Início</a><a href="#simulacao">Simulação</a
+          ><a href="#inicio" aria-current="page">Início</a><a href="#padroes">Padrões</a
           ><a href="#regras">Regras</a
           ><a class="nav-cta" href="/"
             >Portfólio<svg
@@ -86,120 +85,47 @@
         ><div class="title-block"
           ><div class="kicker">Autômato celular</div><h1>Jogo da<strong>Vida.</strong></h1
           ><p>Desenhe células e descubra como regras simples criam padrões complexos.</p></div
-        ><div class="demo" id="simulacao"
-          ><canvas
-            id="board"
-            width="900"
-            height="660"
-            tabindex="0"
-            aria-label="Grade de células. Use as setas para mover o cursor e espaço para mudar uma célula."
-          ></canvas
-          ><div class="controls"
-            ><button type="button" aria-label="Reiniciar padrão" title="Reiniciar padrão" id="reset"
-              ><svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M3 10a9 9 0 1 1 2 8M3 4v6h6" /></svg></button
-            ><button type="button" aria-label="Voltar uma geração" title="Voltar uma geração" id="prev"
-              ><svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path fill="currentColor" d="M20 5v14L9 12z" />
-                <path d="M5 5v14" /></svg></button
-            ><button type="button" aria-label="Iniciar simulação" title="Iniciar simulação" id="play"
-              ><svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path fill="currentColor" d="M6 4v16l14-8z" /></svg
-              ><svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path stroke-width="4" d="M8 5v14m8-14v14" /></svg></button
-            ><button type="button" aria-label="Avançar uma geração" title="Avançar uma geração" id="next"
-              ><svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path fill="currentColor" d="M4 5v14l11-7z" />
-                <path d="M19 5v14" /></svg></button
-            ><span id="generation">Geração 0</span
-            ><input
-              type="range"
-              aria-label="Gerações por segundo"
-              title="Velocidade"
-              min="1"
-              max="12"
-              value="4" /></div></div
+        ><div class="life-art" aria-hidden="true"
+          ><canvas class="life-preview" width="1020" height="780"></canvas></div
         ><div class="actions"
-          ><button class="btn primary" id="start"
-            ><svg
-              aria-hidden="true"
-              class="ico"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path fill="currentColor" d="M6 4v16l14-8z" /></svg
-            ><svg
-              aria-hidden="true"
-              class="ico"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path stroke-width="4" d="M8 5v14m8-14v14" /></svg
-            ><span>Iniciar simulação</span></button
+          ><a
+            class="btn primary launch"
+            href="https://jogo-da-vida-inky.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Abrir simulador (abre em nova aba)"
+            ><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M5 4v16a1 1 0 0 0 1.5.86l14-8a1 1 0 0 0 0-1.72l-14-8A1 1 0 0 0 5 4Z" /></svg
+            >Abrir simulador</a
           ><a class="btn secondary" href="#regras">Ver regras</a></div
         ></section
       >
-      <section class="patterns"
+      <section class="patterns" id="padroes"
         ><div class="wrap"
           ><h2>Padrões para explorar</h2
-          ><div class="pills"
-            ><button data-preset="0" type="button">Planador</button
-            ><button data-preset="1" type="button">Pulsar</button
-            ><button data-preset="2" type="button">Pisca-pisca</button
-            ><button data-preset="3" type="button">Limpar</button></div
+          ><ul
+            ><li
+              ><svg aria-hidden="true" viewBox="0 0 48 48" fill="currentColor">
+                <rect width="10" height="10" rx="1" x="19" y="7" />
+                <rect width="10" height="10" rx="1" x="31" y="19" />
+                <rect width="10" height="10" rx="1" x="7" y="31" />
+                <rect width="10" height="10" rx="1" x="19" y="31" />
+                <rect width="10" height="10" rx="1" x="31" y="31" /></svg
+              ><div><strong>Planador</strong><span>Desloca-se na diagonal.</span></div></li
+            ><li
+              ><svg aria-hidden="true" viewBox="0 0 48 48" fill="currentColor">
+                <rect width="10" height="10" rx="1" x="13" y="13" />
+                <rect width="10" height="10" rx="1" x="25" y="13" />
+                <rect width="10" height="10" rx="1" x="13" y="25" />
+                <rect width="10" height="10" rx="1" x="25" y="25" /></svg
+              ><div><strong>Bloco</strong><span>Permanece estável.</span></div></li
+            ><li
+              ><svg aria-hidden="true" viewBox="0 0 48 48" fill="currentColor">
+                <rect width="10" height="10" rx="1" x="7" y="19" />
+                <rect width="10" height="10" rx="1" x="19" y="19" />
+                <rect width="10" height="10" rx="1" x="31" y="19" /></svg
+              ><div><strong>Pisca-pisca</strong><span>Alterna entre duas posições.</span></div></li
+            ></ul
           ></div
         ></section
       >
@@ -208,7 +134,7 @@
           ><h2>Regras do Jogo da Vida</h2
           ><p
             >Na grade de John Conway, cada célula tem oito vizinhas. A cada geração, todas as células mudam ao
-            mesmo tempo. Aqui, as bordas opostas se conectam.</p
+            mesmo tempo. É a configuração inicial que determina como o padrão evolui.</p
           ><div class="steps">
             <article
               ><h3><b>1</b>Nascimento</h3
@@ -229,8 +155,8 @@
         ><div
           ><h2>Uma previsão antes de começar</h2
           ><p
-            >Escolha o pisca-pisca. Desenhe no papel o que você espera ver na próxima geração e avance uma vez
-            para conferir. Toque na grade para ativar ou apagar células.</p
+            >No simulador, desenhe três células vivas em linha. Antes de avançar uma geração, peça à turma que
+            desenhe a próxima configuração e explique a previsão.</p
           ></div
         ><a class="btn primary" href="/materiais/#jogo-da-vida"
           >Folha de atividade

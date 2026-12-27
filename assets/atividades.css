@@ -317,202 +317,61 @@ body.life {
 .life-hero .btn {
   padding-inline: 1em;
 }
-.demo {
+.life-art {
   grid-area: 1/2/-1;
   align-self: center;
+  mask-image: radial-gradient(ellipse closest-side, #000 82%, transparent 128%);
 }
-#board {
+.life-art canvas {
   width: 100%;
-  cursor: crosshair;
   display: block;
-  touch-action: none;
-}
-.controls {
-  display: flex;
-  align-items: center;
-  justify-content: space-evenly;
-  width: 96%;
-  margin: 14px auto 0;
-  border-radius: 18px;
-  border: 1px solid #8ec0af;
-  padding: 8px 12px;
-  gap: 4px;
-}
-.controls button,
-.close {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-size: 21px;
-}
-#play,
-.controls button:hover,
-.close:hover {
-  background: var(--accent);
-  color: var(--on);
-}
-.life:not(.running) :is(#play, #start) svg + svg,
-.running :is(#play, #start) svg:first-child {
-  display: none;
-}
-#generation {
-  color: var(--accent);
-  font-variant-numeric: tabular-nums;
-  min-width: 7em;
-  text-align: center;
-  border-inline: 1px solid var(--line);
-  padding-inline: 6px;
-}
-.controls input {
-  width: 26%;
-  accent-color: var(--accent);
-  cursor: pointer;
 }
 .patterns {
   border-block: 1px solid var(--line);
 }
 .patterns .wrap {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(200px, 1fr) 2.8fr;
   align-items: center;
-  gap: 24px;
-  padding-block: 38px;
-}
-.patterns button {
-  border: 1px solid var(--accent);
-  border-radius: 10px;
-  padding-inline: 24px;
+  gap: 30px;
+  padding-block: 34px;
 }
 .patterns h2 {
-  font-size: clamp(25px, 2.6vw, 38px);
+  font-size: clamp(25px, 2.45vw, 36px);
 }
-dialog {
-  width: min(92%, 840px);
-  max-height: 92dvh;
+.patterns ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
   padding: 0;
-  background: var(--paper);
-  color: var(--ink);
-  border-radius: 24px;
-  border: 1px solid var(--line);
-  box-shadow: 0 32px 92px #0006;
-  overscroll-behavior: contain;
+  margin: 0;
+  list-style: none;
 }
-dialog::backdrop {
-  background: #000b;
-  backdrop-filter: blur(7px);
-}
-body:has(dialog[open]) {
-  overflow: hidden;
-}
-.dialog-top,
-.scorebar,
-.options,
-.choices,
-.result,
-.tasks {
+.patterns li {
   display: flex;
   align-items: center;
-  gap: 14px;
-}
-.dialog-top {
-  justify-content: space-between;
-  padding: 12px 5%;
-  border-bottom: 1px solid var(--line);
-  font-size: 20px;
-}
-#round {
-  padding: 5%;
-}
-#round h2 {
-  font-size: clamp(28px, 2.8vw, 42px);
-  line-height: 1.15;
-  letter-spacing: -0.025em;
-}
-#round p {
-  margin-block: 14px;
-}
-#round .btn {
-  margin-top: 16px;
-}
-.options {
-  align-items: stretch;
-  flex-wrap: wrap;
-  margin-top: 24px;
-}
-.options label {
-  flex: 1 0 118px;
-  display: grid;
-  gap: 6px;
-  font-weight: 640;
-}
-.options select,
-.choices button,
-.tasks div,
-.result {
-  padding: 14px;
-  border-radius: 12px;
-  border: 1px solid var(--line);
-  background: var(--tint);
-  color: var(--ink);
-}
-.scorebar {
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 22px;
-  font-size: 16px;
-}
-.scorebar span {
-  border: 1px solid var(--line);
-  border-radius: 9px;
-  padding: 7px 10px;
-}
-.scorebar .active {
-  background: var(--accent);
-  color: var(--on);
-}
-.choices,
-.tasks {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
   gap: 12px;
-  margin-top: 22px;
 }
-.choices button {
-  text-align: left;
-  font-weight: 570;
+.patterns li svg {
+  color: var(--accent);
+  width: 48px;
+  flex-shrink: 0;
+}
+.patterns li strong {
+  display: block;
   font-size: 21px;
 }
-.choices button:hover:not(:disabled) {
-  border-color: var(--accent);
+.patterns li span {
+  display: block;
+  font-size: 16px;
+  line-height: 1.3;
+  color: var(--sub);
 }
-.choices button:disabled {
-  opacity: 0.7;
+.launch .ico {
+  width: 1em;
+  height: 1em;
 }
-.choices .right:disabled {
-  background: #94ffc4;
-  color: #002a17;
-  opacity: 1;
-}
-.choices .wrong:disabled {
-  background: #ffd4d6;
-  color: #50191b;
-  opacity: 1;
-}
-.tasks div {
-  text-align: center;
-  font-size: clamp(24px, 3vw, 36px);
-  font-weight: 650;
-}
-.tasks b,
-.clock {
-  color: var(--accent);
-  font-variant-numeric: tabular-nums;
-}
-#round .actions {
-  margin-top: 4px;
-}
+
 @media (max-width: 1000px) and (min-width: 721px) {
   .game-hero .btn,
   .life-hero .btn {
@@ -530,16 +389,8 @@ body:has(dialog[open]) {
   .steps h3 {
     font-size: 20px;
   }
-  .patterns .pills {
-    justify-content: flex-end;
-  }
-  .controls {
-    width: 100%;
-    padding-inline: 6px;
-  }
-  .controls button {
-    width: 38px;
-    height: 38px;
+  .patterns .wrap {
+    grid-template-columns: 1fr;
   }
 }
 @media (max-width: 720px) {
@@ -650,75 +501,20 @@ body:has(dialog[open]) {
     font-size: clamp(20px, 5.45vw, 26px);
     max-width: 20em;
   }
-  .demo {
-    margin-top: 15px;
+  .life-art {
+    margin-top: 18px;
     width: 100%;
   }
-  .controls {
-    width: 100%;
-    padding: 6px 3px;
-    gap: 1px;
-    margin: 8px 0 0;
-    border-radius: 14px;
+  .patterns .wrap,
+  .patterns ul {
+    grid-template-columns: 1fr;
+    gap: 18px;
   }
-  .controls button {
-    height: 36px;
-    width: 36px;
-    font-size: 17px;
-  }
-  .controls input {
-    width: 20%;
-  }
-  #generation {
-    font-size: 14px;
-    min-width: 6em;
-    padding: 0;
-  }
-  .patterns .wrap {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 25px 0;
-  }
-  .patterns .pills {
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-  }
-  .patterns button {
-    padding: 8px 5px;
+  .patterns li {
+    gap: 16px;
   }
   :is(.show, .math, .life) .logo {
     font-size: 21px;
     gap: 0.5em;
   }
-  .dialog-top {
-    font-size: 17px;
-  }
-  .choices {
-    grid-template-columns: 1fr;
-    gap: 8px;
-  }
-  .choices button {
-    font-size: 18px;
-    padding: 10px 14px;
-  }
-  .tasks div {
-    padding: 14px 7px;
-  }
-  #round h2 {
-    font-size: 25px;
-  }
-  #round p {
-    font-size: 17px;
-  }
-}
-
-#restart {
-  display: block;
-  font-size: 16px;
-  color: var(--sub);
-  margin-top: 18px;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  min-height: 32px;
 }

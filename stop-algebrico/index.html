@@ -26,7 +26,6 @@
       crossorigin /><link rel="stylesheet" href="/assets/site.css" /><link
       rel="stylesheet"
       href="/assets/atividades.css" /><script src="/assets/site.js" defer></script
-    ><script src="/assets/stop.js" defer></script
   ></head>
   <body class="stop" id="inicio"
     ><a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -94,20 +93,15 @@
           ><div class="pitch"
             ><p>Sorteie os valores, resolva as expressões e seja o primeiro a gritar STOP!</p
             ><div class="actions"
-              ><button class="btn primary" id="open" type="button"
-                ><svg
-                  aria-hidden="true"
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path fill="currentColor" d="M6 4v16l14-8z" />
-                </svg>
-                Jogar agora</button
+              ><a
+                class="btn primary launch"
+                href="https://stop-algebrico.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Jogar agora (abre em nova aba)"
+                ><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M5 4v16a1 1 0 0 0 1.5.86l14-8a1 1 0 0 0 0-1.72l-14-8A1 1 0 0 0 5 4Z" /></svg
+                >Jogar agora</a
               ><a class="btn secondary" href="#como-jogar"
                 ><svg
                   aria-hidden="true"
@@ -130,26 +124,24 @@
       <section class="how" id="como-jogar"
         ><div class="wrap"
           ><h2>Como jogar</h2
-          ><div class="steps">
-            <article
-              ><h3><b>1</b>Sorteie os valores</h3
+          ><div class="steps"
+            ><article
+              ><h3><b>1</b>Prepare a rodada</h3
               ><p
-                >Escolha uma ou duas variáveis. Quando o cronômetro começar, cada equipe anota os valores
-                sorteados.</p
+                >Cadastre os grupos e escolha as variáveis, o nível de dificuldade, o tempo e até seis
+                expressões por rodada.</p
               ></article
-            >
-            <article
+            ><article
               ><h3><b>2</b>Calcule em equipe</h3
               ><p
-                >Substitua cada letra pelo valor sorteado e registre o resultado de todas as expressões no
-                papel.</p
+                >Com os valores sorteados, cada grupo substitui as letras pelos números e registra os
+                resultados no papel.</p
               ></article
-            >
-            <article
+            ><article
               ><h3><b>3</b>Grite STOP!</h3
               ><p
-                >A primeira equipe a terminar para o relógio. Revele o gabarito e marque no papel um ponto por
-                resposta correta.</p
+                >Quando um grupo terminar, pare o cronômetro. Confira o gabarito com a turma e atribua os
+                pontos no jogo.</p
               ></article
             ></div
           ></div
@@ -175,22 +167,6 @@
             stroke-linejoin="round"
           >
             <path d="M5 19 19 5M5 5h14v14" /></svg></a></section
-      ><dialog id="playbox" aria-labelledby="game-name"
-        ><div class="dialog-top"
-          ><strong id="game-name">Stop Algébrico</strong
-          ><button class="close" type="button" aria-label="Fechar jogo"
-            ><svg
-              aria-hidden="true"
-              class="ico"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="m5 5 14 14M5 19 19 5" /></svg></button></div
-        ><div id="round" aria-live="polite"></div></dialog
     ></main>
     <footer id="contato"
       ><div class="wrap footer-inner"

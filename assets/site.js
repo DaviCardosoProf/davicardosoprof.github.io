@@ -71,14 +71,6 @@ all(".print").forEach(
     }),
 );
 window.addEventListener("afterprint", () => document.body.classList.remove("chosen"));
-const modal = select("#playbox");
-if (modal) {
-  select(".close").onclick = () => modal.close();
-  select("#open").onclick = () => {
-    if (!select("#round").children.length) setup();
-    modal.showModal();
-  };
-}
 function constellation(x, y) {
   let a = Math.min(Math.abs(x), Math.abs(y)),
     b = Math.max(Math.abs(x), Math.abs(y));
@@ -103,13 +95,19 @@ function constellation(x, y) {
 all(".life-preview").forEach((canvas) => {
   const ctx = canvas.getContext("2d");
   ctx.fillStyle = "#001a17";
-  ctx.fillRect(0, 0, 710, 420);
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  const unit = canvas.width / (canvas.width === 710 ? 60 : 51);
   for (let i = -30; i <= 30; i++)
     for (let j = -18; j <= 18; j++) {
       const alive = constellation(i, j);
       ctx.shadowColor = "#06ffa6";
       ctx.shadowBlur = alive ? 14 : 0;
       ctx.fillStyle = alive ? ((i + j) % 3 === 0 ? "#bcffd5" : "#34f89b") : "#00241f";
-      ctx.fillRect(350 + i * 12, 204 + j * 12, 11, 11);
+      ctx.fillRect(
+        canvas.width / 2 + (i - 0.5) * unit,
+        canvas.height / 2 + (j - 0.5) * unit,
+        unit - 1,
+        unit - 1,
+      );
     }
 });

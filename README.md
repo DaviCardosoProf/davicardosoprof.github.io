@@ -2,7 +2,7 @@
 
 [Portfólio](https://davicardosoprof.github.io/) · [Projetos](https://davicardosoprof.github.io/projetos/) · [Materiais para impressão](https://davicardosoprof.github.io/materiais/)
 
-Crio jogos e simulações para explorar problemas de matemática em sala de aula. Todas as atividades desta versão funcionam no navegador, sem cadastro.
+Crio jogos e simulações para explorar problemas de matemática em sala de aula. O GitHub Pages reúne as apresentações, as orientações de aula e as folhas para impressão. Cada botão de acesso abre o aplicativo completo na Vercel em uma nova aba.
 
 | Projeto | O que fazer em aula |
 | --- | --- |
@@ -23,7 +23,7 @@ Abra [localhost na porta 8000](http://127.0.0.1:8000/). Os caminhos partem da ra
 
 ## Manutenção
 
-Cada página tem seu próprio `index.html`. O menu, a busca e a impressão usam `assets/site.js`. As atividades estão em `assets/quiz.js`, `assets/stop.js` e `assets/vida.js`. As partidas duram até o recarregamento da página. Não são enviadas respostas ao servidor.
+Cada página tem seu próprio `index.html`. O menu, a busca e a impressão usam `assets/site.js`. Os links de produção ficam nos elementos HTML com a classe `launch` das páginas de apresentação. O portfólio não depende de credenciais de banco de dados.
 
 As fontes Outfit e Montserrat são distribuídas com suas licenças na pasta `assets/fonts`.
 
