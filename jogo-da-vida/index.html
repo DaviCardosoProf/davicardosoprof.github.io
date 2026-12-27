@@ -14,6 +14,11 @@
       property="og:description"
       content="Desenhe células e descubra como regras simples criam padrões complexos no autômato celular de Conway."
     />
+    <meta property="og:image" content="https://davicardosoprof.github.io/assets/img/capa-life.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Jogo da Vida. Um pulsar verde em uma grade escura." />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
@@ -213,16 +218,69 @@
       </section>
       <section class="j-guide" id="professores">
         <div class="wrap j-lesson">
-          <picture>
-            <source media="(max-width:600px)" width="390" height="844" srcset="/assets/img/vida-mobile.png" />
-            <img
-              width="1366"
-              height="768"
-              loading="lazy"
-              src="/assets/img/vida-home.png"
-              alt="Pulsar com 48 células na grade do simulador, pausado na geração zero"
-            />
-          </picture>
+          <figure class="screens">
+            <div role="group" aria-label="Telas da aplicação" hidden>
+              <button
+                type="button"
+                data-wide="vida-home"
+                data-slim="vida-mobile"
+                data-description="O padrão Pulsar em pausa, com 48 células vivas."
+                aria-pressed="true"
+              >
+                Simulação</button
+              ><button
+                type="button"
+                data-wide="vida-patterns"
+                data-slim="vida-patterns-mob"
+                data-description="Biblioteca com prévias do Planador, do Bloco e de outros padrões."
+                aria-pressed="false"
+              >
+                Padrões</button
+              ><button
+                type="button"
+                data-wide="vida-task"
+                data-slim="vida-task-mob"
+                data-description="Desafio de prever se a casa destacada ganhará vida."
+                aria-pressed="false"
+              >
+                Desafios
+              </button>
+            </div>
+            <a class="enlarge" href="/assets/img/vida-home.png" aria-label="Ampliar captura de tela">
+              <picture
+                ><source
+                  media="(max-width:600px)"
+                  width="390"
+                  height="844"
+                  srcset="/assets/img/vida-mobile.png"
+                />
+                <img
+                  width="1366"
+                  height="768"
+                  loading="lazy"
+                  src="/assets/img/vida-home.png"
+                  alt="O padrão Pulsar em pausa, com 48 células vivas."
+                />
+              </picture>
+              <span aria-hidden="true"
+                ><svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
+            ></a>
+            <figcaption aria-live="polite">O padrão Pulsar em pausa, com 48 células vivas.</figcaption>
+            <dialog aria-label="Tela ampliada">
+              <button type="button" aria-label="Fechar ampliação">
+                Fechar <span aria-hidden="true">×</span>
+              </button>
+            </dialog>
+          </figure>
           <div>
             <div class="kicker">7º ano · Robótica</div>
             <h2 id="regras">O que fez a célula nascer?</h2>

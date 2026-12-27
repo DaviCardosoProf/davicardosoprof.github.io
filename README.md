@@ -1,15 +1,12 @@
-# Davi Cardoso · Matemática e Robótica
+[![Davi Cardoso · Matemática e Robótica](assets/img/perfil.png)](https://davicardosoprof.github.io/)
 
-[Portfólio](https://davicardosoprof.github.io/) · [Projetos](https://davicardosoprof.github.io/projetos/) · [Materiais para impressão](https://davicardosoprof.github.io/materiais/)
+[Portfólio](https://davicardosoprof.github.io/) · [Currículo](https://davicardosoprof.github.io/sobre/#curriculo) · [Projetos](https://davicardosoprof.github.io/projetos/) · [Materiais para impressão](https://davicardosoprof.github.io/materiais/)
 
 Crio jogos e simulações para explorar problemas de matemática em sala de aula. O GitHub Pages reúne as apresentações, as orientações de aula e as folhas para impressão. Cada botão de acesso abre o aplicativo completo na Vercel em uma nova aba.
 
-| Projeto | O que fazer em aula |
-| --- | --- |
-| [Show do Burrão](https://davicardosoprof.github.io/show-do-burrao/) | Organizar uma partida rápida com duas a cinco equipes e debater as explicações. |
-| [Edição Matemática](https://davicardosoprof.github.io/show-do-burrao/matematica/) | Comparar estratégias de cálculo e de raciocínio lógico. |
-| [Stop Algébrico](https://davicardosoprof.github.io/stop-algebrico/) | Sortear valores, cronometrar a resolução e revelar o gabarito. |
-| [Jogo da Vida](https://davicardosoprof.github.io/jogo-da-vida/) | Experimentar padrões e testar previsões na grade de Conway. |
+## Gire um nó matemático
+
+Na [página inicial](https://davicardosoprof.github.io/), arraste o nó de trevo ou use as setas com o modelo em foco. Selecione o nome para entender como o fio dá voltas em uma superfície em forma de boia. As setas ao lado do nome alternam entre três nós. A tecla `Home` restaura a vista inicial.
 
 ## Duas experiências para abrir a aula
 
@@ -18,7 +15,12 @@ Crio jogos e simulações para explorar problemas de matemática em sala de aula
 | [![Rodada do Stop com seis expressões](assets/img/stop-play.png)](https://davicardosoprof.github.io/stop-algebrico/) | [![Pulsar com 48 células vivas](assets/img/vida-home.png)](https://davicardosoprof.github.io/jogo-da-vida/) |
 | Troque os valores de x e y. O que acontece com a soma e a diferença? | Observe três células por duas gerações. A população revela o formato? |
 
-Cada apresentação oferece uma experiência curta, orientações para o professor e uma atividade para imprimir com a resolução recolhida.
+Cada apresentação traz uma galeria de telas para computador e celular, orientações para o professor e uma atividade em uma página A4. Os jogos completos abrem na Vercel.
+
+## Gincanas
+
+- [Show do Burrão](https://davicardosoprof.github.io/show-do-burrao/) reúne duas a cinco equipes para debater as explicações de cada questão.
+- [Edição Matemática](https://davicardosoprof.github.io/show-do-burrao/matematica/) convida a turma a comparar estratégias de cálculo e raciocínio lógico.
 
 ## Executar localmente
 
@@ -32,7 +34,6 @@ Abra [localhost na porta 8000](http://127.0.0.1:8000/). Os caminhos partem da ra
 
 ## Manutenção
 
-Cada página tem seu próprio `index.html`. O menu, a busca e a impressão usam `assets/site.js`. Os exemplos interativos do Stop e do Jogo da Vida ficam em `assets/jogos.js` e `assets/jogos.css`. Os links de produção ficam nos elementos HTML com a classe `launch` das páginas de apresentação. O portfólio não depende de credenciais de banco de dados.
+O [modelo interativo](assets/forma.js) calcula a projeção da curva e a iluminação da superfície no próprio navegador, com Canvas 2D. Cada página tem seu próprio `index.html`. O menu, a busca e a impressão usam `assets/site.js`. Os exemplos interativos do Stop e do Jogo da Vida ficam em `assets/jogos.js` e `assets/jogos.css`. Os links de produção ficam nos elementos HTML com a classe `launch` das páginas de apresentação. O portfólio não depende de credenciais de banco de dados.
 
 As fontes Outfit e Montserrat são distribuídas com suas licenças na pasta `assets/fonts`.
-

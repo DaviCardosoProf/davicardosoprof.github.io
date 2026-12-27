@@ -515,3 +515,231 @@
     font-size: 50px;
   }
 }
+
+.stop .j-copy h1 {
+  letter-spacing: -0.038em;
+  line-height: 0.99;
+  text-shadow:
+    0 0.038em white,
+    0 0.05em #c1d1fb;
+}
+.j-copy p {
+  line-height: 1.31;
+  font-weight: 470;
+}
+.j-copy p b {
+  font: italic bold 1.1em Georgia;
+  color: var(--accent);
+}
+.j-copy p b + b {
+  color: var(--warm);
+}
+.j-stage .primary:hover {
+  filter: brightness(1.08);
+}
+.j-stage .primary:active {
+  transform: translateY(2px);
+}
+.j-steps article {
+  min-width: 0;
+}
+.j-steps p,
+.j-guide p {
+  text-wrap: pretty;
+  line-height: 1.5;
+}
+.j-steps h2 {
+  font-weight: 720;
+  letter-spacing: -0.015em;
+  line-height: 1.15;
+}
+.stop .j-steps b {
+  background: #ffebdf;
+  color: #a63200;
+}
+.stop .try {
+  padding-top: 18px;
+}
+.sample {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  font-size: clamp(21px, 1.8vw, 28px);
+  font-weight: 730;
+}
+.sample img {
+  object-fit: contain;
+}
+.try .chips b {
+  letter-spacing: -0.03em;
+}
+.try .pairs b {
+  letter-spacing: 0;
+}
+.try button:not(:disabled):hover,
+.screens button:hover,
+.enlarge:hover span {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px #2646c626;
+  border-color: var(--accent);
+}
+.try button:disabled {
+  cursor: default;
+}
+.j-guide summary {
+  line-height: 1.35;
+  cursor: pointer;
+}
+.j-guide summary:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.j-guide h2 {
+  line-height: 1.1;
+}
+.screens {
+  margin: 0;
+  min-width: 0;
+  width: 100%;
+}
+.screens [role="group"] {
+  display: flex;
+  margin-bottom: 16px;
+  justify-content: center;
+  gap: 6px;
+}
+.screens button,
+.enlarge span {
+  padding: 10px clamp(13px, 1.6vw, 21px);
+  border-radius: 30px;
+  min-height: 45px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  font-size: 17px;
+  font-weight: 620;
+  transition:
+    transform 0.18s,
+    background-color 0.18s;
+}
+.screens button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on);
+  border-color: var(--accent);
+}
+.screens figcaption {
+  color: var(--sub);
+  font-size: 16px;
+  line-height: 1.32;
+  text-align: center;
+  min-height: 2.64em;
+  margin-top: 16px;
+  text-wrap: balance;
+}
+.enlarge {
+  display: block;
+  cursor: zoom-in;
+  position: relative;
+  margin: auto;
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 19px;
+}
+.enlarge span {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  width: 42px;
+  height: 42px;
+  min-height: 42px;
+  color: var(--accent);
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 10px #0002;
+}
+.screens dialog {
+  background: none;
+  border: 0;
+  padding: 0;
+  max-width: 96vw;
+  max-height: 97dvh;
+  overflow: visible;
+}
+.screens dialog button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 9px auto;
+  padding-block: 8px;
+}
+.screens dialog span {
+  line-height: 1;
+  font-size: 24px;
+}
+.screens dialog img {
+  width: auto;
+  max-width: 96vw;
+  max-height: calc(96dvh - 60px);
+  border-radius: 14px;
+}
+.screens dialog::backdrop {
+  background: #010818de;
+  backdrop-filter: blur(9px);
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+@media (max-width: 810px) {
+  .screens {
+    width: min(100%, 560px);
+    order: 1;
+  }
+  .sample img {
+    width: 43px;
+    height: 43px;
+  }
+  .sample {
+    gap: 10px;
+  }
+  .stop .try {
+    padding-top: 10px;
+  }
+}
+@media (max-width: 600px) {
+  .j-lesson picture {
+    width: 100%;
+  }
+  .enlarge {
+    width: min(78%, 260px);
+  }
+  .screens [role="group"] button {
+    flex: auto;
+    font-size: 15px;
+    padding-inline: 7px;
+  }
+  .sample {
+    font-size: 19px;
+  }
+  .j-copy p {
+    line-height: 1.22;
+  }
+  .j-stage .try {
+    gap: 13px;
+  }
+  .j-steps p {
+    font-size: 17px;
+  }
+  .j-lesson {
+    gap: 44px;
+  }
+  .j-lesson > div {
+    gap: 16px;
+  }
+  .j-steps {
+    gap: 24px;
+  }
+}
