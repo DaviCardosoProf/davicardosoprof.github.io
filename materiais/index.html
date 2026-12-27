@@ -103,8 +103,12 @@
           ><a href="#jogo-da-velha-topologico">Jogo da Velha Topológico</a
           ><a href="#jogo-do-caos">Jogo do Caos</a><a href="#problema-das-luzes">Problema das Luzes</a
           ><a href="#desafio-dos-quatro-cavalos">Desafio dos Quatro Cavalos</a
-          ><a href="#travessia-do-rio">Travessia do Rio</a><a href="#stop-algebrico">Stop Algébrico</a
-          ><a href="#jogo-da-vida">Jogo da Vida</a><a href="#show-do-burrao">Show do Burrão</a
+          ><a href="#travessia-do-rio">Travessia do Rio</a
+          ><a href="#chocolate-envenenado">Chocolate Envenenado</a
+          ><a href="#triangulo-proibido">Triângulo Proibido</a
+          ><a href="#circulos-de-fourier">Círculos de Fourier</a><a href="#circulo-artico">Círculo Ártico</a
+          ><a href="#stop-algebrico">Stop Algébrico</a><a href="#jogo-da-vida">Jogo da Vida</a
+          ><a href="#show-do-burrao">Show do Burrão</a
           ><a href="#show-do-burrao-matematica">Edição Matemática</a>
         </div>
         <article class="guide" id="explorador-de-fractais">
@@ -1244,6 +1248,517 @@
               </svg>
               Imprimir folha</button
             ><a class="btn secondary" href="/travessia-do-rio/"
+              >Abrir projeto
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg
+            ></a>
+          </div>
+        </article>
+        <article class="guide board-sheet new-sheet" id="chocolate-envenenado">
+          <div class="kicker">Estratégia e simetria</div>
+          <h2>Chocolate Envenenado</h2>
+          <p class="print-only">
+            Nome _____________________________________ &nbsp; Turma ______ &nbsp; Data ___ / ___ / ____
+          </p>
+          <p class="instructions">
+            Na barra de 5 colunas e 4 linhas, A1 é o veneno. Uma mordida remove o pedaço escolhido e todos os
+            que estão na mesma coluna ou à direita e na mesma linha ou acima. Quem pegar A1 perde.
+          </p>
+          <p class="print-only rule">
+            Na barra de 5 colunas e 4 linhas, A1 é o veneno. Uma mordida remove o pedaço escolhido e todos os
+            que estão na mesma coluna ou à direita e na mesma linha ou acima. Quem pegar A1 perde.
+          </p>
+          <div class="print-only sketch" aria-hidden="true">
+            <svg
+              viewBox="0 0 210 210"
+              xmlns="http://www.w3.org/2000/svg"
+              font-family="Arial"
+              font-size="15"
+              text-anchor="middle"
+              fill="#101010"
+            >
+              <rect x="24" y="26" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="59" y="26" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="94" y="26" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="129" y="26" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="164" y="26" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="24" y="61" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="59" y="61" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="94" y="61" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="129" y="61" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="164" y="61" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="24" y="96" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="59" y="96" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="94" y="96" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="129" y="96" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="164" y="96" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="24" y="131" width="35" height="35" fill="#bbb" stroke="#111" />
+              <rect x="59" y="131" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="94" y="131" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="129" y="131" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="164" y="131" width="35" height="35" fill="white" stroke="#111" />
+              <text x="41" y="19">A</text>
+              <text x="76" y="19">B</text>
+              <text x="111" y="19">C</text>
+              <text x="146" y="19">D</text>
+              <text x="181" y="19">E</text>
+              <text x="13" y="49">4</text>
+              <text x="13" y="84">3</text>
+              <text x="13" y="119">2</text>
+              <text x="13" y="154">1</text>
+              <text x="41" y="154">×</text>
+              <text x="111" y="190">× = veneno</text></svg
+            ><svg
+              viewBox="0 0 210 210"
+              xmlns="http://www.w3.org/2000/svg"
+              font-family="Arial"
+              font-size="15"
+              text-anchor="middle"
+              fill="#101010"
+            >
+              <rect x="24" y="26" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="59" y="26" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="94" y="26" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="129" y="26" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="164" y="26" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="24" y="61" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="59" y="61" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="94" y="61" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="129" y="61" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="164" y="61" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="24" y="96" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="59" y="96" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="94" y="96" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="129" y="96" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="164" y="96" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="24" y="131" width="35" height="35" fill="#bbb" stroke="#111" />
+              <rect x="59" y="131" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="94" y="131" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="129" y="131" width="35" height="35" fill="white" stroke="#111" />
+              <rect x="164" y="131" width="35" height="35" fill="white" stroke="#111" />
+              <text x="41" y="19">A</text>
+              <text x="76" y="19">B</text>
+              <text x="111" y="19">C</text>
+              <text x="146" y="19">D</text>
+              <text x="181" y="19">E</text>
+              <text x="13" y="49">4</text>
+              <text x="13" y="84">3</text>
+              <text x="13" y="119">2</text>
+              <text x="13" y="154">1</text>
+              <text x="41" y="154">×</text>
+              <text x="111" y="190">× = veneno</text>
+            </svg>
+          </div>
+          <ol>
+            <li>
+              Marque B2 e pinte tudo o que essa mordida retira. Escreva uma multiplicação para contar os
+              pedaços retirados.<span class="answer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </li>
+            <li>
+              Desenhe a posição restante na segunda barra. Qual mordida segura deixa os dois braços com o
+              mesmo comprimento?<span class="answer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </li>
+            <li>
+              Depois de igualar os braços, seu adversário escolhe C1. Como você responde? Explique como
+              repetir a estratégia até sobrar só A1.<span class="answer" aria-hidden="true"
+                ><i></i><i></i><i></i><i></i
+              ></span>
+            </li>
+          </ol>
+          <details>
+            <summary>Orientações para a correção</summary>
+            <p>
+              B2 retira 4 × 3 = 12 pedaços. Sobram oito, contando A1. E1 iguala os braços em três pedaços. C1
+              retira C1 e D1. Responda com A3, retirando A3 e A4. A cada corte em um braço, repita o corte no
+              outro. Quem recebe os comprimentos iguais ficará com o veneno.
+            </p>
+          </details>
+          <div class="actions">
+            <button class="btn primary print" type="button">
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 8V3h12v5m0 9h4V8H2v9h4m0-4h12v8H6z" />
+              </svg>
+              Imprimir folha</button
+            ><a class="btn secondary" href="/chocolate-envenenado/"
+              >Abrir projeto
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg
+            ></a>
+          </div>
+        </article>
+        <article class="guide board-sheet new-sheet" id="triangulo-proibido">
+          <div class="kicker">Jogos em grafos</div>
+          <h2>Triângulo Proibido</h2>
+          <p class="print-only">
+            Nome _____________________________________ &nbsp; Turma ______ &nbsp; Data ___ / ___ / ____
+          </p>
+          <p class="instructions">
+            Cada dupla usa uma cor por jogador. Ligue dois pontos ainda sem ligação. Quem fechar um triângulo
+            da própria cor perde. Só as letras identificam vértices.
+          </p>
+          <p class="print-only rule">
+            Cada dupla usa uma cor por jogador. Ligue dois pontos ainda sem ligação. Quem fechar um triângulo
+            da própria cor perde. Só as letras identificam vértices.
+          </p>
+          <div class="print-only sketch" aria-hidden="true">
+            <svg
+              viewBox="0 0 210 210"
+              xmlns="http://www.w3.org/2000/svg"
+              font-family="Arial"
+              font-size="15"
+              text-anchor="middle"
+              fill="#101010"
+            >
+              <circle cx="105" cy="29" r="4" />
+              <text x="105" y="15">A</text>
+              <circle cx="170.81793068761732" cy="67" r="4" />
+              <text x="187.27241335952166" y="62.49999999999999">B</text>
+              <circle cx="170.81793068761735" cy="143" r="4" />
+              <text x="187.2724133595217" y="157.49999999999997">C</text>
+              <circle cx="105.00000000000001" cy="181" r="4" />
+              <text x="105.00000000000001" y="205">D</text>
+              <circle cx="39.18206931238268" cy="143.00000000000003" r="4" />
+              <text x="22.72758664047835" y="157.50000000000006">E</text>
+              <circle cx="39.182069312382666" cy="67" r="4" />
+              <text x="22.727586640478336" y="62.49999999999999">F</text></svg
+            ><svg
+              viewBox="0 0 210 210"
+              xmlns="http://www.w3.org/2000/svg"
+              font-family="Arial"
+              font-size="15"
+              text-anchor="middle"
+              fill="#101010"
+            >
+              <circle cx="105" cy="29" r="4" />
+              <text x="105" y="15">A</text>
+              <circle cx="170.81793068761732" cy="67" r="4" />
+              <text x="187.27241335952166" y="62.49999999999999">B</text>
+              <circle cx="170.81793068761735" cy="143" r="4" />
+              <text x="187.2724133595217" y="157.49999999999997">C</text>
+              <circle cx="105.00000000000001" cy="181" r="4" />
+              <text x="105.00000000000001" y="205">D</text>
+              <circle cx="39.18206931238268" cy="143.00000000000003" r="4" />
+              <text x="22.72758664047835" y="157.50000000000006">E</text>
+              <circle cx="39.182069312382666" cy="67" r="4" />
+              <text x="22.727586640478336" y="62.49999999999999">F</text>
+            </svg>
+          </div>
+          <ol>
+            <li>
+              Desenhe as ligações azuis AC, CE, AB e as vermelhas BD, DF, AF. Quais ligações ainda podem
+              partir de A?<span class="answer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </li>
+            <li>
+              Na vez do Azul, teste uma dessas ligações em cada desenho. Qual evita a derrota imediata?
+              Indique os vértices do triângulo na outra opção.<span class="answer" aria-hidden="true"
+                ><i></i><i></i><i></i><i></i
+              ></span>
+            </li>
+            <li>
+              Quantas ligações diferentes existem entre seis pontos? Conte a partir de cada letra e explique
+              por que é preciso dividir o resultado por dois.<span class="answer" aria-hidden="true"
+                ><i></i><i></i><i></i><i></i
+              ></span>
+            </li>
+          </ol>
+          <details>
+            <summary>Orientações para a correção</summary>
+            <p>
+              Restam AD e AE. AD é segura nessa jogada. AE fecha o triângulo azul ACE. Cada ponto tem cinco
+              vizinhos possíveis. As 6 × 5 contagens incluem cada par duas vezes, então há 15 ligações.
+            </p>
+          </details>
+          <div class="actions">
+            <button class="btn primary print" type="button">
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 8V3h12v5m0 9h4V8H2v9h4m0-4h12v8H6z" />
+              </svg>
+              Imprimir folha</button
+            ><a class="btn secondary" href="/triangulo-proibido/"
+              >Abrir projeto
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg
+            ></a>
+          </div>
+        </article>
+        <article class="guide board-sheet new-sheet" id="circulos-de-fourier">
+          <div class="kicker">Desenho e movimento</div>
+          <h2>Círculos de Fourier</h2>
+          <p class="print-only">
+            Nome _____________________________________ &nbsp; Turma ______ &nbsp; Data ___ / ___ / ____
+          </p>
+          <p class="instructions">
+            Uma seta de comprimento 3 parte da origem O. Outra, de comprimento 2, começa na ponta da primeira.
+            Use cada quadrícula como uma unidade e desenhe as setas em sequência.
+          </p>
+          <p class="print-only rule">
+            Uma seta de comprimento 3 parte da origem O. Outra, de comprimento 2, começa na ponta da primeira.
+            Use cada quadrícula como uma unidade e desenhe as setas em sequência.
+          </p>
+          <div class="print-only sketch" aria-hidden="true">
+            <svg
+              viewBox="0 0 210 210"
+              xmlns="http://www.w3.org/2000/svg"
+              font-family="Arial"
+              font-size="15"
+              text-anchor="middle"
+              fill="#101010"
+            >
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 15h180M15 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 33h180M33 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 51h180M51 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 69h180M69 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 87h180M87 15v180" />
+              <path fill="none" stroke="black" stroke-width="2" d="M15 105h180M105 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 123h180M123 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 141h180M141 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 159h180M159 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 177h180M177 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 195h180M195 15v180" />
+              <text x="94" y="120">O</text>
+              <text x="202" y="98">x</text>
+              <text x="114" y="11">y</text></svg
+            ><svg
+              viewBox="0 0 210 210"
+              xmlns="http://www.w3.org/2000/svg"
+              font-family="Arial"
+              font-size="15"
+              text-anchor="middle"
+              fill="#101010"
+            >
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 15h180M15 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 33h180M33 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 51h180M51 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 69h180M69 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 87h180M87 15v180" />
+              <path fill="none" stroke="black" stroke-width="2" d="M15 105h180M105 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 123h180M123 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 141h180M141 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 159h180M159 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 177h180M177 15v180" />
+              <path fill="none" stroke="#aaa" stroke-width="1" d="M15 195h180M195 15v180" />
+              <text x="94" y="120">O</text>
+              <text x="202" y="98">x</text>
+              <text x="114" y="11">y</text>
+            </svg>
+          </div>
+          <ol>
+            <li>
+              No primeiro plano, avance três unidades à direita e duas para cima. No segundo, faça três para
+              cima e duas à esquerda. Quais são as coordenadas finais?<span class="answer" aria-hidden="true"
+                ><i></i><i></i><i></i><i></i
+              ></span>
+            </li>
+            <li>
+              Que giro em torno de O leva o primeiro desenho ao segundo? As distâncias entre O e as pontas
+              finais são iguais? Justifique.<span class="answer" aria-hidden="true"
+                ><i></i><i></i><i></i><i></i
+              ></span>
+            </li>
+            <li>
+              Compare 4, 16 e 64 círculos na galeria. Registre um detalhe que aparece melhor com mais
+              círculos. Dobrar a velocidade teria o mesmo efeito?<span class="answer" aria-hidden="true"
+                ><i></i><i></i><i></i><i></i
+              ></span>
+            </li>
+          </ol>
+          <details>
+            <summary>Orientações para a correção</summary>
+            <p>
+              As pontas finais são (3, 2) e (−2, 3). Uma rotação de 90° no sentido anti-horário preserva
+              comprimentos. A distância é √13 nos dois casos. Aceite, por exemplo, o refinamento da orelha do
+              cavalo. A velocidade muda a duração de uma volta, sem alterar o traço completo.
+            </p>
+          </details>
+          <div class="actions">
+            <button class="btn primary print" type="button">
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 8V3h12v5m0 9h4V8H2v9h4m0-4h12v8H6z" />
+              </svg>
+              Imprimir folha</button
+            ><a class="btn secondary" href="/circulos-de-fourier/"
+              >Abrir projeto
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg
+            ></a>
+          </div>
+        </article>
+        <article class="guide board-sheet new-sheet" id="circulo-artico">
+          <div class="kicker">Probabilidade e geometria</div>
+          <h2>Círculo Ártico</h2>
+          <p class="print-only">
+            Nome _____________________________________ &nbsp; Turma ______ &nbsp; Data ___ / ___ / ____
+          </p>
+          <p class="instructions">
+            Cada dominó ocupa duas casas vizinhas, na horizontal ou na vertical. A ordem do diamante é a
+            metade do número de fileiras. Os dois desenhos mostram as ordens 2 e 3.
+          </p>
+          <p class="print-only rule">
+            Cada dominó ocupa duas casas vizinhas, na horizontal ou na vertical. A ordem do diamante é a
+            metade do número de fileiras. Os dois desenhos mostram as ordens 2 e 3.
+          </p>
+          <div class="print-only sketch" aria-hidden="true">
+            <svg
+              viewBox="0 0 210 210"
+              xmlns="http://www.w3.org/2000/svg"
+              font-family="Arial"
+              font-size="15"
+              text-anchor="middle"
+              fill="#101010"
+            >
+              <rect x="63" y="8" width="42" height="42" fill="white" stroke="#111" />
+              <rect x="105" y="8" width="42" height="42" fill="white" stroke="#111" />
+              <rect x="21" y="50" width="42" height="42" fill="white" stroke="#111" />
+              <rect x="63" y="50" width="42" height="42" fill="white" stroke="#111" />
+              <rect x="105" y="50" width="42" height="42" fill="white" stroke="#111" />
+              <rect x="147" y="50" width="42" height="42" fill="white" stroke="#111" />
+              <rect x="21" y="92" width="42" height="42" fill="white" stroke="#111" />
+              <rect x="63" y="92" width="42" height="42" fill="white" stroke="#111" />
+              <rect x="105" y="92" width="42" height="42" fill="white" stroke="#111" />
+              <rect x="147" y="92" width="42" height="42" fill="white" stroke="#111" />
+              <rect x="63" y="134" width="42" height="42" fill="white" stroke="#111" />
+              <rect x="105" y="134" width="42" height="42" fill="white" stroke="#111" />
+              <text x="105" y="199">Ordem 2</text></svg
+            ><svg
+              viewBox="0 0 210 210"
+              xmlns="http://www.w3.org/2000/svg"
+              font-family="Arial"
+              font-size="15"
+              text-anchor="middle"
+              fill="#101010"
+            >
+              <rect x="77" y="8" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="105" y="8" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="49" y="36" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="77" y="36" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="105" y="36" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="133" y="36" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="21" y="64" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="49" y="64" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="77" y="64" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="105" y="64" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="133" y="64" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="161" y="64" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="21" y="92" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="49" y="92" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="77" y="92" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="105" y="92" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="133" y="92" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="161" y="92" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="49" y="120" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="77" y="120" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="105" y="120" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="133" y="120" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="77" y="148" width="28" height="28" fill="white" stroke="#111" />
+              <rect x="105" y="148" width="28" height="28" fill="white" stroke="#111" />
+              <text x="105" y="199">Ordem 3</text>
+            </svg>
+          </div>
+          <ol>
+            <li>
+              Cubra os dois diamantes com dominós, sem sobreposições. Quantas peças foram necessárias em cada
+              um?<span class="answer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </li>
+            <li>
+              Para a ordem 4, escreva o número de casas em cada fileira. Some os valores e descubra a
+              quantidade de dominós.<span class="answer" aria-hidden="true"
+                ><i></i><i></i><i></i><i></i
+              ></span>
+            </li>
+            <li>
+              Procure um padrão para a ordem n. Calcule o total de peças da ordem 8 e explique por que duas
+              amostras dessa ordem têm a mesma quantidade.<span class="answer" aria-hidden="true"
+                ><i></i><i></i><i></i><i></i
+              ></span>
+            </li>
+          </ol>
+          <details>
+            <summary>Orientações para a correção</summary>
+            <p>
+              Ordens 2 e 3 usam 6 e 12 dominós. Na ordem 4, as fileiras são 2, 4, 6, 8, 8, 6, 4, 2. As 40
+              casas exigem 20 dominós. Em geral são n(n + 1) peças. A ordem 8 usa 72. O sorteio muda as
+              orientações, mas preserva a área coberta.
+            </p>
+          </details>
+          <div class="actions">
+            <button class="btn primary print" type="button">
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 8V3h12v5m0 9h4V8H2v9h4m0-4h12v8H6z" />
+              </svg>
+              Imprimir folha</button
+            ><a class="btn secondary" href="/circulo-artico/"
               >Abrir projeto
               <svg
                 aria-hidden="true"

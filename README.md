@@ -8,10 +8,14 @@ Crio jogos e simulações para explorar problemas de matemática em sala de aula
 
 Na [página inicial](https://davicardosoprof.github.io/), arraste o nó de trevo ou use as setas com o modelo em foco. Selecione o nome para entender como o fio dá voltas em uma superfície em forma de boia. As setas ao lado do nome alternam entre três nós. A tecla `Home` restaura a vista inicial.
 
-## Quatro investigações para a turma
+## Oito investigações para a turma
 
 | Projeto | Pergunta para a aula | Material |
 | --- | --- | --- |
+| [Chocolate Envenenado](https://davicardosoprof.github.io/chocolate-envenenado/) | O que uma resposta em espelho garante? | [Atividade A4](https://davicardosoprof.github.io/materiais/#chocolate-envenenado) |
+| [Triângulo Proibido](https://davicardosoprof.github.io/triangulo-proibido/) | Com seis pontos, dá para terminar sem triângulos? | [Atividade A4](https://davicardosoprof.github.io/materiais/#triangulo-proibido) |
+| [Círculos de Fourier](https://davicardosoprof.github.io/circulos-de-fourier/) | Velocidade e detalhe têm o mesmo efeito? | [Atividade A4](https://davicardosoprof.github.io/materiais/#circulos-de-fourier) |
+| [Círculo Ártico](https://davicardosoprof.github.io/circulo-artico/) | Se cada sorteio muda, por que o círculo reaparece? | [Atividade A4](https://davicardosoprof.github.io/materiais/#circulo-artico) |
 | [Jogo do Caos](https://davicardosoprof.github.io/jogo-do-caos/) | O acaso pode desenhar a mesma figura? | [Atividade A4](https://davicardosoprof.github.io/materiais/#jogo-do-caos) |
 | [Problema das Luzes](https://davicardosoprof.github.io/problema-das-luzes/) | Acender mais luzes pode ajudar? | [Atividade A4](https://davicardosoprof.github.io/materiais/#problema-das-luzes) |
 | [Desafio dos Quatro Cavalos](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/) | Por que a troca exige 16 saltos? | [Atividade A4](https://davicardosoprof.github.io/materiais/#desafio-dos-quatro-cavalos) |

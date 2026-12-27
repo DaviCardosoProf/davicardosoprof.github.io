@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chocolate Envenenado | Davi Cardoso</title>
+    <meta
+      name="description"
+      content="Cada mordida tira um pedaço e tudo o que estiver acima e à direita dele. Como deixar o quadrado envenenado para o adversário?"
+    />
+    <link rel="canonical" href="https://davicardosoprof.github.io/chocolate-envenenado/" />
+    <meta property="og:title" content="Chocolate Envenenado | Davi Cardoso" />
+    <meta
+      property="og:description"
+      content="Cada mordida tira um pedaço e tudo o que estiver acima e à direita dele. Como deixar o quadrado envenenado para o adversário?"
+    />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/atividades.css" />
+    <script src="/assets/site.js" defer></script>
+    <meta
+      property="og:image"
+      content="https://davicardosoprof.github.io/assets/img/chocolate-envenenado-capa.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/assets/jogos.css" />
+    <link rel="stylesheet" href="/assets/five.css" />
+    <script defer src="/assets/jogos.js"></script>
+    <script defer src="/assets/five.js"></script>
+  </head>
+  <body class="cocoa" id="inicio">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header>
+      <div class="wrap bar">
+        <a href="/" class="logo" aria-label="Davi Cardoso, início"
+          ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+            <path
+              fill-rule="evenodd"
+              d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+            />
+            <path
+              d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          <svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 6h18M3 12h18M3 18h18" /></svg
+          ><svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav id="nav" aria-label="Navegação principal">
+          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
+          ><a href="#professores">Para professores</a
+          ><a class="nav-cta" href="/"
+            >Portfólio<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="lab-intro">
+        <div class="wrap lab-pitch">
+          <div class="kicker">Estratégia e simetria</div>
+          <h1>Chocolate <em>Envenenado</em></h1>
+          <img class="lab-art" src="/assets/img/chocolate.webp" alt="" fetchpriority="high" />
+          <p>
+            Cada mordida tira um pedaço e tudo o que estiver acima e à direita dele. Como deixar o quadrado
+            envenenado para o adversário?
+          </p>
+          <div class="actions">
+            <a
+              class="btn primary"
+              href="https://chocolate-envenenado.vercel.app/"
+              target="_blank"
+              rel="noopener"
+              >Jogar agora <span aria-hidden="true">↗</span></a
+            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+          </div>
+        </div>
+      </section>
+      <section class="lab-demo" id="como-jogar">
+        <div class="wrap trial">
+          <div>
+            <div class="kicker">Experimente aqui</div>
+            <h2>Qual pedaço deixa os braços iguais?</h2>
+            <p>
+              Acompanhe duas mordidas. Antes de cada uma, calcule quantos pedaços vão sair e quantos ficarão
+              na barra.
+            </p>
+            <div class="actions" hidden>
+              <button class="btn primary" type="button">Dar uma mordida</button
+              ><button type="button" class="btn secondary">Reiniciar</button>
+            </div>
+            <noscript
+              ><a class="btn primary" href="https://chocolate-envenenado.vercel.app/#54-11"
+                >Jogar depois de B2</a
+              ></noscript
+            >
+          </div>
+          <figure hidden>
+            <canvas width="810" height="540" aria-hidden="true"></canvas>
+            <figcaption role="status"></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap j-steps" aria-label="Como explorar">
+        <article>
+          <b aria-hidden="true">1</b>
+          <div>
+            <h2>Escolha B2</h2>
+            <p>
+              Comece com cinco colunas e quatro linhas. Antes de confirmar a mordida, conte os pedaços
+              destacados.
+            </p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">2</b>
+          <div>
+            <h2>Olhe para o L</h2>
+            <p>
+              Ignore o quadrado envenenado. Qual braço é maior? Tente igualar os comprimentos em uma única
+              mordida.
+            </p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">3</b>
+          <div>
+            <h2>Responda em espelho</h2>
+            <p>
+              Quando o outro jogador encurtar um braço, retire a mesma quantidade do outro. Quem fica com A1?
+            </p>
+          </div>
+        </article>
+      </section>
+      <section id="professores" class="j-guide">
+        <div class="wrap j-lesson">
+          <figure class="screens">
+            <div role="group" aria-label="Telas da aplicação" hidden>
+              <button
+                type="button"
+                data-wide="ch-setup"
+                data-slim="ch-setup-m"
+                data-description="Ajuste as dimensões da barra e escolha entre uma dupla e o computador."
+                aria-pressed="true"
+              >
+                Partida</button
+              ><button
+                type="button"
+                data-wide="ch-bite"
+                data-slim="ch-bite-m"
+                data-description="B2 marca o início de um retângulo com quatro colunas e três linhas."
+                aria-pressed="false"
+              >
+                Mordida</button
+              ><button
+                type="button"
+                data-wide="ch-sym"
+                data-slim="ch-sym-m"
+                data-description="Depois de B2, remover E1 deixa três pedaços em cada braço, além de A1."
+                aria-pressed="false"
+              >
+                Simetria</button
+              ><button
+                type="button"
+                data-wide="ch-end"
+                data-slim="ch-end-m"
+                data-description="Reveja a sequência e procure as respostas simétricas do segundo jogador."
+                aria-pressed="false"
+              >
+                Resultado
+              </button>
+            </div>
+            <a class="enlarge" href="/assets/img/ch-setup.png" aria-label="Ampliar captura de tela">
+              <picture
+                ><source
+                  media="(max-width:600px)"
+                  width="390"
+                  height="844"
+                  srcset="/assets/img/ch-setup-m.png"
+                />
+                <img
+                  width="1366"
+                  height="768"
+                  loading="lazy"
+                  src="/assets/img/ch-setup.png"
+                  alt="Ajuste as dimensões da barra e escolha entre uma dupla e o computador."
+                />
+              </picture>
+              <span aria-hidden="true"
+                ><svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
+            ></a>
+            <figcaption aria-live="polite">
+              Ajuste as dimensões da barra e escolha entre uma dupla e o computador.
+            </figcaption>
+            <dialog aria-label="Tela ampliada">
+              <button type="button" aria-label="Fechar ampliação">
+                Fechar <span aria-hidden="true">×</span>
+              </button>
+            </dialog>
+          </figure>
+          <div>
+            <div class="kicker">Para professores</div>
+            <h2>O que uma resposta em espelho garante?</h2>
+            <p>
+              Deixe o L na tela. Peça à dupla que jogue três vezes a partir dessa posição, trocando quem
+              começa. A estratégia funciona se o adversário retirar vários pedaços?
+            </p>
+            <details>
+              <summary>Por que E1 funciona?</summary>
+              <p>
+                Sem contar A1, sobram quatro pedaços na horizontal e três na vertical. Ao tirar E1, o segundo
+                jogador deixa dois braços de comprimento três.
+              </p>
+            </details>
+            <details>
+              <summary>Por que o espelho sempre responde?</summary>
+              <p>
+                Uma mordida segura no L afeta só um braço. Como os dois tinham o mesmo tamanho, o outro
+                jogador pode fazer o mesmo corte no braço oposto até restar apenas A1.
+              </p>
+            </details>
+            <a class="btn primary" href="/materiais/#chocolate-envenenado">Folha de atividade</a>
+          </div>
+        </div>
+      </section>
+      <nav class="wrap j-links" aria-label="Outros caminhos">
+        <a target="_blank" rel="noopener" href="https://chocolate-envenenado.vercel.app/#54-11"
+          >Jogar depois de B2 ↗</a
+        ><a href="/triangulo-proibido/">Triângulo Proibido →</a><a href="/projetos/">Todos os projetos →</a>
+      </nav>
+    </main>
+    <footer id="contato">
+      <div class="wrap footer-inner">
+        <div>
+          <a href="/" class="logo"
+            ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+              />
+              <path
+                d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
+          >
+          <p>Professor de Matemática e Robótica<br />Campinas, SP</p>
+        </div>
+        <div class="foot-links">
+          <a href="mailto:DaviCardosoProf@gmail.com"
+            >DaviCardosoProf@gmail.com<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <path d="m3 6 9 7 9-7" /></svg></a
+          ><a href="https://github.com/DaviCardosoProf"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

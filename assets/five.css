@@ -1,0 +1,98 @@
+@import "./lab.css";
+.cocoa {
+  --paper: #fff6d9;
+  --ink: #481607;
+  --sub: #61270b;
+  --accent: #006b62;
+  --on: #fff;
+  --line: #ce945a;
+  --tint: #ffe5a0;
+}
+.neon {
+  --paper: #030719;
+  --ink: #fff;
+  --sub: #c0d4fa;
+  --accent: #49c9ff;
+  --on: #030a25;
+  --line: #24548e;
+  --tint: #071538;
+  color-scheme: dark;
+}
+.orbits {
+  --paper: #04102b;
+  --ink: #fffeef;
+  --sub: #c8dfff;
+  --accent: #ffda16;
+  --on: #04102b;
+  --line: #376894;
+  --tint: #0a2046;
+  color-scheme: dark;
+}
+.arctic {
+  --paper: #f6f9ff;
+  --ink: #051037;
+  --sub: #354366;
+  --accent: #092bf8;
+  --on: #fff;
+  --line: #acc6ef;
+  --tint: #e5edff;
+}
+.lab-intro {
+  background: var(--paper);
+}
+.cocoa .lab-intro {
+  background: linear-gradient(124deg, #fff2b9, #ffc02a);
+}
+.neon .lab-intro {
+  background: radial-gradient(ellipse at 70% 60%, #121434, #01040e 70%);
+}
+.orbits .lab-intro {
+  background: radial-gradient(ellipse at 64% 53%, #052353, #04102b 80%);
+}
+.lab-pitch h1 {
+  font-size: clamp(44px, 6.2vw, 92px);
+}
+.lab-pitch em {
+  font-size: 1.35em;
+  color: var(--accent);
+}
+.neon .lab-pitch em {
+  color: #ff374a;
+  font-size: 1.1em;
+}
+.cocoa .lab-pitch em {
+  color: #73034e;
+  font-size: 0.92em;
+}
+.cocoa .lab-pitch h1 {
+  font-weight: 900;
+}
+.lab-art {
+  width: 56%;
+  right: -4%;
+  max-height: 100%;
+  object-fit: contain;
+  mask-image: radial-gradient(ellipse, #000 51%, transparent 73%);
+}
+.neon .lab-art,
+.arctic .lab-art {
+  mask-image: radial-gradient(ellipse, #000 60%, transparent 83%);
+}
+.lab-pitch .secondary {
+  background: var(--paper);
+  color: var(--ink);
+}
+.lab-pitch .btn:hover {
+  filter: brightness(1.1);
+}
+@media (max-width: 780px) {
+  .lab-pitch h1 {
+    font-size: clamp(34px, 9vw, 61px);
+  }
+  .lab-pitch .lab-art {
+    margin: 2px auto;
+    width: min(94%, 380px);
+    max-height: 42svh;
+  }
+}
+.trial .btn:disabled { opacity: .56; cursor: default; }
