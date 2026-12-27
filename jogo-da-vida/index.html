@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="pt-BR"
+  ><head
+    ><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title
+      >Jogo da Vida | Davi Cardoso</title
+    >
+    <meta
+      name="description"
+      content="Desenhe células e descubra como regras simples criam padrões complexos no autômato celular de Conway." /><link
+      rel="canonical"
+      href="https://davicardosoprof.github.io/jogo-da-vida/" /><meta
+      property="og:title"
+      content="Jogo da Vida | Davi Cardoso" /><meta
+      property="og:description"
+      content="Desenhe células e descubra como regras simples criam padrões complexos no autômato celular de Conway." /><meta
+      property="og:locale"
+      content="pt_BR" /><meta property="og:type" content="website" /><link
+      rel="icon"
+      href="/assets/dc.svg"
+      type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="/assets/fonts/outfit-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin /><link rel="stylesheet" href="/assets/site.css" /><link
+      rel="stylesheet"
+      href="/assets/atividades.css" /><script src="/assets/site.js" defer></script
+    ><script src="/assets/vida.js" defer></script
+  ></head>
+  <body class="life" id="inicio"
+    ><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header
+      ><div class="wrap bar"
+        ><a href="/" class="logo" aria-label="Davi Cardoso, início"
+          ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+            <path
+              fill-rule="evenodd"
+              d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+            />
+            <path
+              d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"
+          ><svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 6h18M3 12h18M3 18h18" /></svg
+          ><svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m5 5 14 14M5 19 19 5" /></svg></button
+        ><nav id="nav" aria-label="Navegação principal"
+          ><a href="#inicio" aria-current="page">Início</a><a href="#simulacao">Simulação</a
+          ><a href="#regras">Regras</a
+          ><a class="nav-cta" href="/"
+            >Portfólio<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg></a></nav></div
+    ></header>
+    <main id="conteudo">
+      <section class="wrap life-hero"
+        ><div class="title-block"
+          ><div class="kicker">Autômato celular</div><h1>Jogo da<strong>Vida.</strong></h1
+          ><p>Desenhe células e descubra como regras simples criam padrões complexos.</p></div
+        ><div class="demo" id="simulacao"
+          ><canvas
+            id="board"
+            width="900"
+            height="660"
+            tabindex="0"
+            aria-label="Grade de células. Use as setas para mover o cursor e espaço para mudar uma célula."
+          ></canvas
+          ><div class="controls"
+            ><button type="button" aria-label="Reiniciar padrão" title="Reiniciar padrão" id="reset"
+              ><svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 10a9 9 0 1 1 2 8M3 4v6h6" /></svg></button
+            ><button type="button" aria-label="Voltar uma geração" title="Voltar uma geração" id="prev"
+              ><svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path fill="currentColor" d="M20 5v14L9 12z" />
+                <path d="M5 5v14" /></svg></button
+            ><button type="button" aria-label="Iniciar simulação" title="Iniciar simulação" id="play"
+              ><svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path fill="currentColor" d="M6 4v16l14-8z" /></svg
+              ><svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path stroke-width="4" d="M8 5v14m8-14v14" /></svg></button
+            ><button type="button" aria-label="Avançar uma geração" title="Avançar uma geração" id="next"
+              ><svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path fill="currentColor" d="M4 5v14l11-7z" />
+                <path d="M19 5v14" /></svg></button
+            ><span id="generation">Geração 0</span
+            ><input
+              type="range"
+              aria-label="Gerações por segundo"
+              title="Velocidade"
+              min="1"
+              max="12"
+              value="4" /></div></div
+        ><div class="actions"
+          ><button class="btn primary" id="start"
+            ><svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path fill="currentColor" d="M6 4v16l14-8z" /></svg
+            ><svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path stroke-width="4" d="M8 5v14m8-14v14" /></svg
+            ><span>Iniciar simulação</span></button
+          ><a class="btn secondary" href="#regras">Ver regras</a></div
+        ></section
+      >
+      <section class="patterns"
+        ><div class="wrap"
+          ><h2>Padrões para explorar</h2
+          ><div class="pills"
+            ><button data-preset="0" type="button">Planador</button
+            ><button data-preset="1" type="button">Pulsar</button
+            ><button data-preset="2" type="button">Pisca-pisca</button
+            ><button data-preset="3" type="button">Limpar</button></div
+          ></div
+        ></section
+      >
+      <section class="how" id="regras"
+        ><div class="wrap"
+          ><h2>Regras do Jogo da Vida</h2
+          ><p
+            >Na grade de John Conway, cada célula tem oito vizinhas. A cada geração, todas as células mudam ao
+            mesmo tempo. Aqui, as bordas opostas se conectam.</p
+          ><div class="steps">
+            <article
+              ><h3><b>1</b>Nascimento</h3
+              ><p>Uma célula vazia ganha vida quando tem exatamente três vizinhas vivas.</p></article
+            >
+            <article
+              ><h3><b>2</b>Sobrevivência</h3
+              ><p>Uma célula viva continua viva com duas ou três vizinhas vivas.</p></article
+            >
+            <article
+              ><h3><b>3</b>Morte</h3
+              ><p>Com menos de duas ou mais de três vizinhas vivas, uma célula viva morre.</p></article
+            ></div
+          ></div
+        ></section
+      >
+      <section class="wrap callout"
+        ><div
+          ><h2>Uma previsão antes de começar</h2
+          ><p
+            >Escolha o pisca-pisca. Desenhe no papel o que você espera ver na próxima geração e avance uma vez
+            para conferir. Toque na grade para ativar ou apagar células.</p
+          ></div
+        ><a class="btn primary" href="/materiais/#jogo-da-vida"
+          >Folha de atividade
+          <svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg></a></section
+    ></main>
+    <footer id="contato"
+      ><div class="wrap footer-inner"
+        ><div
+          ><a href="/" class="logo"
+            ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+              />
+              <path
+                d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
+          ><p>Professor de Matemática e Robótica<br />Campinas, SP</p></div
+        ><div class="foot-links"
+          ><a href="mailto:DaviCardosoProf@gmail.com"
+            >DaviCardosoProf@gmail.com<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <path d="m3 6 9 7 9-7" /></svg></a
+          ><a href="https://github.com/DaviCardosoProf"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg></a></div></div></footer></body
+></html>
