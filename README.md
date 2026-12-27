@@ -19,8 +19,10 @@ Cada apresentação traz uma galeria de telas para computador e celular, orienta
 
 ## Gincanas
 
-- [Show do Burrão](https://davicardosoprof.github.io/show-do-burrao/) reúne duas a cinco equipes para debater as explicações de cada questão.
-- [Edição Matemática](https://davicardosoprof.github.io/show-do-burrao/matematica/) convida a turma a comparar estratégias de cálculo e raciocínio lógico.
+| [Show do Burrão](https://davicardosoprof.github.io/show-do-burrao/) | [Edição Matemática](https://davicardosoprof.github.io/show-do-burrao/matematica/) |
+| --- | --- |
+| [![Rodada sobre a palavra ovo](assets/img/show-play.png)](https://show-do-burrao.vercel.app/) | [![Rodada sobre números romanos](assets/img/mate-play.png)](https://show-do-burrao-matematica.vercel.app/) |
+| A turma encontrou dois sentidos para a mesma palavra? [Imprimir atividade](https://davicardosoprof.github.io/materiais/#show-do-burrao) | Apagar uma letra pode aumentar o valor? [Imprimir atividade](https://davicardosoprof.github.io/materiais/#show-do-burrao-matematica) |
 
 ## Executar localmente
 
@@ -34,6 +36,6 @@ Abra [localhost na porta 8000](http://127.0.0.1:8000/). Os caminhos partem da ra
 
 ## Manutenção
 
-O [modelo interativo](assets/forma.js) calcula a projeção da curva e a iluminação da superfície no próprio navegador, com Canvas 2D. Cada página tem seu próprio `index.html`. O menu, a busca e a impressão usam `assets/site.js`. Os exemplos interativos do Stop e do Jogo da Vida ficam em `assets/jogos.js` e `assets/jogos.css`. Os links de produção ficam nos elementos HTML com a classe `launch` das páginas de apresentação. O portfólio não depende de credenciais de banco de dados.
+O [modelo interativo](assets/forma.js) calcula a projeção da curva e a iluminação da superfície no próprio navegador, com Canvas 2D. Cada página tem seu próprio `index.html`. O menu, a busca e a impressão usam `assets/site.js`. Os exemplos interativos do Stop e do Jogo da Vida ficam em `assets/jogos.js` e `assets/jogos.css`. As duas edições do Show do Burrão compartilham a galeria e usam `assets/show.js` e `assets/show.css` para as perguntas de demonstração. Os links de produção ficam nos elementos HTML com a classe `launch` das páginas de apresentação. O portfólio não depende de credenciais de banco de dados.
 
 As fontes Outfit e Montserrat são distribuídas com suas licenças na pasta `assets/fonts`.
