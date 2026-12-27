@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Desafio dos Quatro Cavalos | Davi Cardoso</title>
+    <meta
+      name="description"
+      content="Troque os cavalos brancos de lugar com os pretos sem capturar peças. O que a casa central tem de especial?"
+    />
+    <link rel="canonical" href="https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/" />
+    <meta property="og:title" content="Desafio dos Quatro Cavalos | Davi Cardoso" />
+    <meta
+      property="og:description"
+      content="Troque os cavalos brancos de lugar com os pretos sem capturar peças. O que a casa central tem de especial?"
+    />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/atividades.css" />
+    <script src="/assets/site.js" defer></script>
+    <meta
+      property="og:image"
+      content="https://davicardosoprof.github.io/assets/img/desafio-dos-quatro-cavalos-capa.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/assets/jogos.css" />
+    <link rel="stylesheet" href="/assets/four.css" />
+    <script defer src="/assets/jogos.js"></script>
+    <script defer src="/assets/four.js"></script>
+  </head>
+  <body class="knights" id="inicio">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header>
+      <div class="wrap bar">
+        <a href="/" class="logo" aria-label="Davi Cardoso, início"
+          ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+            <path
+              fill-rule="evenodd"
+              d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+            />
+            <path
+              d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          <svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 6h18M3 12h18M3 18h18" /></svg
+          ><svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav id="nav" aria-label="Navegação principal">
+          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
+          ><a href="#professores">Para professores</a
+          ><a class="nav-cta" href="/"
+            >Portfólio<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="lab-intro">
+        <div class="wrap lab-pitch">
+          <div class="kicker">Xadrez e grafos</div>
+          <h1>Desafio dos <em>Quatro Cavalos</em></h1>
+          <img class="lab-art" src="/assets/img/cavalos.webp" alt="" fetchpriority="high" />
+          <p>
+            Troque os cavalos brancos de lugar com os pretos sem capturar peças. O que a casa central tem de
+            especial?
+          </p>
+          <div class="actions">
+            <a
+              class="btn primary"
+              href="https://desafio-dos-quatro-cavalos.vercel.app/"
+              target="_blank"
+              rel="noopener"
+              >Trocar as peças <span aria-hidden="true">↗</span></a
+            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+          </div>
+        </div>
+      </section>
+      <section class="lab-demo" id="como-jogar">
+        <div class="wrap trial">
+          <div>
+            <div class="kicker">Experimente aqui</div>
+            <h2>Aonde o cavalo pode ir?</h2>
+            <p>
+              Parta de a1 em um tabuleiro vazio e siga em frente sem desfazer o último salto. Quantas casas
+              você visita antes de voltar?
+            </p>
+            <div class="actions" hidden>
+              <button class="btn primary" type="button">Saltar</button
+              ><button type="button" class="btn secondary">Reiniciar</button>
+            </div>
+            <noscript
+              ><a
+                class="btn primary"
+                href="https://desafio-dos-quatro-cavalos.vercel.app/#p.p...b.b-b.b...p.p"
+                >Abrir a troca de lados</a
+              ></noscript
+            >
+          </div>
+          <figure hidden>
+            <canvas width="810" height="540" aria-hidden="true"></canvas>
+            <figcaption role="status"></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap j-steps" aria-label="Como explorar">
+        <article>
+          <b aria-hidden="true">1</b>
+          <div>
+            <h2>Escolha um cavalo</h2>
+            <p>Toque na peça de a1. Preveja os destinos e faça um salto em L para uma casa vazia.</p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">2</b>
+          <div>
+            <h2>Mude de perspectiva</h2>
+            <p>Abra o grafo. Localize a casa b2 e acompanhe os saltos pelas linhas do ciclo.</p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">3</b>
+          <div>
+            <h2>Revise o caminho</h2>
+            <p>Ao completar a troca, reveja a sequência. Você consegue reduzir o número de saltos?</p>
+          </div>
+        </article>
+      </section>
+      <section id="professores" class="j-guide">
+        <div class="wrap j-lesson">
+          <figure class="screens">
+            <div role="group" aria-label="Telas da aplicação" hidden>
+              <button
+                type="button"
+                data-wide="ho-board"
+                data-slim="ho-board-m"
+                data-description="O cavalo branco em a1 pode saltar para b3 ou c2."
+                aria-pressed="true"
+              >
+                Tabuleiro</button
+              ><button
+                type="button"
+                data-wide="ho-graph"
+                data-slim="ho-graph-m"
+                data-description="Oito casas formam um ciclo. O centro b2 fica isolado."
+                aria-pressed="false"
+              >
+                Grafo</button
+              ><button
+                type="button"
+                data-wide="ho-review"
+                data-slim="ho-review-m"
+                data-description="Revise os saltos da troca e compare a sua sequência com o mínimo de 16."
+                aria-pressed="false"
+              >
+                Revisão
+              </button>
+            </div>
+            <a class="enlarge" href="/assets/img/ho-board.png" aria-label="Ampliar captura de tela">
+              <picture
+                ><source
+                  media="(max-width:600px)"
+                  width="390"
+                  height="844"
+                  srcset="/assets/img/ho-board-m.png"
+                />
+                <img
+                  width="1366"
+                  height="768"
+                  loading="lazy"
+                  src="/assets/img/ho-board.png"
+                  alt="O cavalo branco em a1 pode saltar para b3 ou c2."
+                />
+              </picture>
+              <span aria-hidden="true"
+                ><svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
+            ></a>
+            <figcaption aria-live="polite">O cavalo branco em a1 pode saltar para b3 ou c2.</figcaption>
+            <dialog aria-label="Tela ampliada">
+              <button type="button" aria-label="Fechar ampliação">
+                Fechar <span aria-hidden="true">×</span>
+              </button>
+            </dialog>
+          </figure>
+          <div>
+            <div class="kicker">Para professores</div>
+            <h2>Por que a troca exige 16 saltos?</h2>
+            <p>
+              Peça aos alunos que tracem as ligações do tabuleiro. Marquem as quatro peças no ciclo e comparem
+              a ordem das cores antes e depois da troca.
+            </p>
+            <details>
+              <summary>O que se conserva?</summary>
+              <p>
+                Sem capturas ou ultrapassagens no ciclo, a ordem circular das quatro peças não muda. A casa
+                central não tem ligação com o ciclo.
+              </p>
+            </details>
+            <details>
+              <summary>Como provar o mínimo?</summary>
+              <p>
+                Em ordem circular, há dois brancos seguidos de dois pretos. A troca exige deslocar o bloco de
+                cores por meio ciclo. Cada cavalo percorre ao menos quatro arestas. É possível realizar quatro
+                rodadas de quatro saltos no mesmo sentido.
+              </p>
+            </details>
+            <a class="btn primary" href="/materiais/#desafio-dos-quatro-cavalos">Folha de atividade</a>
+          </div>
+        </div>
+      </section>
+      <nav class="wrap j-links" aria-label="Outros caminhos">
+        <a
+          target="_blank"
+          rel="noopener"
+          href="https://desafio-dos-quatro-cavalos.vercel.app/#p.p...b.b-b.b...p.p"
+          >Abrir a troca de lados ↗</a
+        ><a href="/travessia-do-rio/">Travessia do Rio →</a><a href="/projetos/">Todos os projetos →</a>
+      </nav>
+    </main>
+    <footer id="contato">
+      <div class="wrap footer-inner">
+        <div>
+          <a href="/" class="logo"
+            ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+              />
+              <path
+                d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
+          >
+          <p>Professor de Matemática e Robótica<br />Campinas, SP</p>
+        </div>
+        <div class="foot-links">
+          <a href="mailto:DaviCardosoProf@gmail.com"
+            >DaviCardosoProf@gmail.com<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <path d="m3 6 9 7 9-7" /></svg></a
+          ><a href="https://github.com/DaviCardosoProf"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

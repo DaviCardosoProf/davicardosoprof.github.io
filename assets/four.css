@@ -1,0 +1,94 @@
+@import "./lab.css";
+.chaos {
+  --paper: #030917;
+  --ink: #f6fbff;
+  --sub: #bdd2eb;
+  --accent: #0cf1d6;
+  --on: #001529;
+  --line: #49647f;
+  --tint: #09182c;
+  color-scheme: dark;
+}
+.lights {
+  --paper: #03102c;
+  --ink: #fafbff;
+  --sub: #cce3ff;
+  --accent: #ffda00;
+  --on: #04102d;
+  --line: #305690;
+  --tint: #081b41;
+  color-scheme: dark;
+}
+.knights {
+  --paper: #231008;
+  --ink: #fff5e0;
+  --sub: #ffe4bd;
+  --accent: #ffd579;
+  --on: #271403;
+  --line: #885731;
+  --tint: #331a0e;
+  color-scheme: dark;
+}
+.river {
+  --paper: #fffdf3;
+  --ink: #013a21;
+  --sub: #134e32;
+  --accent: #006e38;
+  --on: #fff;
+  --line: #afcbb6;
+  --tint: #e0f5eb;
+}
+.lab-intro {
+  background: var(--paper);
+}
+.river .lab-intro {
+  background: linear-gradient(160deg, #ccf2ff, #fcffe9);
+}
+.knights .lab-intro {
+  background: radial-gradient(ellipse at 63% 22%, #663519, transparent 70%), #1e0d06;
+}
+.lights .lab-intro {
+  background: radial-gradient(ellipse at 66% 45%, #072c68, transparent 70%), #030c23;
+}
+.lab-pitch h1 {
+  font-size: clamp(44px, 5.8vw, 84px);
+}
+.lab-pitch em {
+  font-size: 1.44em;
+}
+.knights .lab-pitch h1 {
+  font-family: Georgia, serif;
+  letter-spacing: -0.04em;
+  line-height: 1.04;
+}
+.knights .lab-pitch em {
+  font-size: 1.08em;
+  letter-spacing: -0.05em;
+}
+.lab-art {
+  width: 59%;
+  right: -6%;
+  max-height: 100%;
+  object-fit: contain;
+  mask-image: radial-gradient(ellipse, #000 48%, transparent 72%);
+}
+.chaos .lab-art {
+  mask-image: radial-gradient(ellipse, #000 64%, transparent 90%);
+}
+.lab-pitch .secondary {
+  background: var(--paper);
+  color: var(--ink);
+}
+.lab-pitch .btn:hover {
+  filter: brightness(1.1);
+}
+@media (max-width: 780px) {
+  .lab-pitch h1 {
+    font-size: clamp(34px, 9vw, 61px);
+  }
+  .lab-pitch .lab-art {
+    margin: 2px auto;
+    width: min(94%, 380px);
+    max-height: 42svh;
+  }
+}

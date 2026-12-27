@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Travessia do Rio | Davi Cardoso</title>
+    <meta
+      name="description"
+      content="Leve o lobo, a cabra e o repolho à outra margem. Quem pode ficar junto quando a barqueira se afasta?"
+    />
+    <link rel="canonical" href="https://davicardosoprof.github.io/travessia-do-rio/" />
+    <meta property="og:title" content="Travessia do Rio | Davi Cardoso" />
+    <meta
+      property="og:description"
+      content="Leve o lobo, a cabra e o repolho à outra margem. Quem pode ficar junto quando a barqueira se afasta?"
+    />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/atividades.css" />
+    <script src="/assets/site.js" defer></script>
+    <meta
+      property="og:image"
+      content="https://davicardosoprof.github.io/assets/img/travessia-do-rio-capa.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/assets/jogos.css" />
+    <link rel="stylesheet" href="/assets/four.css" />
+    <script defer src="/assets/jogos.js"></script>
+    <script defer src="/assets/four.js"></script>
+  </head>
+  <body class="river" id="inicio">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header>
+      <div class="wrap bar">
+        <a href="/" class="logo" aria-label="Davi Cardoso, início"
+          ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+            <path
+              fill-rule="evenodd"
+              d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+            />
+            <path
+              d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          <svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 6h18M3 12h18M3 18h18" /></svg
+          ><svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav id="nav" aria-label="Navegação principal">
+          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
+          ><a href="#professores">Para professores</a
+          ><a class="nav-cta" href="/"
+            >Portfólio<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="lab-intro">
+        <div class="wrap lab-pitch">
+          <div class="kicker">Lógica e estratégia</div>
+          <h1>Travessia <em>do Rio</em></h1>
+          <img class="lab-art" src="/assets/img/barqueira.webp" alt="" fetchpriority="high" />
+          <p>
+            Leve o lobo, a cabra e o repolho à outra margem. Quem pode ficar junto quando a barqueira se
+            afasta?
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="https://travessia-do-rio.vercel.app/" target="_blank" rel="noopener"
+              >Iniciar travessia <span aria-hidden="true">↗</span></a
+            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+          </div>
+        </div>
+      </section>
+      <section class="lab-demo" id="como-jogar">
+        <div class="wrap trial">
+          <div>
+            <div class="kicker">Experimente aqui</div>
+            <h2>Quem deve ir primeiro?</h2>
+            <p>
+              Experimente cada passageiro. O lobo não pode ficar com a cabra sem a barqueira. A cabra também
+              não pode ficar com o repolho.
+            </p>
+            <div class="actions" hidden>
+              <button class="btn primary" type="button">Testar passageiro</button
+              ><button type="button" class="btn secondary">Reiniciar</button>
+            </div>
+            <noscript
+              ><a class="btn primary" href="https://travessia-do-rio.vercel.app/#0-7-1-36-2.0"
+                >Continuar após a primeira volta</a
+              ></noscript
+            >
+          </div>
+          <figure hidden>
+            <canvas width="810" height="540" aria-hidden="true"></canvas>
+            <figcaption role="status"></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap j-steps" aria-label="Como explorar">
+        <article>
+          <b aria-hidden="true">1</b>
+          <div>
+            <h2>Planeje a primeira ida</h2>
+            <p>Escolha um passageiro. Confira quem ficará na margem sem a barqueira antes de atravessar.</p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">2</b>
+          <div>
+            <h2>Pense na volta</h2>
+            <p>
+              A barqueira pode voltar sozinha ou trazer alguém. Em que momento é preciso voltar com a cabra?
+            </p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">3</b>
+          <div>
+            <h2>Invente novas regras</h2>
+            <p>
+              Em Criar desafio, altere os pares proibidos e as vagas. Compare as soluções com as da turma.
+            </p>
+          </div>
+        </article>
+      </section>
+      <section id="professores" class="j-guide">
+        <div class="wrap j-lesson">
+          <figure class="screens">
+            <div role="group" aria-label="Telas da aplicação" hidden>
+              <button
+                type="button"
+                data-wide="ri-game"
+                data-slim="ri-game-m"
+                data-description="Toque em um passageiro para embarcar. A cabra pode atravessar primeiro."
+                aria-pressed="true"
+              >
+                Travessia</button
+              ><button
+                type="button"
+                data-wide="ri-list"
+                data-slim="ri-list-m"
+                data-description="Os três cenários mudam a capacidade do barco ou as condições de segurança."
+                aria-pressed="false"
+              >
+                Desafios</button
+              ><button
+                type="button"
+                data-wide="ri-edit"
+                data-slim="ri-edit-m"
+                data-description="Escolha quem participa, o número de vagas e os pares proibidos."
+                aria-pressed="false"
+              >
+                Criação</button
+              ><button
+                type="button"
+                data-wide="ri-win"
+                data-slim="ri-win-m"
+                data-description="Confira o total de viagens e reveja as jogadas."
+                aria-pressed="false"
+              >
+                Chegada
+              </button>
+            </div>
+            <a class="enlarge" href="/assets/img/ri-game.png" aria-label="Ampliar captura de tela">
+              <picture
+                ><source
+                  media="(max-width:600px)"
+                  width="390"
+                  height="844"
+                  srcset="/assets/img/ri-game-m.png"
+                />
+                <img
+                  width="1366"
+                  height="768"
+                  loading="lazy"
+                  src="/assets/img/ri-game.png"
+                  alt="Toque em um passageiro para embarcar. A cabra pode atravessar primeiro."
+                />
+              </picture>
+              <span aria-hidden="true"
+                ><svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
+            ></a>
+            <figcaption aria-live="polite">
+              Toque em um passageiro para embarcar. A cabra pode atravessar primeiro.
+            </figcaption>
+            <dialog aria-label="Tela ampliada">
+              <button type="button" aria-label="Fechar ampliação">
+                Fechar <span aria-hidden="true">×</span>
+              </button>
+            </dialog>
+          </figure>
+          <div>
+            <div class="kicker">Para professores</div>
+            <h2>Por que a cabra precisa voltar?</h2>
+            <p>
+              Peça às duplas que anotem quem ficou em cada margem depois de cada viagem. Identifiquem o
+              momento em que voltar com um passageiro permite avançar.
+            </p>
+            <details>
+              <summary>Por que começar pela cabra?</summary>
+              <p>
+                Levar o lobo deixa a cabra com o repolho. Levar o repolho deixa o lobo com a cabra. A única
+                dupla segura é lobo e repolho.
+              </p>
+            </details>
+            <details>
+              <summary>Como justificar sete viagens?</summary>
+              <p>
+                A primeira ida e a última precisam levar a cabra. Para transportar também o lobo e o repolho,
+                são necessárias quatro idas. Entre elas há três voltas.
+              </p>
+            </details>
+            <a class="btn primary" href="/materiais/#travessia-do-rio">Folha de atividade</a>
+          </div>
+        </div>
+      </section>
+      <nav class="wrap j-links" aria-label="Outros caminhos">
+        <a target="_blank" rel="noopener" href="https://travessia-do-rio.vercel.app/#0-7-1-36-2.0"
+          >Continuar após a primeira volta ↗</a
+        ><a href="/desafio-dos-quatro-cavalos/">Desafio dos Quatro Cavalos →</a
+        ><a href="/projetos/">Todos os projetos →</a>
+      </nav>
+    </main>
+    <footer id="contato">
+      <div class="wrap footer-inner">
+        <div>
+          <a href="/" class="logo"
+            ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+              />
+              <path
+                d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
+          >
+          <p>Professor de Matemática e Robótica<br />Campinas, SP</p>
+        </div>
+        <div class="foot-links">
+          <a href="mailto:DaviCardosoProf@gmail.com"
+            >DaviCardosoProf@gmail.com<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <path d="m3 6 9 7 9-7" /></svg></a
+          ><a href="https://github.com/DaviCardosoProf"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

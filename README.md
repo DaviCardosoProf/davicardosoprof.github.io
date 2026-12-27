@@ -8,6 +8,15 @@ Crio jogos e simulações para explorar problemas de matemática em sala de aula
 
 Na [página inicial](https://davicardosoprof.github.io/), arraste o nó de trevo ou use as setas com o modelo em foco. Selecione o nome para entender como o fio dá voltas em uma superfície em forma de boia. As setas ao lado do nome alternam entre três nós. A tecla `Home` restaura a vista inicial.
 
+## Quatro investigações para a turma
+
+| Projeto | Pergunta para a aula | Material |
+| --- | --- | --- |
+| [Jogo do Caos](https://davicardosoprof.github.io/jogo-do-caos/) | O acaso pode desenhar a mesma figura? | [Atividade A4](https://davicardosoprof.github.io/materiais/#jogo-do-caos) |
+| [Problema das Luzes](https://davicardosoprof.github.io/problema-das-luzes/) | Acender mais luzes pode ajudar? | [Atividade A4](https://davicardosoprof.github.io/materiais/#problema-das-luzes) |
+| [Desafio dos Quatro Cavalos](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/) | Por que a troca exige 16 saltos? | [Atividade A4](https://davicardosoprof.github.io/materiais/#desafio-dos-quatro-cavalos) |
+| [Travessia do Rio](https://davicardosoprof.github.io/travessia-do-rio/) | Por que a cabra precisa voltar? | [Atividade A4](https://davicardosoprof.github.io/materiais/#travessia-do-rio) |
+
 ## Duas experiências para abrir a aula
 
 | [Stop Algébrico](https://davicardosoprof.github.io/stop-algebrico/) | [Jogo da Vida](https://davicardosoprof.github.io/jogo-da-vida/) |

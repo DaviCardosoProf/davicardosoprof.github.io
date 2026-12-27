@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Problema das Luzes | Davi Cardoso</title>
+    <meta
+      name="description"
+      content="Um toque muda várias luzes de uma vez. Descubra como apagar o painel com o menor número de toques."
+    />
+    <link rel="canonical" href="https://davicardosoprof.github.io/problema-das-luzes/" />
+    <meta property="og:title" content="Problema das Luzes | Davi Cardoso" />
+    <meta
+      property="og:description"
+      content="Um toque muda várias luzes de uma vez. Descubra como apagar o painel com o menor número de toques."
+    />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/atividades.css" />
+    <script src="/assets/site.js" defer></script>
+    <meta
+      property="og:image"
+      content="https://davicardosoprof.github.io/assets/img/problema-das-luzes-capa.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/assets/jogos.css" />
+    <link rel="stylesheet" href="/assets/four.css" />
+    <script defer src="/assets/jogos.js"></script>
+    <script defer src="/assets/four.js"></script>
+  </head>
+  <body class="lights" id="inicio">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header>
+      <div class="wrap bar">
+        <a href="/" class="logo" aria-label="Davi Cardoso, início"
+          ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+            <path
+              fill-rule="evenodd"
+              d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+            />
+            <path
+              d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          <svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 6h18M3 12h18M3 18h18" /></svg
+          ><svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav id="nav" aria-label="Navegação principal">
+          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
+          ><a href="#professores">Para professores</a
+          ><a class="nav-cta" href="/"
+            >Portfólio<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="lab-intro">
+        <div class="wrap lab-pitch">
+          <div class="kicker">Lógica e paridade</div>
+          <h1>Problema das <em>Luzes</em></h1>
+          <img class="lab-art" src="/assets/img/lampada.webp" alt="" fetchpriority="high" />
+          <p>
+            Um toque muda várias luzes de uma vez. Descubra como apagar o painel com o menor número de toques.
+          </p>
+          <div class="actions">
+            <a
+              class="btn primary"
+              href="https://problema-das-luzes.vercel.app/"
+              target="_blank"
+              rel="noopener"
+              >Apagar as luzes <span aria-hidden="true">↗</span></a
+            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+          </div>
+        </div>
+      </section>
+      <section class="lab-demo" id="como-jogar">
+        <div class="wrap trial">
+          <div>
+            <div class="kicker">Experimente aqui</div>
+            <h2>E se uma luz mudar duas vezes?</h2>
+            <p>
+              O centro e seus quatro vizinhos estão acesos. Toque no centro duas vezes e observe o painel após
+              cada toque.
+            </p>
+            <div class="actions" hidden>
+              <button class="btn primary" type="button">Tocar no centro</button
+              ><button type="button" class="btn secondary">Reiniciar</button>
+            </div>
+            <noscript
+              ><a class="btn primary" href="https://problema-das-luzes.vercel.app/#5-0-15259182"
+                >Resolver Órbita</a
+              ></noscript
+            >
+          </div>
+          <figure hidden>
+            <canvas width="810" height="540" aria-hidden="true"></canvas>
+            <figcaption role="status"></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap j-steps" aria-label="Como explorar">
+        <article>
+          <b aria-hidden="true">1</b>
+          <div>
+            <h2>Comece pelo centro</h2>
+            <p>Abra Primeiro toque. Quais luzes mudam se você tocar na casa central?</p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">2</b>
+          <div>
+            <h2>Experimente a borda</h2>
+            <p>Em Zigue-zague, compare os efeitos de um toque no canto e de outro no meio.</p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">3</b>
+          <div>
+            <h2>Desenhe uma fase</h2>
+            <p>Crie um desafio no editor. Investigue como a escolha entre cruz e X altera a solução.</p>
+          </div>
+        </article>
+      </section>
+      <section id="professores" class="j-guide">
+        <div class="wrap j-lesson">
+          <figure class="screens">
+            <div role="group" aria-label="Telas da aplicação" hidden>
+              <button
+                type="button"
+                data-wide="lu-list"
+                data-slim="lu-list-m"
+                data-description="Três painéis com tamanhos e soluções diferentes."
+                aria-pressed="true"
+              >
+                Desafios</button
+              ><button
+                type="button"
+                data-wide="lu-play"
+                data-slim="lu-play-m"
+                data-description="O primeiro toque sugerido apaga o centro e acende quatro vizinhas."
+                aria-pressed="false"
+              >
+                Órbita</button
+              ><button
+                type="button"
+                data-wide="lu-guide"
+                data-slim="lu-guide-m"
+                data-description="Compare o antes e o depois. A quantidade de luzes acesas pode aumentar durante uma solução mínima."
+                aria-pressed="false"
+              >
+                Solução guiada</button
+              ><button
+                type="button"
+                data-wide="lu-create"
+                data-slim="lu-create-m"
+                data-description="Escolha a grade, a vizinhança e a posição inicial antes de testar a fase."
+                aria-pressed="false"
+              >
+                Editor
+              </button>
+            </div>
+            <a class="enlarge" href="/assets/img/lu-list.png" aria-label="Ampliar captura de tela">
+              <picture
+                ><source
+                  media="(max-width:600px)"
+                  width="390"
+                  height="844"
+                  srcset="/assets/img/lu-list-m.png"
+                />
+                <img
+                  width="1366"
+                  height="768"
+                  loading="lazy"
+                  src="/assets/img/lu-list.png"
+                  alt="Três painéis com tamanhos e soluções diferentes."
+                />
+              </picture>
+              <span aria-hidden="true"
+                ><svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
+            ></a>
+            <figcaption aria-live="polite">Três painéis com tamanhos e soluções diferentes.</figcaption>
+            <dialog aria-label="Tela ampliada">
+              <button type="button" aria-label="Fechar ampliação">
+                Fechar <span aria-hidden="true">×</span>
+              </button>
+            </dialog>
+          </figure>
+          <div>
+            <div class="kicker">Para professores</div>
+            <h2>Acender mais luzes pode ajudar?</h2>
+            <p>
+              Abra Órbita e registre a quantidade de luzes acesas. Peça uma previsão antes de mostrar o
+              primeiro passo da solução guiada.
+            </p>
+            <details>
+              <summary>Por que passar de 13 para 16?</summary>
+              <p>
+                O centro apaga e as quatro vizinhas acendem. Agora cada um dos quatro toques no meio de uma
+                borda apaga quatro luzes.
+              </p>
+            </details>
+            <details>
+              <summary>A ordem dos toques importa?</summary>
+              <p>
+                O resultado de cada luz depende de quantas vezes ela mudou. Uma quantidade par de inversões
+                preserva seu estado. A ordem altera as etapas intermediárias.
+              </p>
+            </details>
+            <a class="btn primary" href="/materiais/#problema-das-luzes">Folha de atividade</a>
+          </div>
+        </div>
+      </section>
+      <nav class="wrap j-links" aria-label="Outros caminhos">
+        <a target="_blank" rel="noopener" href="https://problema-das-luzes.vercel.app/#5-0-15259182"
+          >Resolver Órbita ↗</a
+        ><a href="/jogo-do-caos/">Jogo do Caos →</a><a href="/projetos/">Todos os projetos →</a>
+      </nav>
+    </main>
+    <footer id="contato">
+      <div class="wrap footer-inner">
+        <div>
+          <a href="/" class="logo"
+            ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+              />
+              <path
+                d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
+          >
+          <p>Professor de Matemática e Robótica<br />Campinas, SP</p>
+        </div>
+        <div class="foot-links">
+          <a href="mailto:DaviCardosoProf@gmail.com"
+            >DaviCardosoProf@gmail.com<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <path d="m3 6 9 7 9-7" /></svg></a
+          ><a href="https://github.com/DaviCardosoProf"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
