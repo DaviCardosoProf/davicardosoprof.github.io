@@ -849,3 +849,9 @@ footer {
     margin-bottom: 0;
   }
 }
+.resume article a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.13em;
+  font-weight: 640;
+}
