@@ -1,48 +1,46 @@
 <!doctype html>
-<html lang="pt-BR"
-  ><head
-    ><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title
-      >Jogo da Vida | Davi Cardoso</title
-    >
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jogo da Vida | Davi Cardoso</title>
     <meta
       name="description"
-      content="Desenhe células e descubra como regras simples criam padrões complexos no autômato celular de Conway." /><link
-      rel="canonical"
-      href="https://davicardosoprof.github.io/jogo-da-vida/" /><meta
-      property="og:title"
-      content="Jogo da Vida | Davi Cardoso" /><meta
+      content="Desenhe células e descubra como regras simples criam padrões complexos no autômato celular de Conway."
+    />
+    <link rel="canonical" href="https://davicardosoprof.github.io/jogo-da-vida/" />
+    <meta property="og:title" content="Jogo da Vida | Davi Cardoso" />
+    <meta
       property="og:description"
-      content="Desenhe células e descubra como regras simples criam padrões complexos no autômato celular de Conway." /><meta
-      property="og:locale"
-      content="pt_BR" /><meta property="og:type" content="website" /><link
-      rel="icon"
-      href="/assets/dc.svg"
-      type="image/svg+xml" />
-    <link
-      rel="preload"
-      href="/assets/fonts/outfit-normal.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin /><link rel="stylesheet" href="/assets/site.css" /><link
-      rel="stylesheet"
-      href="/assets/atividades.css" /><script src="/assets/site.js" defer></script
-  ></head>
-  <body class="life" id="inicio"
-    ><a class="skip" href="#conteudo">Pular para o conteúdo</a>
-    <header
-      ><div class="wrap bar"
-        ><a href="/" class="logo" aria-label="Davi Cardoso, início"
-          ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+      content="Desenhe células e descubra como regras simples criam padrões complexos no autômato celular de Conway."
+    />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/jogos.css" />
+    <script src="/assets/site.js" defer></script>
+    <script src="/assets/jogos.js" defer></script>
+  </head>
+  <body class="life" id="inicio">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header>
+      <div class="wrap bar">
+        <a href="/" class="logo" aria-label="Davi Cardoso, início">
+          <svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
             <path
               fill-rule="evenodd"
               d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
             />
             <path
               d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
-            /></svg
-          ><span>Davi Cardoso</span></a
-        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"
-          ><svg
+            />
+          </svg>
+          <span>Davi Cardoso</span>
+        </a>
+        <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          <svg
             aria-hidden="true"
             class="ico"
             viewBox="0 0 24 24"
@@ -63,145 +61,15 @@
             stroke-linecap="round"
             stroke-linejoin="round"
           >
-            <path d="m5 5 14 14M5 19 19 5" /></svg></button
-        ><nav id="nav" aria-label="Navegação principal"
-          ><a href="#inicio" aria-current="page">Início</a><a href="#padroes">Padrões</a
-          ><a href="#regras">Regras</a
-          ><a class="nav-cta" href="/"
-            >Portfólio<svg
-              aria-hidden="true"
-              class="ico"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a></nav></div
-    ></header>
-    <main id="conteudo">
-      <section class="wrap life-hero"
-        ><div class="title-block"
-          ><div class="kicker">Autômato celular</div><h1>Jogo da<strong>Vida.</strong></h1
-          ><p>Desenhe células e descubra como regras simples criam padrões complexos.</p></div
-        ><div class="life-art" aria-hidden="true"
-          ><canvas class="life-preview" width="1020" height="780"></canvas></div
-        ><div class="actions"
-          ><a
-            class="btn primary launch"
-            href="https://jogo-da-vida-inky.vercel.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Abrir simulador (abre em nova aba)"
-            ><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M5 4v16a1 1 0 0 0 1.5.86l14-8a1 1 0 0 0 0-1.72l-14-8A1 1 0 0 0 5 4Z" /></svg
-            >Abrir simulador</a
-          ><a class="btn secondary" href="#regras">Ver regras</a></div
-        ></section
-      >
-      <section class="patterns" id="padroes"
-        ><div class="wrap"
-          ><h2>Padrões para explorar</h2
-          ><ul
-            ><li
-              ><svg aria-hidden="true" viewBox="0 0 48 48" fill="currentColor">
-                <rect width="10" height="10" rx="1" x="19" y="7" />
-                <rect width="10" height="10" rx="1" x="31" y="19" />
-                <rect width="10" height="10" rx="1" x="7" y="31" />
-                <rect width="10" height="10" rx="1" x="19" y="31" />
-                <rect width="10" height="10" rx="1" x="31" y="31" /></svg
-              ><div><strong>Planador</strong><span>Desloca-se na diagonal.</span></div></li
-            ><li
-              ><svg aria-hidden="true" viewBox="0 0 48 48" fill="currentColor">
-                <rect width="10" height="10" rx="1" x="13" y="13" />
-                <rect width="10" height="10" rx="1" x="25" y="13" />
-                <rect width="10" height="10" rx="1" x="13" y="25" />
-                <rect width="10" height="10" rx="1" x="25" y="25" /></svg
-              ><div><strong>Bloco</strong><span>Permanece estável.</span></div></li
-            ><li
-              ><svg aria-hidden="true" viewBox="0 0 48 48" fill="currentColor">
-                <rect width="10" height="10" rx="1" x="7" y="19" />
-                <rect width="10" height="10" rx="1" x="19" y="19" />
-                <rect width="10" height="10" rx="1" x="31" y="19" /></svg
-              ><div><strong>Pisca-pisca</strong><span>Alterna entre duas posições.</span></div></li
-            ></ul
-          ></div
-        ></section
-      >
-      <section class="how" id="regras"
-        ><div class="wrap"
-          ><h2>Regras do Jogo da Vida</h2
-          ><p
-            >Na grade de John Conway, cada célula tem oito vizinhas. A cada geração, todas as células mudam ao
-            mesmo tempo. É a configuração inicial que determina como o padrão evolui.</p
-          ><div class="steps">
-            <article
-              ><h3><b>1</b>Nascimento</h3
-              ><p>Uma célula vazia ganha vida quando tem exatamente três vizinhas vivas.</p></article
-            >
-            <article
-              ><h3><b>2</b>Sobrevivência</h3
-              ><p>Uma célula viva continua viva com duas ou três vizinhas vivas.</p></article
-            >
-            <article
-              ><h3><b>3</b>Morte</h3
-              ><p>Com menos de duas ou mais de três vizinhas vivas, uma célula viva morre.</p></article
-            ></div
-          ></div
-        ></section
-      >
-      <section class="wrap callout"
-        ><div
-          ><h2>Uma previsão antes de começar</h2
-          ><p
-            >No simulador, desenhe três células vivas em linha. Antes de avançar uma geração, peça à turma que
-            desenhe a próxima configuração e explique a previsão.</p
-          ></div
-        ><a class="btn primary" href="/materiais/#jogo-da-vida"
-          >Folha de atividade
-          <svg
-            aria-hidden="true"
-            class="ico"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M5 19 19 5M5 5h14v14" /></svg></a></section
-    ></main>
-    <footer id="contato"
-      ><div class="wrap footer-inner"
-        ><div
-          ><a href="/" class="logo"
-            ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
-              <path
-                fill-rule="evenodd"
-                d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
-              />
-              <path
-                d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
-              /></svg
-            ><span>Davi Cardoso</span></a
-          ><p>Professor de Matemática e Robótica<br />Campinas, SP</p></div
-        ><div class="foot-links"
-          ><a href="mailto:DaviCardosoProf@gmail.com"
-            >DaviCardosoProf@gmail.com<svg
-              aria-hidden="true"
-              class="ico"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <rect x="2" y="5" width="20" height="14" rx="2" />
-              <path d="m3 6 9 7 9-7" /></svg></a
-          ><a href="https://github.com/DaviCardosoProf"
-            >GitHub
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav id="nav" aria-label="Navegação principal">
+          <a href="#inicio" aria-current="page">Início</a>
+          <a href="#padroes">Padrões</a>
+          <a href="#professores">Para professores</a>
+          <a class="nav-cta" href="/">
+            Portfólio
             <svg
               aria-hidden="true"
               class="ico"
@@ -212,5 +80,195 @@
               stroke-linecap="round"
               stroke-linejoin="round"
             >
-              <path d="M5 19 19 5M5 5h14v14" /></svg></a></div></div></footer></body
-></html>
+              <path d="M5 19 19 5M5 5h14v14" />
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="j-stage">
+        <div class="wrap j-layout">
+          <div class="j-copy">
+            <div class="kicker">Autômato de Conway</div>
+            <h1>
+              Jogo da
+              <br />
+              <em>Vida.</em>
+            </h1>
+            <p>Três células podem mudar de posição sem mudar de quantidade? Avance e observe.</p>
+            <div class="actions">
+              <a
+                class="btn primary launch"
+                href="https://jogo-da-vida-inky.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M6 4L20 12 6 20Z" />
+                </svg>
+                Iniciar simulação
+              </a>
+              <a class="btn secondary" href="#professores">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 6C8 3 5 3 2 4v15c3-1 6-1 10 1 4-2 7-2 10-1V4c-3-1-6-1-10 2v14" />
+                </svg>
+                Guia de aula
+              </a>
+            </div>
+          </div>
+          <section class="try" aria-label="Teste o pisca-pisca">
+            <div class="chips run">
+              <span id="generation">Geração 0</span>
+              <span>3 células vivas</span>
+            </div>
+            <div role="img" class="cells first" aria-label="Três células vivas em linha horizontal">
+              <i></i>
+              <i></i>
+              <i></i>
+              <strong>?</strong>
+            </div>
+            <p role="status">A casa marcada vai ganhar vida?</p>
+            <div class="try-controls">
+              <button id="prev" disabled>
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M20 12H4m7-7-7 7 7 7" />
+                </svg>
+                Voltar
+              </button>
+              <button id="next">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 12h16m-7-7 7 7-7 7" />
+                </svg>
+                <span>Avançar</span>
+              </button>
+            </div>
+          </section>
+        </div>
+      </section>
+      <section class="wrap j-steps" id="padroes" aria-label="Padrões para explorar">
+        <article>
+          <b aria-hidden="true">1</b>
+          <div>
+            <h2>Bloco</h2>
+            <p>
+              Quatro células formam um quadrado. Conte as vizinhas de cada uma. Por que nenhuma desaparece?
+            </p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">2</b>
+          <div>
+            <h2>Pisca-pisca</h2>
+            <p>
+              Avance duas gerações e compare os desenhos. Uma população constante garante uma figura imóvel?
+            </p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">3</b>
+          <div>
+            <h2>Planador</h2>
+            <p>
+              Marque a posição inicial. Após quatro gerações, a figura tem a mesma forma. Onde ela está agora?
+            </p>
+          </div>
+        </article>
+      </section>
+      <section class="j-guide" id="professores">
+        <div class="wrap j-lesson">
+          <picture>
+            <source media="(max-width:600px)" width="390" height="844" srcset="/assets/img/vida-mobile.png" />
+            <img
+              width="1366"
+              height="768"
+              loading="lazy"
+              src="/assets/img/vida-home.png"
+              alt="Pulsar com 48 células na grade do simulador, pausado na geração zero"
+            />
+          </picture>
+          <div>
+            <div class="kicker">7º ano · Robótica</div>
+            <h2 id="regras">O que fez a célula nascer?</h2>
+            <p>
+              Marque uma posição com a seta e conte as oito vizinhas, inclusive as diagonais. Antes de
+              avançar, peça à turma que preveja o resultado.
+            </p>
+            <details>
+              <summary>Consultar regras e testar um erro</summary>
+              <p>
+                Uma casa vazia ganha vida com exatamente três vizinhas vivas. Uma célula viva sobrevive com
+                duas ou três. Todas mudam juntas. Se um programa permitir nascer com duas, qual casa ao lado
+                de um bloco revela o erro? Corrija a condição e teste outra vez.
+              </p>
+            </details>
+            <a class="btn primary" href="/materiais/#jogo-da-vida">
+              <svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 6C8 3 5 3 2 4v15c3-1 6-1 10 1 4-2 7-2 10-1V4c-3-1-6-1-10 2v14" />
+              </svg>
+              Folha de atividade
+            </a>
+            <details>
+              <summary>Acessibilidade e uso sem internet</summary>
+              <p>
+                Espaço inicia e pausa. As setas avançam e voltam. Com foco na grade, use Shift e as setas para
+                selecionar uma posição e Enter para editá-la. Antes da aula, abra a aplicação com internet e
+                aguarde a carga completa. Teste sem rede no mesmo navegador. Os dados ficam nesse dispositivo.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap j-links">
+      <a href="/">← Portfólio de Davi Cardoso</a>
+      <a href="/projetos/">Todos os projetos</a>
+      <a href="/stop-algebrico/">Stop Algébrico →</a>
+    </footer>
+  </body>
+</html>

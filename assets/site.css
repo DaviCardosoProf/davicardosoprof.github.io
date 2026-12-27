@@ -420,15 +420,15 @@ nav > [aria-current]:after {
   top: -20%;
 }
 .stop-tile .visual {
-  background: linear-gradient(135deg, #ffe9be, #ff9a5a);
+  background: radial-gradient(ellipse at 50% 42%, #fff 5%,#e2ecff 95%);
 }
 .stop-tile .art {
-  width: 76%;
-  left: 12%;
-  top: -33%;
-  mix-blend-mode: multiply;
-  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 94%, transparent);
+  inset: 4% 0;
+  width: 100%;
+  height: 92%;
+  background: url(img/relogio.svg) center/contain no-repeat;
 }
+.stop-tile .art:before {display:none;}
 .math-tile .art {
   top: -27%;
 }

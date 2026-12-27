@@ -71,38 +71,21 @@ all(".print").forEach(
     }),
 );
 window.addEventListener("afterprint", () => document.body.classList.remove("chosen"));
-function constellation(x, y) {
-  let a = Math.min(Math.abs(x), Math.abs(y)),
-    b = Math.max(Math.abs(x), Math.abs(y));
-  return (
-    ((b === 3 || b === 10 || b === 15) && a <= 1) ||
-    (b === 5 && a === 5) ||
-    ((a === b - 1 || a === b - 3) && b > 2 && b < 10) ||
-    (a === 0 && b < 3) ||
-    (a === 2 && b === 4) ||
-    ((a === 7 || a === 9) && b === 12) ||
-    ((a === 2 || a === 4 || a === 6) && b === 8) ||
-    (b === 14 && a === 2) ||
-    (a === 4 && b === 13) ||
-    (b === 11 && a === 5) ||
-    (a === b && (b === 10 || b === 14)) ||
-    (b === 6 && a === 0) ||
-    (b === 9 && a === 4) ||
-    (b === 18 && a <= 1) ||
-    (b === 17 && a === 2)
-  );
+function pulsar(x,y) {
+  const a=Math.abs(x), b=Math.abs(y);
+  return ((a===1||a===6)&&b>=2&&b<=4) || ((b===1||b===6)&&a>=2&&a<=4);
 }
 all(".life-preview").forEach((canvas) => {
   const ctx = canvas.getContext("2d");
-  ctx.fillStyle = "#001a17";
+  ctx.fillStyle = "#06100f";
   ctx.fillRect(0, 0, canvas.width, canvas.height);
-  const unit = canvas.width / (canvas.width === 710 ? 60 : 51);
+  const unit = canvas.width / (canvas.width === 710 ? 28 : 51);
   for (let i = -30; i <= 30; i++)
     for (let j = -18; j <= 18; j++) {
-      const alive = constellation(i, j);
+      const alive = pulsar(i, j);
       ctx.shadowColor = "#06ffa6";
       ctx.shadowBlur = alive ? 14 : 0;
-      ctx.fillStyle = alive ? ((i + j) % 3 === 0 ? "#bcffd5" : "#34f89b") : "#00241f";
+      ctx.fillStyle = alive ? ((i + j) % 3 === 0 ? "#bcffd5" : "#56f5a2") : "#00241f";
       ctx.fillRect(
         canvas.width / 2 + (i - 0.5) * unit,
         canvas.height / 2 + (j - 0.5) * unit,
