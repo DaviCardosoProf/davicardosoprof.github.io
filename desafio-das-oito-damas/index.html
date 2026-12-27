@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Desafio das Oito Damas | Davi Cardoso</title>
+    <meta
+      name="description"
+      content="Oito peças, 64 casas e 92 soluções. Você consegue colocar as damas sem que uma ameace a outra?"
+    />
+    <link rel="canonical" href="https://davicardosoprof.github.io/desafio-das-oito-damas/" />
+    <meta property="og:title" content="Desafio das Oito Damas | Davi Cardoso" />
+    <meta
+      property="og:description"
+      content="Oito peças, 64 casas e 92 soluções. Você consegue colocar as damas sem que uma ameace a outra?"
+    />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
+    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/site.css" />
+    <link rel="stylesheet" href="/assets/atividades.css" />
+    <script src="/assets/site.js" defer></script>
+    <meta
+      property="og:image"
+      content="https://davicardosoprof.github.io/assets/img/desafio-das-oito-damas-capa.png"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/assets/jogos.css" />
+    <link rel="stylesheet" href="/assets/games.css" />
+    <script defer src="/assets/jogos.js"></script>
+    <script defer src="/assets/games.js"></script>
+  </head>
+  <body class="chess" id="inicio">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header>
+      <div class="wrap bar">
+        <a href="/" class="logo" aria-label="Davi Cardoso, início"
+          ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+            <path
+              fill-rule="evenodd"
+              d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+            />
+            <path
+              d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          <svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 6h18M3 12h18M3 18h18" /></svg
+          ><svg
+            aria-hidden="true"
+            class="ico"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav id="nav" aria-label="Navegação principal">
+          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
+          ><a href="#professores">Para professores</a
+          ><a class="nav-cta" href="/"
+            >Portfólio<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo">
+      <section class="lab-intro">
+        <div class="wrap lab-pitch">
+          <div class="kicker">Xadrez e lógica</div>
+          <h1>Desafio das <em>Oito Damas</em></h1>
+          <img class="lab-art" src="/assets/img/rainha.webp" alt="" fetchpriority="high" />
+          <p>
+            Oito peças, 64 casas e 92 soluções. Você consegue colocar as damas sem que uma ameace a outra?
+          </p>
+          <div class="actions">
+            <a
+              class="btn primary"
+              href="https://desafio-das-oito-damas.vercel.app/"
+              target="_blank"
+              rel="noopener"
+              >Iniciar desafio <span aria-hidden="true">↗</span></a
+            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+          </div>
+        </div>
+      </section>
+      <section class="lab-demo" id="como-jogar">
+        <div class="wrap trial">
+          <div>
+            <div class="kicker">Experimente aqui</div>
+            <h2>Onde cabe a próxima dama?</h2>
+            <p>
+              Comece com uma dama em a2. Procure uma casa segura na coluna b antes de revelar a próxima peça.
+            </p>
+            <div class="actions" hidden>
+              <button class="btn primary" type="button">Colocar dama</button
+              ><button type="button" class="btn secondary">Reiniciar</button>
+            </div>
+            <noscript
+              ><a class="btn primary" href="https://desafio-das-oito-damas.vercel.app/#4/c/0/8"
+                >Começar com a dama em a2</a
+              ></noscript
+            >
+          </div>
+          <figure hidden>
+            <canvas width="810" height="540" aria-hidden="true"></canvas>
+            <figcaption role="status"></figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="wrap j-steps" aria-label="Como explorar">
+        <article>
+          <b aria-hidden="true">1</b>
+          <div>
+            <h2>Comece com quatro</h2>
+            <p>Escolha o tabuleiro 4 × 4. Em cada coluna, coloque uma dama que não ataque as anteriores.</p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">2</b>
+          <div>
+            <h2>Investigue um conflito</h2>
+            <p>
+              Toque em uma peça para retirá-la. Ative as ameaças e explique por que algumas casas ficaram
+              livres.
+            </p>
+          </div>
+        </article>
+        <article>
+          <b aria-hidden="true">3</b>
+          <div>
+            <h2>Compare duas soluções</h2>
+            <p>
+              Abra a coleção. Um giro ou um reflexo transforma uma solução na outra? Repita com oito damas.
+            </p>
+          </div>
+        </article>
+      </section>
+      <section id="professores" class="j-guide">
+        <div class="wrap j-lesson">
+          <figure class="screens">
+            <div role="group" aria-label="Telas da aplicação" hidden>
+              <button
+                type="button"
+                data-wide="q-board"
+                data-slim="q-board-m"
+                data-description="Cinco damas já estão seguras. Quais casas continuam disponíveis?"
+                aria-pressed="true"
+              >
+                Tabuleiro</button
+              ><button
+                type="button"
+                data-wide="q-conflict"
+                data-slim="q-conflict-m"
+                data-description="As damas de b1 e h7 se atacam pela diagonal. Os pontos indicam as casas ameaçadas."
+                aria-pressed="false"
+              >
+                Conflito</button
+              ><button
+                type="button"
+                data-wide="q-win"
+                data-slim="q-win-m"
+                data-description="Oito damas sem conflitos. A posição entra na coleção deste navegador."
+                aria-pressed="false"
+              >
+                Solução</button
+              ><button
+                type="button"
+                data-wide="q-view"
+                data-slim="q-view-m"
+                data-description="Giros e reflexos ligam as soluções de uma mesma família."
+                aria-pressed="false"
+              >
+                Simetrias
+              </button>
+            </div>
+            <a class="enlarge" href="/assets/img/q-board.png" aria-label="Ampliar captura de tela">
+              <picture
+                ><source
+                  media="(max-width:600px)"
+                  width="390"
+                  height="844"
+                  srcset="/assets/img/q-board-m.png"
+                />
+                <img
+                  width="1366"
+                  height="768"
+                  loading="lazy"
+                  src="/assets/img/q-board.png"
+                  alt="Cinco damas já estão seguras. Quais casas continuam disponíveis?"
+                />
+              </picture>
+              <span aria-hidden="true"
+                ><svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
+            ></a>
+            <figcaption aria-live="polite">
+              Cinco damas já estão seguras. Quais casas continuam disponíveis?
+            </figcaption>
+            <dialog aria-label="Tela ampliada">
+              <button type="button" aria-label="Fechar ampliação">
+                Fechar <span aria-hidden="true">×</span>
+              </button>
+            </dialog>
+          </figure>
+          <div>
+            <div class="kicker">Para professores</div>
+            <h2>Quantas soluções são diferentes?</h2>
+            <p>
+              Em duplas, resolvam o 4 × 4 a partir de a2 e de a3. Sobreponham os desenhos depois de refletir
+              um deles. Combinem uma regra para contar soluções.
+            </p>
+            <details>
+              <summary>Por que usar uma dama por coluna?</summary>
+              <p>
+                Se duas estivessem na mesma coluna, elas se atacariam. Para acomodar quatro damas nas quatro
+                colunas, cada coluna precisa receber exatamente uma.
+              </p>
+            </details>
+            <details>
+              <summary>E no 8 × 8?</summary>
+              <p>
+                Há 92 posições. Quando giros e reflexos contam uma só vez, restam 12 famílias. Em
+                Configurações, demonstre a busca e pause quando ela precisar voltar.
+              </p>
+            </details>
+            <a class="btn primary" href="/materiais/#desafio-das-oito-damas">Folha de atividade</a>
+          </div>
+        </div>
+      </section>
+      <nav class="wrap j-links" aria-label="Outros caminhos">
+        <a target="_blank" rel="noopener" href="https://desafio-das-oito-damas.vercel.app/#4/c/0/8"
+          >Começar com a dama em a2 ↗</a
+        ><a href="/jogo-da-velha-topologico/">Jogo da Velha Topológico →</a
+        ><a href="/projetos/">Todos os projetos →</a>
+      </nav>
+    </main>
+    <footer id="contato">
+      <div class="wrap footer-inner">
+        <div>
+          <a href="/" class="logo"
+            ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+              <path
+                fill-rule="evenodd"
+                d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+              />
+              <path
+                d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
+          >
+          <p>Professor de Matemática e Robótica<br />Campinas, SP</p>
+        </div>
+        <div class="foot-links">
+          <a href="mailto:DaviCardosoProf@gmail.com"
+            >DaviCardosoProf@gmail.com<svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="5" width="20" height="14" rx="2" />
+              <path d="m3 6 9 7 9-7" /></svg></a
+          ><a href="https://github.com/DaviCardosoProf"
+            >GitHub
+            <svg
+              aria-hidden="true"
+              class="ico"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 19 19 5M5 5h14v14" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

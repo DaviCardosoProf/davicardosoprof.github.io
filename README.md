@@ -31,6 +31,13 @@ Cada apresentação traz uma galeria de telas para computador e celular, orienta
 | [![Mais triângulos, menos área](assets/img/f-tri.png)](https://explorador-de-fractais.vercel.app/) | [![A estrada diagonal da formiga](assets/img/a-road.png)](https://formiga-de-langton.vercel.app/) |
 | Quando resta menos da metade da área? [Imprimir atividade](https://davicardosoprof.github.io/materiais/#explorador-de-fractais) | O que muda no quinto passo? [Imprimir atividade](https://davicardosoprof.github.io/materiais/#formiga-de-langton) |
 
+## Jogos de tabuleiro
+
+| [Desafio das Oito Damas](https://davicardosoprof.github.io/desafio-das-oito-damas/) | [Jogo da Velha Topológico](https://davicardosoprof.github.io/jogo-da-velha-topologico/) |
+| --- | --- |
+| [![Conflito entre duas damas](assets/img/q-conflict.png)](https://desafio-das-oito-damas.vercel.app/#4/c/0/8) | [![Vitória no cilindro](assets/img/v-win.png)](https://jogo-da-velha-topologico.vercel.app/#1/L/O-XXO--X-) |
+| [Comparar soluções e reflexos](https://davicardosoprof.github.io/materiais/#desafio-das-oito-damas) | [Investigar como unir as bordas](https://davicardosoprof.github.io/materiais/#jogo-da-velha-topologico) |
+
 ## Executar localmente
 
 O site usa HTML, CSS e JavaScript. Com Python 3 instalado, execute na raiz do repositório
@@ -43,6 +50,6 @@ Abra [localhost na porta 8000](http://127.0.0.1:8000/). Os caminhos partem da ra
 
 ## Manutenção
 
-O [modelo interativo](assets/forma.js) calcula a projeção da curva e a iluminação da superfície no próprio navegador, com Canvas 2D. Cada página tem seu próprio `index.html`. O menu, a busca e a impressão usam `assets/site.js`. Os exemplos interativos do Stop e do Jogo da Vida ficam em `assets/jogos.js` e `assets/jogos.css`. As duas edições do Show do Burrão compartilham a galeria e usam `assets/show.js` e `assets/show.css` para as perguntas de demonstração. Os dois laboratórios usam `assets/lab.js` e `assets/lab.css` para demonstrar as regras. Os links de produção estão nas respectivas páginas de apresentação. O portfólio não depende de credenciais de banco de dados.
+O [modelo interativo](assets/forma.js) calcula a projeção da curva e a iluminação da superfície no próprio navegador, com Canvas 2D. Cada página tem seu próprio `index.html`. O menu, a busca e a impressão usam `assets/site.js`. Os exemplos interativos do Stop e do Jogo da Vida ficam em `assets/jogos.js` e `assets/jogos.css`. As duas edições do Show do Burrão compartilham a galeria e usam `assets/show.js` e `assets/show.css` para as perguntas de demonstração. Os dois laboratórios usam `assets/lab.js` e `assets/lab.css` para demonstrar as regras. Os tabuleiros de demonstração usam `assets/games.js` e `assets/games.css`. Os links de produção estão nas respectivas páginas de apresentação. O portfólio não depende de credenciais de banco de dados.
 
 As fontes Outfit e Montserrat são distribuídas com suas licenças na pasta `assets/fonts`.
