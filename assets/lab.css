@@ -1,0 +1,259 @@
+.fractal {
+  --paper: #0a0724;
+  --ink: #faf8ff;
+  --sub: #d3cdee;
+  --accent: #d2aeff;
+  --on: #180833;
+  --line: #493670;
+  --tint: #151039;
+  color-scheme: dark;
+}
+.langton {
+  --paper: #fff;
+  --ink: #121216;
+  --sub: #48474f;
+  --accent: #d90023;
+  --line: #dedde3;
+  --tint: #f7f7fa;
+}
+.lab-intro {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+.fractal .lab-intro {
+  background: radial-gradient(ellipse at 60% 55%, #24135d, transparent 72%), #06041b;
+}
+.fractal .lab-intro::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle, #c3b9ff 0.8px, transparent 1px) 0 0/89px 161px,
+    radial-gradient(circle, #8782ed 0.8px, transparent 1px) 30px 12px/167px 105px;
+  opacity: 0.46;
+  z-index: -1;
+}
+.lab-pitch {
+  position: relative;
+  padding-block: clamp(58px, 6vw, 100px);
+}
+.lab-pitch h1 {
+  font:
+    835 min(6.4vw, 86px)/0.97 Outfit,
+    sans-serif;
+  letter-spacing: -0.06em;
+  margin: 0.36em 0;
+}
+.lab-pitch em {
+  display: block;
+  line-height: 1;
+  font-style: normal;
+  font-size: 1.75em;
+  color: var(--accent);
+  letter-spacing: -0.066em;
+}
+.fractal .lab-pitch em {
+  font-size: 1.61em;
+  background: linear-gradient(164deg, #ffe6ff 6%, #b891ff 24%, #fc8bea 45%);
+  background-clip: text;
+  color: transparent;
+  padding-bottom: 0.05em;
+}
+.lab-pitch p,
+.trial p {
+  font-size: clamp(20px, 1.95vw, 28px);
+  line-height: 1.26;
+  letter-spacing: -0.012em;
+  max-width: 21em;
+  text-wrap: pretty;
+}
+.lab-pitch p {
+  max-width: min(44%, 21em);
+}
+.lab-art {
+  position: absolute;
+  right: -9%;
+  width: 65%;
+  top: 50%;
+  translate: 0 -50%;
+  z-index: -1;
+}
+.fractal .lab-art {
+  mask-image: radial-gradient(ellipse, #000 38%, transparent 70%);
+  width: 72%;
+  right: -12%;
+}
+.langton .lab-art {
+  width: 55%;
+  right: -3%;
+}
+.langton .lab-intro::before {
+  content: "";
+  position: absolute;
+  inset: -20% -25% -50% 33%;
+  transform: perspective(650px) rotateX(45deg) rotateZ(28deg);
+  background:
+    linear-gradient(#17131b25 2px, transparent 2px), linear-gradient(90deg, #17131b25 2px, transparent 2px);
+  background-size: 105px 105px;
+  mask-image: radial-gradient(#000 10%, transparent 68%);
+  z-index: -2;
+}
+.lab-demo {
+  border-bottom: 1px solid var(--line);
+  background: var(--tint);
+}
+.trial {
+  display: grid;
+  align-items: center;
+  gap: 5%;
+  grid-template-columns: 1fr 1fr;
+  padding-block: clamp(38px, 5vw, 72px);
+}
+.trial h2 {
+  margin: 16px 0;
+  text-wrap: balance;
+  font-size: clamp(34px, 4vw, 60px);
+  line-height: 1.04;
+  letter-spacing: -0.045em;
+}
+.trial p {
+  font-size: clamp(19px, 1.7vw, 24px);
+  color: var(--sub);
+}
+.trial figure {
+  margin: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 21px;
+  overflow: hidden;
+  box-shadow: 0 16px 50px #1006260c;
+}
+.trial canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.trial figcaption {
+  padding: 14px 8px;
+  text-align: center;
+  border-top: 1px solid var(--line);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.trial .btn {
+  min-height: 48px;
+  font-size: 19px;
+}
+.lab-pitch .primary,
+.lab-demo .primary {
+  font-weight: 735;
+}
+.fractal .lab-pitch .primary {
+  background: linear-gradient(#9334ed, #6413c4);
+  color: white;
+  border-color: #d19cff;
+  box-shadow: 0 8px 32px #8e2cff50;
+}
+.fractal .lab-pitch .primary:hover {
+  background: #7427d1;
+}
+.langton .lab-pitch .secondary {
+  background: #fff;
+}
+@media (max-width: 1040px) {
+  .lab-pitch .btn,
+  .trial .btn {
+    font-size: 17px;
+    padding-inline: 16px;
+  }
+  .lab-pitch .actions,
+  .trial .actions {
+    gap: 8px;
+  }
+}
+@media (max-width: 780px) {
+  .lab-pitch,
+  .trial {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-block: 32px;
+  }
+  .lab-pitch h1 {
+    font-size: clamp(40px, 10.4vw, 69px);
+    margin: 0.35em 0 0.14em;
+  }
+  .lab-pitch .lab-art {
+    position: relative;
+    width: auto;
+    right: auto;
+    max-width: 111%;
+    height: min(68vw, 36svh);
+    object-fit: contain;
+    translate: none;
+    top: auto;
+  }
+  .fractal .lab-pitch .lab-art {
+    margin: -4% 0 -3%;
+    scale: 1.2;
+  }
+  .langton .lab-pitch .lab-art {
+    margin: 1% auto;
+  }
+  .lab-pitch p {
+    max-width: 21em;
+    font-size: clamp(18px, 4.5vw, 23px);
+    text-wrap: balance;
+  }
+  .trial p {
+    max-width: 30em;
+  }
+  .trial {
+    gap: 18px;
+  }
+  .trial > div {
+    display: contents;
+  }
+  .trial h2 {
+    margin: 0;
+  }
+  .lab-pitch .actions,
+  .trial .actions {
+    justify-content: center;
+    width: 100%;
+    gap: 10px;
+  }
+  .trial .actions {
+    order: 1;
+    margin: 0;
+  }
+  .trial figure {
+    width: min(100%, 435px);
+  }
+  .trial figcaption {
+    font-size: 16px;
+  }
+  .lab-pitch .kicker,
+  .trial .kicker {
+    justify-content: center;
+  }
+  .lab-pitch .kicker:before,
+  .trial .kicker:before {
+    display: none;
+  }
+}
+@media (max-width: 510px) {
+  .lab-pitch .btn {
+    width: 100%;
+    font-size: 20px;
+    min-height: 51px;
+  }
+  .trial .btn {
+    flex: auto;
+    font-size: 16px;
+    padding-inline: 9px;
+  }
+}

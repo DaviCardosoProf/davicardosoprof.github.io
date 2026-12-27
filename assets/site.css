@@ -1282,3 +1282,11 @@ footer {
     font-size: 13px;
   }
 }
+
+.fractal-tile .visual{background:#0b0627}
+.langton-tile .visual{background:linear-gradient(160deg,#fff,#ebe9ed);border:1px solid #e2dee4}
+.card.fractal-tile .fractal-art,.card.langton-tile .langton-art{inset:0;width:100%;height:100%;background:url(img/espiral.webp) center 50%/cover no-repeat}
+.card.langton-tile .langton-art{background:url(img/formiga.webp) center/contain no-repeat}
+.card.fractal-tile .kind{color:#722bc2}
+.card.langton-tile .kind{color:#cf0022}
+.card .fractal-art:before,.card .langton-art:before{display:none}

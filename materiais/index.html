@@ -97,10 +97,143 @@
       </section>
       <div class="wrap guides">
         <div class="jump" role="group" aria-label="Ir para a atividade">
-          <a href="#stop-algebrico">Stop Algébrico</a><a href="#jogo-da-vida">Jogo da Vida</a
-          ><a href="#show-do-burrao">Show do Burrão</a
+          <a href="#explorador-de-fractais">Explorador de Fractais</a
+          ><a href="#formiga-de-langton">Formiga de Langton</a><a href="#stop-algebrico">Stop Algébrico</a
+          ><a href="#jogo-da-vida">Jogo da Vida</a><a href="#show-do-burrao">Show do Burrão</a
           ><a href="#show-do-burrao-matematica">Edição Matemática</a>
         </div>
+        <article class="guide" id="explorador-de-fractais">
+          <div class="kicker">Geometria fractal</div>
+          <h2>Explorador de Fractais</h2>
+          <p class="print-only">
+            Nome _____________________________________ &nbsp; Turma ______ &nbsp; Data ___ / ___ / ____
+          </p>
+          <p class="instructions">
+            Comece com um triângulo de área 1. Una os pontos médios de seus lados e retire o triângulo
+            central. Repita nos triângulos que sobraram.
+          </p>
+          <ol>
+            <li>
+              Desenhe as etapas 0, 1 e 2. Anote a quantidade de triângulos coloridos e a fração da área que
+              restou em cada uma.<span class="answer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </li>
+            <li>
+              Em qual etapa a área colorida fica pela primeira vez abaixo da metade? Justifique com uma
+              conta.<span class="answer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </li>
+            <li>
+              Na etapa 5, há mais de 200 triângulos. Isso significa que a área colorida aumentou? Explique com
+              os dois resultados.<span class="answer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </li>
+          </ol>
+          <details>
+            <summary>Orientações para a correção</summary>
+            <p>
+              As quantidades são 1, 3 e 9. As áreas são 1, 3/4 e 9/16. Na etapa 3, a área chega a 27/64. Na
+              etapa 5, os 243 triângulos juntos ocupam 243/1.024 da área inicial, cerca de 23,73%.
+            </p>
+          </details>
+          <div class="actions">
+            <button class="btn primary print" type="button">
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 8V3h12v5m0 9h4V8H2v9h4m0-4h12v8H6z" />
+              </svg>
+              Imprimir folha</button
+            ><a class="btn secondary" href="/explorador-de-fractais/"
+              >Abrir projeto
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg
+            ></a>
+          </div>
+        </article>
+        <article class="guide" id="formiga-de-langton">
+          <div class="kicker">Lógica e programação</div>
+          <h2>Formiga de Langton</h2>
+          <p class="print-only">
+            Nome _____________________________________ &nbsp; Turma ______ &nbsp; Data ___ / ___ / ____
+          </p>
+          <p class="instructions">
+            Use uma malha em branco e uma formiga olhando para cima. No branco, ela vira 90° à direita. No
+            preto, 90° à esquerda. Depois troca a cor da casa e avança uma casa.
+          </p>
+          <ol>
+            <li>
+              Desenhe os quatro primeiros passos com setas. Onde a formiga para? Qual é a cor da casa em que
+              ela está?<span class="answer" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </li>
+            <li>
+              Antes de simular, preveja o quinto passo. Por que a formiga não repete a volta anterior?<span
+                class="answer"
+                aria-hidden="true"
+                ><i></i><i></i><i></i><i></i
+              ></span>
+            </li>
+            <li>
+              Na estrada, a partir do passo 12.000, a formiga avança duas casas à esquerda e duas para baixo a
+              cada 104 passos. Onde estará no passo 12.312 em relação à posição de partida?<span
+                class="answer"
+                aria-hidden="true"
+                ><i></i><i></i><i></i><i></i
+              ></span>
+            </li>
+          </ol>
+          <details>
+            <summary>Orientações para a correção</summary>
+            <p>
+              As direções são direita, baixo, esquerda e cima. A formiga volta à casa inicial, agora preta,
+              olhando para cima. No quinto passo, vira à esquerda e deixa a casa branca. Em 312 passos na
+              estrada, completa três ciclos e termina seis casas à esquerda e seis abaixo.
+            </p>
+          </details>
+          <div class="actions">
+            <button class="btn primary print" type="button">
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 8V3h12v5m0 9h4V8H2v9h4m0-4h12v8H6z" />
+              </svg>
+              Imprimir folha</button
+            ><a class="btn secondary" href="/formiga-de-langton/"
+              >Abrir projeto
+              <svg
+                aria-hidden="true"
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 19 19 5M5 5h14v14" /></svg
+            ></a>
+          </div>
+        </article>
         <article class="guide" id="show-do-burrao">
           <div class="kicker">Quiz em equipes</div>
           <h2>Show do Burrão</h2>
