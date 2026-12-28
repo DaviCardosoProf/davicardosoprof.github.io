@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="project snap-page">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -17,7 +17,13 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
-    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="/assets/fonts/outfit-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="stylesheet" href="/assets/atividades.css" />
     <script src="/assets/site.js" defer></script>
@@ -30,14 +36,39 @@
     <link rel="stylesheet" href="/assets/lab.css" />
     <script defer src="/assets/jogos.js"></script>
     <script defer src="/assets/lab.js"></script>
+    <link rel="stylesheet" href="/assets/apresentacao.css" />
+    <link rel="stylesheet" href="/assets/guia.css" />
+    <script type="module" src="/assets/apresentacao.js"></script>
   </head>
   <body class="fractal" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
       <div class="wrap bar">
         <a href="/" class="logo" aria-label="Davi Cardoso, início"
-          ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
-        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="dc"
+            viewBox="0 0 103 62"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+            />
+            <path
+              fill="currentColor"
+              d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button
+          class="toggle"
+          type="button"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
           <svg
             aria-hidden="true"
             class="ico"
@@ -63,8 +94,8 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Navegação principal">
-          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
-          ><a href="#professores">Para professores</a
+          <a href="/projetos/">Projetos</a><a href="#experimente">Experimente</a
+          ><a href="#como-jogar" aria-haspopup="dialog">Como explorar</a
           ><a class="nav-cta" href="/"
             >Portfólio<svg
               aria-hidden="true"
@@ -88,8 +119,8 @@
           <h1>Explorador de <em>Fractais</em></h1>
           <img class="lab-art" src="/assets/img/espiral.webp" alt="" fetchpriority="high" />
           <p>
-            Uma figura, uma regra, infinitos detalhes. Descubra o que muda cada vez que você repete o mesmo
-            passo.
+            Uma figura, uma regra, infinitos detalhes. Descubra o que muda cada vez que você repete
+            o mesmo passo.
           </p>
           <div class="actions">
             <a
@@ -97,19 +128,43 @@
               href="https://explorador-de-fractais.vercel.app/"
               target="_blank"
               rel="noopener"
-              >Explorar fractais <span aria-hidden="true">↗</span></a
-            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M6 4v16l14-8Z" /></svg
+              >Explorar fractais</a
+            ><a id="como-jogar" class="btn secondary" href="#como-jogar" aria-haspopup="dialog"
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+              >Como explorar</a
+            >
           </div>
         </div>
       </section>
-      <section class="lab-demo" id="como-jogar">
+      <section class="lab-demo" id="experimente">
         <div class="wrap trial">
           <div>
             <div class="kicker">Experimente aqui</div>
             <h2>Mais triângulos, menos área?</h2>
             <p>
-              Ligue os pontos médios de cada triângulo e retire o centro. Quantos triângulos coloridos vão
-              sobrar na próxima etapa?
+              Ligue os pontos médios de cada triângulo e retire o centro. Quantos triângulos
+              coloridos vão sobrar na próxima etapa?
             </p>
             <div class="actions" hidden>
               <button class="btn primary" type="button">Próxima etapa</button
@@ -129,135 +184,38 @@
           </figure>
         </div>
       </section>
-      <section class="wrap j-steps" aria-label="Como explorar">
-        <article>
-          <b aria-hidden="true">1</b>
-          <div>
-            <h2>Escolha uma figura</h2>
-            <p>Comece com o triângulo de Sierpinski. Volte à etapa zero para ver a figura inteira.</p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">2</b>
-          <div>
-            <h2>Antecipe o resultado</h2>
-            <p>Antes de avançar, tente prever quantos triângulos vão sobrar e qual será a área colorida.</p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">3</b>
-          <div>
-            <h2>Compare as imagens</h2>
-            <p>Guarde duas etapas na galeria. Depois explore o tapete de Sierpinski e compare as regras.</p>
-          </div>
-        </article>
-      </section>
-      <section id="professores" class="j-guide">
-        <div class="wrap j-lesson">
-          <figure class="screens">
-            <div role="group" aria-label="Telas da aplicação" hidden>
-              <button
-                type="button"
-                data-wide="f-tri"
-                data-slim="f-tri-m"
-                data-description="Na etapa 5, os 243 triângulos ocupam 23,73% da área inicial."
-                aria-pressed="true"
-              >
-                Triângulo</button
-              ><button
-                type="button"
-                data-wide="f-zoom"
-                data-slim="f-zoom-m"
-                data-description="O Vale dos Cavalos-Marinhos aparece em uma ampliação de 20.000 vezes."
-                aria-pressed="false"
-              >
-                Mandelbrot</button
-              ><button
-                type="button"
-                data-wide="f-julia"
-                data-slim="f-julia-m"
-                data-description="Altere a parte real ou imaginária de c para investigar novas formas."
-                aria-pressed="false"
-              >
-                Julia
-              </button>
-            </div>
-            <a class="enlarge" href="/assets/img/f-tri.png" aria-label="Ampliar captura de tela">
-              <picture
-                ><source
-                  media="(max-width:600px)"
-                  width="390"
-                  height="844"
-                  srcset="/assets/img/f-tri-m.png"
-                />
-                <img
-                  width="1366"
-                  height="768"
-                  loading="lazy"
-                  src="/assets/img/f-tri.png"
-                  alt="Na etapa 5, os 243 triângulos ocupam 23,73% da área inicial."
-                />
-              </picture>
-              <span aria-hidden="true"
-                ><svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                >
-                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
-            ></a>
-            <figcaption aria-live="polite">
-              Na etapa 5, os 243 triângulos ocupam 23,73% da área inicial.
-            </figcaption>
-            <dialog aria-label="Tela ampliada">
-              <button type="button" aria-label="Fechar ampliação">
-                Fechar <span aria-hidden="true">×</span>
-              </button>
-            </dialog>
-          </figure>
-          <div>
-            <div class="kicker">Para professores</div>
-            <h2>Quando a área fica abaixo da metade?</h2>
-            <p>
-              Comece com uma votação. A turma aposta na segunda, na terceira ou na quarta etapa? Peça uma
-              justificativa antes de revelar cada figura.
-            </p>
-            <details>
-              <summary>Como conferir a previsão?</summary>
-              <p>
-                A cada etapa, a figura mantém ¾ da área anterior. Após duas etapas, restam 9/16 da área. Após
-                três, restam 27/64, menos da metade.
-              </p>
-            </details>
-            <details>
-              <summary>E se começarmos com um quadrado?</summary>
-              <p>
-                No tapete de Sierpinski, a área é multiplicada por 8/9 a cada etapa. Peça à turma que
-                explique, olhando para a malha, por que a área diminui mais devagar.
-              </p>
-            </details>
-            <a class="btn primary" href="/materiais/#explorador-de-fractais">Folha de atividade</a>
-          </div>
-        </div>
-      </section>
+
       <nav class="wrap j-links" aria-label="Outros caminhos">
         <a
           target="_blank"
           rel="noopener"
           href="https://explorador-de-fractais.vercel.app/#f=2,0,0,0,0,1,0.355,0.355"
           >Começar pelo triângulo ↗</a
-        ><a href="/formiga-de-langton/">Formiga de Langton →</a><a href="/projetos/">Todos os projetos →</a>
+        ><a href="/formiga-de-langton/">Formiga de Langton →</a
+        ><a href="/projetos/">Todos os projetos →</a>
       </nav>
     </main>
     <footer id="contato">
       <div class="wrap footer-inner">
         <div>
           <a href="/" class="logo"
-            ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="dc"
+              viewBox="0 0 103 62"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+              />
+              <path
+                fill="currentColor"
+                d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
           >
           <p>Professor de Matemática<br />Campinas, SP</p>
         </div>
@@ -292,5 +250,44 @@
         </div>
       </div>
     </footer>
+    <script type="application/json" id="roteiro">
+      {
+        "name": "Explorador de Fractais",
+        "title": "Como explorar",
+        "accent": "#d4b3ff",
+        "bg": "#110d31",
+        "glow": "#392063",
+        "slides": [
+          {
+            "heading": "Comece pelo triângulo",
+            "text": "Escolha o Triângulo de Sierpinski. Volte à etapa zero e tente prever a próxima figura antes de avançar.",
+            "note": "O que acontece com a área quando o triângulo central sai?",
+            "alt": "Galeria com seis famílias de fractais.",
+            "image": "f-pick.webp"
+          },
+          {
+            "heading": "Repita a regra",
+            "text": "Avance uma etapa por vez. Cada triângulo preenchido dá lugar a três triângulos menores.",
+            "note": "Use as setas do teclado para voltar e conferir sua previsão.",
+            "alt": "Triângulos de vários tamanhos dentro de um triângulo maior.",
+            "image": "f-tri.webp"
+          },
+          {
+            "heading": "Aproxime a borda",
+            "text": "Em Mandelbrot, arraste para explorar. Dê dois toques, use a roda do mouse ou as teclas + e − para aproximar e afastar.",
+            "note": "Procure uma pequena cópia da figura inicial.",
+            "alt": "Espirais na fronteira do conjunto de Mandelbrot.",
+            "image": "f-zoom.webp"
+          },
+          {
+            "heading": "Mude um parâmetro",
+            "text": "No conjunto de Julia, toque em c e altere um valor de cada vez. Compare as formas que surgem.",
+            "note": "Guarde sua descoberta, salve um PNG ou copie o link da figura.",
+            "alt": "Conjunto de Julia com controles de cor e parâmetro.",
+            "image": "f-julia.webp"
+          }
+        ]
+      }
+    </script>
   </body>
 </html>

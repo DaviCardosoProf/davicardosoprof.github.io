@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="project snap-page">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -17,7 +17,13 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
-    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="/assets/fonts/outfit-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="stylesheet" href="/assets/atividades.css" />
     <script src="/assets/site.js" defer></script>
@@ -30,14 +36,39 @@
     <link rel="stylesheet" href="/assets/four.css" />
     <script defer src="/assets/jogos.js"></script>
     <script defer src="/assets/four.js"></script>
+    <link rel="stylesheet" href="/assets/apresentacao.css" />
+    <link rel="stylesheet" href="/assets/guia.css" />
+    <script type="module" src="/assets/apresentacao.js"></script>
   </head>
   <body class="knights" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
       <div class="wrap bar">
         <a href="/" class="logo" aria-label="Davi Cardoso, início"
-          ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
-        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="dc"
+            viewBox="0 0 103 62"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+            />
+            <path
+              fill="currentColor"
+              d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button
+          class="toggle"
+          type="button"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
           <svg
             aria-hidden="true"
             class="ico"
@@ -63,8 +94,8 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Navegação principal">
-          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
-          ><a href="#professores">Para professores</a
+          <a href="/projetos/">Projetos</a><a href="#experimente">Experimente</a
+          ><a href="#como-jogar" aria-haspopup="dialog">Como jogar</a
           ><a class="nav-cta" href="/"
             >Portfólio<svg
               aria-hidden="true"
@@ -88,8 +119,8 @@
           <h1>Desafio dos <em>Quatro Cavalos</em></h1>
           <img class="lab-art" src="/assets/img/cavalos.webp" alt="" fetchpriority="high" />
           <p>
-            Troque os cavalos brancos de lugar com os pretos sem capturar peças. O que a casa central tem de
-            especial?
+            Troque os cavalos brancos de lugar com os pretos sem capturar peças. O que a casa
+            central tem de especial?
           </p>
           <div class="actions">
             <a
@@ -97,19 +128,43 @@
               href="https://desafio-dos-quatro-cavalos.vercel.app/"
               target="_blank"
               rel="noopener"
-              >Trocar as peças <span aria-hidden="true">↗</span></a
-            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M6 4v16l14-8Z" /></svg
+              >Trocar as peças</a
+            ><a id="como-jogar" class="btn secondary" href="#como-jogar" aria-haspopup="dialog"
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+              >Como jogar</a
+            >
           </div>
         </div>
       </section>
-      <section class="lab-demo" id="como-jogar">
+      <section class="lab-demo" id="experimente">
         <div class="wrap trial">
           <div>
             <div class="kicker">Experimente aqui</div>
             <h2>Aonde o cavalo pode ir?</h2>
             <p>
-              Parta de a1 em um tabuleiro vazio e siga em frente sem desfazer o último salto. Quantas casas
-              você visita antes de voltar?
+              Parta de a1 em um tabuleiro vazio e siga em frente sem desfazer o último salto.
+              Quantas casas você visita antes de voltar?
             </p>
             <div class="actions" hidden>
               <button class="btn primary" type="button">Saltar</button
@@ -129,134 +184,38 @@
           </figure>
         </div>
       </section>
-      <section class="wrap j-steps" aria-label="Como explorar">
-        <article>
-          <b aria-hidden="true">1</b>
-          <div>
-            <h2>Escolha um cavalo</h2>
-            <p>Toque na peça de a1. Preveja os destinos e faça um salto em L para uma casa vazia.</p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">2</b>
-          <div>
-            <h2>Mude de perspectiva</h2>
-            <p>Abra o grafo. Localize a casa b2 e acompanhe os saltos pelas linhas do ciclo.</p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">3</b>
-          <div>
-            <h2>Revise o caminho</h2>
-            <p>Ao completar a troca, reveja a sequência. Você consegue reduzir o número de saltos?</p>
-          </div>
-        </article>
-      </section>
-      <section id="professores" class="j-guide">
-        <div class="wrap j-lesson">
-          <figure class="screens">
-            <div role="group" aria-label="Telas da aplicação" hidden>
-              <button
-                type="button"
-                data-wide="ho-board"
-                data-slim="ho-board-m"
-                data-description="O cavalo branco em a1 pode saltar para b3 ou c2."
-                aria-pressed="true"
-              >
-                Tabuleiro</button
-              ><button
-                type="button"
-                data-wide="ho-graph"
-                data-slim="ho-graph-m"
-                data-description="Oito casas formam um ciclo. O centro b2 fica isolado."
-                aria-pressed="false"
-              >
-                Grafo</button
-              ><button
-                type="button"
-                data-wide="ho-review"
-                data-slim="ho-review-m"
-                data-description="Revise os saltos da troca e compare a sua sequência com o mínimo de 16."
-                aria-pressed="false"
-              >
-                Revisão
-              </button>
-            </div>
-            <a class="enlarge" href="/assets/img/ho-board.png" aria-label="Ampliar captura de tela">
-              <picture
-                ><source
-                  media="(max-width:600px)"
-                  width="390"
-                  height="844"
-                  srcset="/assets/img/ho-board-m.png"
-                />
-                <img
-                  width="1366"
-                  height="768"
-                  loading="lazy"
-                  src="/assets/img/ho-board.png"
-                  alt="O cavalo branco em a1 pode saltar para b3 ou c2."
-                />
-              </picture>
-              <span aria-hidden="true"
-                ><svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                >
-                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
-            ></a>
-            <figcaption aria-live="polite">O cavalo branco em a1 pode saltar para b3 ou c2.</figcaption>
-            <dialog aria-label="Tela ampliada">
-              <button type="button" aria-label="Fechar ampliação">
-                Fechar <span aria-hidden="true">×</span>
-              </button>
-            </dialog>
-          </figure>
-          <div>
-            <div class="kicker">Para professores</div>
-            <h2>Por que a troca exige 16 saltos?</h2>
-            <p>
-              Peça aos alunos que tracem as ligações do tabuleiro. Marquem as quatro peças no ciclo e comparem
-              a ordem das cores antes e depois da troca.
-            </p>
-            <details>
-              <summary>O que se conserva?</summary>
-              <p>
-                Sem capturas ou ultrapassagens no ciclo, a ordem circular das quatro peças não muda. A casa
-                central não tem ligação com o ciclo.
-              </p>
-            </details>
-            <details>
-              <summary>Como provar o mínimo?</summary>
-              <p>
-                Em ordem circular, há dois brancos seguidos de dois pretos. A troca exige deslocar o bloco de
-                cores por meio ciclo. Cada cavalo percorre ao menos quatro arestas. É possível realizar quatro
-                rodadas de quatro saltos no mesmo sentido.
-              </p>
-            </details>
-            <a class="btn primary" href="/materiais/#desafio-dos-quatro-cavalos">Folha de atividade</a>
-          </div>
-        </div>
-      </section>
+
       <nav class="wrap j-links" aria-label="Outros caminhos">
         <a
           target="_blank"
           rel="noopener"
           href="https://desafio-dos-quatro-cavalos.vercel.app/#p.p...b.b-b.b...p.p"
           >Abrir a troca de lados ↗</a
-        ><a href="/travessia-do-rio/">Travessia do Rio →</a><a href="/projetos/">Todos os projetos →</a>
+        ><a href="/travessia-do-rio/">Travessia do Rio →</a
+        ><a href="/projetos/">Todos os projetos →</a>
       </nav>
     </main>
     <footer id="contato">
       <div class="wrap footer-inner">
         <div>
           <a href="/" class="logo"
-            ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="dc"
+              viewBox="0 0 103 62"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+              />
+              <path
+                fill="currentColor"
+                d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
           >
           <p>Professor de Matemática<br />Campinas, SP</p>
         </div>
@@ -291,5 +250,44 @@
         </div>
       </div>
     </footer>
+    <script type="application/json" id="roteiro">
+      {
+        "name": "Desafio dos Quatro Cavalos",
+        "title": "Como jogar",
+        "accent": "#ffd17f",
+        "bg": "#30180d",
+        "glow": "#68402a",
+        "slides": [
+          {
+            "heading": "Troque os lados",
+            "text": "Leve os cavalos claros para o lado dos escuros e vice-versa. Escolha uma peça e procure um destino vazio em L.",
+            "note": "Salte duas casas em uma direção e uma na perpendicular. Não há capturas.",
+            "alt": "Dois cavalos de cada cor nos cantos do tabuleiro.",
+            "image": "ho-board.webp"
+          },
+          {
+            "heading": "Veja os caminhos",
+            "text": "Abra o grafo. Cada ponto é uma casa e cada linha representa um salto possível. Siga uma cor ao redor do ciclo.",
+            "note": "Você pode mover a mesma peça mais de uma vez.",
+            "alt": "Casas ligadas pelos saltos válidos dos cavalos.",
+            "image": "ho-graph.webp"
+          },
+          {
+            "heading": "Reveja os saltos",
+            "text": "Na revisão, avance e volte pelas jogadas. Procure o momento em que uma peça precisou liberar o caminho para outra.",
+            "note": "Use a lâmpada quando precisar de uma pista.",
+            "alt": "Tabuleiro e controles de revisão da sequência.",
+            "image": "ho-review.webp"
+          },
+          {
+            "heading": "Crie outra troca",
+            "text": "Abra Desafios e experimente uma nova posição. Compare o percurso com o do tabuleiro inicial.",
+            "note": "Antes de mover, tente prever quantos saltos serão necessários.",
+            "alt": "Editor de posições dos quatro cavalos.",
+            "image": "ho-edit.webp"
+          }
+        ]
+      }
+    </script>
   </body>
 </html>

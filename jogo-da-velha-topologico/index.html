@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="project snap-page">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -17,7 +17,13 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
-    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="/assets/fonts/outfit-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="stylesheet" href="/assets/atividades.css" />
     <script src="/assets/site.js" defer></script>
@@ -30,14 +36,39 @@
     <link rel="stylesheet" href="/assets/games.css" />
     <script defer src="/assets/jogos.js"></script>
     <script defer src="/assets/games.js"></script>
+    <link rel="stylesheet" href="/assets/apresentacao.css" />
+    <link rel="stylesheet" href="/assets/guia.css" />
+    <script type="module" src="/assets/apresentacao.js"></script>
   </head>
   <body class="topo" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
       <div class="wrap bar">
         <a href="/" class="logo" aria-label="Davi Cardoso, início"
-          ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
-        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="dc"
+            viewBox="0 0 103 62"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+            />
+            <path
+              fill="currentColor"
+              d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button
+          class="toggle"
+          type="button"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
           <svg
             aria-hidden="true"
             class="ico"
@@ -63,8 +94,8 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Navegação principal">
-          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
-          ><a href="#professores">Para professores</a
+          <a href="/projetos/">Projetos</a><a href="#experimente">Experimente</a
+          ><a href="#como-jogar" aria-haspopup="dialog">Como jogar</a
           ><a class="nav-cta" href="/"
             >Portfólio<svg
               aria-hidden="true"
@@ -88,8 +119,8 @@
           <h1>Jogo da Velha <em>Topológico</em></h1>
           <img class="lab-art" src="/assets/img/fita.webp" alt="" fetchpriority="high" />
           <p>
-            E se a linha continuasse do outro lado do tabuleiro? Jogue em quatro superfícies e gire cada uma
-            em 3D.
+            E se a linha continuasse do outro lado do tabuleiro? Jogue em quatro superfícies e gire
+            cada uma em 3D.
           </p>
           <div class="actions">
             <a
@@ -97,12 +128,36 @@
               href="https://jogo-da-velha-topologico.vercel.app/"
               target="_blank"
               rel="noopener"
-              >Nova partida <span aria-hidden="true">↗</span></a
-            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M6 4v16l14-8Z" /></svg
+              >Nova partida</a
+            ><a id="como-jogar" class="btn secondary" href="#como-jogar" aria-haspopup="dialog"
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+              >Como jogar</a
+            >
           </div>
         </div>
       </section>
-      <section class="lab-demo" id="como-jogar">
+      <section class="lab-demo" id="experimente">
         <div class="wrap trial">
           <div>
             <div class="kicker">Experimente aqui</div>
@@ -116,7 +171,9 @@
               ><button type="button" class="btn secondary">Reiniciar</button>
             </div>
             <noscript
-              ><a class="btn primary" href="https://jogo-da-velha-topologico.vercel.app/#1/L/O-XXO--X-"
+              ><a
+                class="btn primary"
+                href="https://jogo-da-velha-topologico.vercel.app/#1/L/O-XXO--X-"
                 >Investigar 3 → 4 → 8</a
               ></noscript
             >
@@ -127,129 +184,12 @@
           </figure>
         </div>
       </section>
-      <section class="wrap j-steps" aria-label="Como explorar">
-        <article>
-          <b aria-hidden="true">1</b>
-          <div>
-            <h2>Escolha uma superfície</h2>
-            <p>
-              Compare o plano com o cilindro. Antes de jogar, procure os pares de casas que se tocam pela
-              emenda.
-            </p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">2</b>
-          <div>
-            <h2>Jogue em dupla</h2>
-            <p>Alterne X e O no mesmo aparelho. Gire a superfície para acompanhar as casas do outro lado.</p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">3</b>
-          <div>
-            <h2>Mude só a regra</h2>
-            <p>
-              Na análise, escolha “Comparar superfícies”. Mantenha as peças no lugar e teste outra união de
-              bordas.
-            </p>
-          </div>
-        </article>
-      </section>
-      <section id="professores" class="j-guide">
-        <div class="wrap j-lesson">
-          <figure class="screens">
-            <div role="group" aria-label="Telas da aplicação" hidden>
-              <button
-                type="button"
-                data-wide="v-board"
-                data-slim="v-board-m"
-                data-description="No cilindro, observe a diagonal que começa em 3. Onde X deve jogar?"
-                aria-pressed="true"
-              >
-                Partida</button
-              ><button
-                type="button"
-                data-wide="v-surface"
-                data-slim="v-surface-m"
-                data-description="Gire o cilindro para conferir quais casas são vizinhas."
-                aria-pressed="false"
-              >
-                Superfície</button
-              ><button
-                type="button"
-                data-wide="v-win"
-                data-slim="v-win-m"
-                data-description="A diagonal 3 → 4 → 8 atravessa a emenda e dá a vitória a X."
-                aria-pressed="false"
-              >
-                Vitória
-              </button>
-            </div>
-            <a class="enlarge" href="/assets/img/v-board.png" aria-label="Ampliar captura de tela">
-              <picture
-                ><source
-                  media="(max-width:600px)"
-                  width="390"
-                  height="844"
-                  srcset="/assets/img/v-board-m.png"
-                />
-                <img
-                  width="1366"
-                  height="768"
-                  loading="lazy"
-                  src="/assets/img/v-board.png"
-                  alt="No cilindro, observe a diagonal que começa em 3. Onde X deve jogar?"
-                />
-              </picture>
-              <span aria-hidden="true"
-                ><svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                >
-                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
-            ></a>
-            <figcaption aria-live="polite">
-              No cilindro, observe a diagonal que começa em 3. Onde X deve jogar?
-            </figcaption>
-            <dialog aria-label="Tela ampliada">
-              <button type="button" aria-label="Fechar ampliação">
-                Fechar <span aria-hidden="true">×</span>
-              </button>
-            </dialog>
-          </figure>
-          <div>
-            <div class="kicker">Para professores</div>
-            <h2>A mesma jogada sempre vence?</h2>
-            <p>
-              Peça uma votação antes de unir as bordas. Depois, desenhe a malha em uma tira de papel e una as
-              laterais. Na segunda tentativa, faça uma meia-volta antes de unir.
-            </p>
-            <details>
-              <summary>Como conferir a vitória?</summary>
-              <p>
-                No cilindro, sair à direita pela casa 3 e descer uma linha leva à casa 4. Mais um passo na
-                mesma direção leva à 8. No plano, a linha termina na borda.
-              </p>
-            </details>
-            <details>
-              <summary>O que muda na fita?</summary>
-              <p>
-                A meia-volta liga 3 a 7. Na diagonal que sai de 3, a casa central 4 continua sendo a próxima,
-                mas a inclinação inverte e a terceira casa passa a ser 2.
-              </p>
-            </details>
-            <a class="btn primary" href="/materiais/#jogo-da-velha-topologico">Folha de atividade</a>
-          </div>
-        </div>
-      </section>
+
       <nav class="wrap j-links" aria-label="Outros caminhos">
-        <a target="_blank" rel="noopener" href="https://jogo-da-velha-topologico.vercel.app/#1/L/O-XXO--X-"
+        <a
+          target="_blank"
+          rel="noopener"
+          href="https://jogo-da-velha-topologico.vercel.app/#1/L/O-XXO--X-"
           >Investigar 3 → 4 → 8 ↗</a
         ><a href="/desafio-das-oito-damas/">Desafio das Oito Damas →</a
         ><a href="/projetos/">Todos os projetos →</a>
@@ -259,7 +199,23 @@
       <div class="wrap footer-inner">
         <div>
           <a href="/" class="logo"
-            ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="dc"
+              viewBox="0 0 103 62"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+              />
+              <path
+                fill="currentColor"
+                d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
           >
           <p>Professor de Matemática<br />Campinas, SP</p>
         </div>
@@ -294,5 +250,44 @@
         </div>
       </div>
     </footer>
+    <script type="application/json" id="roteiro">
+      {
+        "name": "Jogo da Velha Topológico",
+        "title": "Como jogar",
+        "accent": "#68e5ff",
+        "bg": "#071b3d",
+        "glow": "#094375",
+        "slides": [
+          {
+            "heading": "Escolha a superfície",
+            "text": "Jogue em dupla no mesmo aparelho. No plano, a linha termina na borda. Em outras superfícies ela pode continuar do outro lado.",
+            "note": "Experimente o cilindro antes de passar ao toro.",
+            "alt": "Plano, cilindro, fita de Möbius e toro.",
+            "image": "v-setup.webp"
+          },
+          {
+            "heading": "Faça três em linha",
+            "text": "X começa. Toque em uma casa vazia e passe a vez. Vence quem alinha três marcas próprias em casas distintas.",
+            "note": "Valem linhas horizontais, verticais e diagonais. Use também as setas e Enter.",
+            "alt": "Tabuleiro com círculos laranja e cruzes azuis.",
+            "image": "v-board.webp"
+          },
+          {
+            "heading": "Atravesse a borda",
+            "text": "No toro, as laterais se encontram e o alto se liga à parte de baixo. Siga uma linha até ela reaparecer na borda oposta.",
+            "note": "Na fita de Möbius, una letras iguais e inverta a inclinação ao cruzar a emenda.",
+            "alt": "Representação do tabuleiro na superfície de um toro.",
+            "image": "v-toro.webp"
+          },
+          {
+            "heading": "Gire para conferir",
+            "text": "Abra Ver em 3D e arraste a superfície. Procure uma sequência que parecia separada no tabuleiro plano.",
+            "note": "No cilindro, apenas as laterais se unem.",
+            "alt": "Cilindro com as marcas distribuídas ao redor da superfície.",
+            "image": "v-surface.webp"
+          }
+        ]
+      }
+    </script>
   </body>
 </html>

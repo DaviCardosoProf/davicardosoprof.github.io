@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="project snap-page">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -17,7 +17,13 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
-    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="/assets/fonts/outfit-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="stylesheet" href="/assets/atividades.css" />
     <script src="/assets/site.js" defer></script>
@@ -30,14 +36,39 @@
     <link rel="stylesheet" href="/assets/five.css" />
     <script defer src="/assets/jogos.js"></script>
     <script defer src="/assets/five.js"></script>
+    <link rel="stylesheet" href="/assets/apresentacao.css" />
+    <link rel="stylesheet" href="/assets/guia.css" />
+    <script type="module" src="/assets/apresentacao.js"></script>
   </head>
   <body class="neon" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
       <div class="wrap bar">
         <a href="/" class="logo" aria-label="Davi Cardoso, início"
-          ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
-        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="dc"
+            viewBox="0 0 103 62"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+            />
+            <path
+              fill="currentColor"
+              d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button
+          class="toggle"
+          type="button"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
           <svg
             aria-hidden="true"
             class="ico"
@@ -63,8 +94,8 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Navegação principal">
-          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
-          ><a href="#professores">Para professores</a
+          <a href="/projetos/">Projetos</a><a href="#experimente">Experimente</a
+          ><a href="#como-jogar" aria-haspopup="dialog">Como jogar</a
           ><a class="nav-cta" href="/"
             >Portfólio<svg
               aria-hidden="true"
@@ -88,8 +119,8 @@
           <h1>Triângulo <em>Proibido</em></h1>
           <img class="lab-art" src="/assets/img/triangulos.webp" alt="" fetchpriority="high" />
           <p>
-            Alterne as cores e ligue dois pontos por vez. Quem completar um triângulo da própria cor perde a
-            rodada.
+            Alterne as cores e ligue dois pontos por vez. Quem completar um triângulo da própria cor
+            perde a rodada.
           </p>
           <div class="actions">
             <a
@@ -97,26 +128,52 @@
               href="https://triangulo-proibido.vercel.app/"
               target="_blank"
               rel="noopener"
-              >Jogar agora <span aria-hidden="true">↗</span></a
-            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M6 4v16l14-8Z" /></svg
+              >Jogar agora</a
+            ><a id="como-jogar" class="btn secondary" href="#como-jogar" aria-haspopup="dialog"
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+              >Como jogar</a
+            >
           </div>
         </div>
       </section>
-      <section class="lab-demo" id="como-jogar">
+      <section class="lab-demo" id="experimente">
         <div class="wrap trial">
           <div>
             <div class="kicker">Experimente aqui</div>
             <h2>A–D ou A–E?</h2>
             <p>
-              É a vez do Azul. Compare as duas ligações possíveis a partir de A. Os cruzamentos das linhas não
-              contam como novos pontos.
+              É a vez do Azul. Compare as duas ligações possíveis a partir de A. Os cruzamentos das
+              linhas não contam como novos pontos.
             </p>
             <div class="actions" hidden>
               <button class="btn primary" type="button">Testar ligação</button
               ><button type="button" class="btn secondary">Reiniciar</button>
             </div>
             <noscript
-              ><a class="btn primary" href="https://triangulo-proibido.vercel.app/#6-AC-BD-CE-DF-AB-AF"
+              ><a
+                class="btn primary"
+                href="https://triangulo-proibido.vercel.app/#6-AC-BD-CE-DF-AB-AF"
                 >Abrir a sétima jogada</a
               ></noscript
             >
@@ -127,132 +184,12 @@
           </figure>
         </div>
       </section>
-      <section class="wrap j-steps" aria-label="Como explorar">
-        <article>
-          <b aria-hidden="true">1</b>
-          <div>
-            <h2>Ligue dois pontos</h2>
-            <p>Escolha seis pontos. A dupla se alterna, e cada ligação só pode receber uma cor.</p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">2</b>
-          <div>
-            <h2>Compare duas opções</h2>
-            <p>Abra Investigar e observe o que muda quando o Azul liga A a D ou A a E.</p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">3</b>
-          <div>
-            <h2>Volte uma jogada</h2>
-            <p>Use o histórico para descobrir quando surgiram os dois primeiros lados do triângulo.</p>
-          </div>
-        </article>
-      </section>
-      <section id="professores" class="j-guide">
-        <div class="wrap j-lesson">
-          <figure class="screens">
-            <div role="group" aria-label="Telas da aplicação" hidden>
-              <button
-                type="button"
-                data-wide="tr-setup"
-                data-slim="tr-setup-m"
-                data-description="Escolha de quatro a oito pontos e decida se as ameaças ficam visíveis."
-                aria-pressed="true"
-              >
-                Opções</button
-              ><button
-                type="button"
-                data-wide="tr-game"
-                data-slim="tr-game-m"
-                data-description="A já está ligado a B, C e F. Restam D e E."
-                aria-pressed="false"
-              >
-                Jogada</button
-              ><button
-                type="button"
-                data-wide="tr-compare"
-                data-slim="tr-compare-m"
-                data-description="A–D mantém a partida em andamento. A–E fecha o triângulo azul A–C–E."
-                aria-pressed="false"
-              >
-                Investigar</button
-              ><button
-                type="button"
-                data-wide="tr-end"
-                data-slim="tr-end-m"
-                data-description="A última ligação completa um triângulo azul. A vitória é do Vermelho."
-                aria-pressed="false"
-              >
-                Resultado
-              </button>
-            </div>
-            <a class="enlarge" href="/assets/img/tr-setup.png" aria-label="Ampliar captura de tela">
-              <picture
-                ><source
-                  media="(max-width:600px)"
-                  width="390"
-                  height="844"
-                  srcset="/assets/img/tr-setup-m.png"
-                />
-                <img
-                  width="1366"
-                  height="768"
-                  loading="lazy"
-                  src="/assets/img/tr-setup.png"
-                  alt="Escolha de quatro a oito pontos e decida se as ameaças ficam visíveis."
-                />
-              </picture>
-              <span aria-hidden="true"
-                ><svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                >
-                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
-            ></a>
-            <figcaption aria-live="polite">
-              Escolha de quatro a oito pontos e decida se as ameaças ficam visíveis.
-            </figcaption>
-            <dialog aria-label="Tela ampliada">
-              <button type="button" aria-label="Fechar ampliação">
-                Fechar <span aria-hidden="true">×</span>
-              </button>
-            </dialog>
-          </figure>
-          <div>
-            <div class="kicker">Para professores</div>
-            <h2>Com seis pontos, dá para terminar sem triângulos?</h2>
-            <p>
-              Comece com cinco pontos. Pinte de azul os lados de um pentágono e de vermelho as diagonais.
-              Adicione um sexto ponto e tente manter a regra.
-            </p>
-            <details>
-              <summary>Por que funciona com cinco?</summary>
-              <p>
-                Os lados formam um ciclo azul de cinco pontos. As diagonais formam outro ciclo, vermelho.
-                Nenhum ciclo de cinco arestas contém um triângulo.
-              </p>
-            </details>
-            <details>
-              <summary>O que muda com seis?</summary>
-              <p>
-                Das cinco ligações que saem de um ponto, pelo menos três têm a mesma cor. Se for azul, uma
-                ligação azul entre esses três vizinhos fecha um triângulo com o ponto inicial. Se não houver
-                nenhuma, os três vizinhos formam um triângulo vermelho.
-              </p>
-            </details>
-            <a class="btn primary" href="/materiais/#triangulo-proibido">Folha de atividade</a>
-          </div>
-        </div>
-      </section>
+
       <nav class="wrap j-links" aria-label="Outros caminhos">
-        <a target="_blank" rel="noopener" href="https://triangulo-proibido.vercel.app/#6-AC-BD-CE-DF-AB-AF"
+        <a
+          target="_blank"
+          rel="noopener"
+          href="https://triangulo-proibido.vercel.app/#6-AC-BD-CE-DF-AB-AF"
           >Abrir a sétima jogada ↗</a
         ><a href="/chocolate-envenenado/">Chocolate Envenenado →</a
         ><a href="/projetos/">Todos os projetos →</a>
@@ -262,7 +199,23 @@
       <div class="wrap footer-inner">
         <div>
           <a href="/" class="logo"
-            ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="dc"
+              viewBox="0 0 103 62"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+              />
+              <path
+                fill="currentColor"
+                d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
           >
           <p>Professor de Matemática<br />Campinas, SP</p>
         </div>
@@ -297,5 +250,44 @@
         </div>
       </div>
     </footer>
+    <script type="application/json" id="roteiro">
+      {
+        "name": "Triângulo Proibido",
+        "title": "Como jogar",
+        "accent": "#6ad5ff",
+        "bg": "#071329",
+        "glow": "#1546af",
+        "slides": [
+          {
+            "heading": "Escolha o adversário",
+            "text": "Jogue em dupla ou desafie o computador. O Azul começa. O objetivo é evitar um triângulo da sua própria cor.",
+            "note": "Contra o computador, você joga de azul.",
+            "alt": "Escolha do modo de partida e dos pontos.",
+            "image": "tr-setup.webp"
+          },
+          {
+            "heading": "Ligue dois pontos",
+            "text": "Toque em um ponto e depois em outro para traçar uma ligação livre. Para cancelar, toque novamente no primeiro ponto.",
+            "note": "Uma linha já usada não muda de cor. Cruzamentos não contam como pontos.",
+            "alt": "Ligações vermelhas e azuis entre seis pontos.",
+            "image": "tr-game.webp"
+          },
+          {
+            "heading": "Compare as opções",
+            "text": "Em Investigar, compare as duas ligações possíveis da imagem. Procure dois lados da sua cor antes de traçar o terceiro.",
+            "note": "Se A–C e C–E já são azuis, o que acontece ao ligar A e E de azul?",
+            "alt": "Comparação das jogadas A–D e A–E.",
+            "image": "tr-compare.webp"
+          },
+          {
+            "heading": "Reveja a última jogada",
+            "text": "Quem completar um triângulo da própria cor perde. Abra Rever partida e procure a primeira jogada que criou o risco.",
+            "note": "Com seis pontos, é impossível preencher todas as ligações sem formar um triângulo de uma só cor.",
+            "alt": "Triângulo azul completo e vitória do Vermelho.",
+            "image": "tr-end.webp"
+          }
+        ]
+      }
+    </script>
   </body>
 </html>

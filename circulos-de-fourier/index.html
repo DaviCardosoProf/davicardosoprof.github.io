@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="project snap-page">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -17,7 +17,13 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
-    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="/assets/fonts/outfit-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="stylesheet" href="/assets/atividades.css" />
     <script src="/assets/site.js" defer></script>
@@ -30,14 +36,39 @@
     <link rel="stylesheet" href="/assets/five.css" />
     <script defer src="/assets/jogos.js"></script>
     <script defer src="/assets/five.js"></script>
+    <link rel="stylesheet" href="/assets/apresentacao.css" />
+    <link rel="stylesheet" href="/assets/guia.css" />
+    <script type="module" src="/assets/apresentacao.js"></script>
   </head>
   <body class="orbits" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
       <div class="wrap bar">
         <a href="/" class="logo" aria-label="Davi Cardoso, início"
-          ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
-        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="dc"
+            viewBox="0 0 103 62"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+            />
+            <path
+              fill="currentColor"
+              d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button
+          class="toggle"
+          type="button"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
           <svg
             aria-hidden="true"
             class="ico"
@@ -63,8 +94,8 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Navegação principal">
-          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
-          ><a href="#professores">Para professores</a
+          <a href="/projetos/">Projetos</a><a href="#experimente">Experimente</a
+          ><a href="#como-jogar" aria-haspopup="dialog">Como funciona</a
           ><a class="nav-cta" href="/"
             >Portfólio<svg
               aria-hidden="true"
@@ -88,8 +119,8 @@
           <h1>Círculos de <em>Fourier</em></h1>
           <img class="lab-art" src="/assets/img/epiciclos.webp" alt="" fetchpriority="high" />
           <p>
-            Como círculos desenham um cavalo de xadrez? Escolha uma figura ou crie seu traço e veja a ponta
-            das setas percorrer o contorno.
+            Como círculos desenham um cavalo de xadrez? Escolha uma figura ou crie seu traço e veja
+            a ponta das setas percorrer o contorno.
           </p>
           <div class="actions">
             <a
@@ -97,19 +128,43 @@
               href="https://circulos-de-fourier.vercel.app/"
               target="_blank"
               rel="noopener"
-              >Abrir o ateliê <span aria-hidden="true">↗</span></a
-            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M6 4v16l14-8Z" /></svg
+              >Abrir o ateliê</a
+            ><a id="como-jogar" class="btn secondary" href="#como-jogar" aria-haspopup="dialog"
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+              >Como funciona</a
+            >
           </div>
         </div>
       </section>
-      <section class="lab-demo" id="como-jogar">
+      <section class="lab-demo" id="experimente">
         <div class="wrap trial">
           <div>
             <div class="kicker">Experimente aqui</div>
             <h2>Quando aparece o cavalo?</h2>
             <p>
-              Comece com quatro círculos. Tente reconhecer a figura e procure detalhes novos a cada aumento no
-              número de círculos.
+              Comece com quatro círculos. Tente reconhecer a figura e procure detalhes novos a cada
+              aumento no número de círculos.
             </p>
             <div class="actions" hidden>
               <button class="btn primary" type="button">Adicionar círculos</button
@@ -127,133 +182,7 @@
           </figure>
         </div>
       </section>
-      <section class="wrap j-steps" aria-label="Como explorar">
-        <article>
-          <b aria-hidden="true">1</b>
-          <div>
-            <h2>Escolha um contorno</h2>
-            <p>
-              Abra a galeria e inicie o cavalo. Observe onde começa a segunda seta e acompanhe a ponta da
-              última.
-            </p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">2</b>
-          <div>
-            <h2>Mude um parâmetro</h2>
-            <p>Pause a animação. Aumente o número de círculos e procure as mudanças nas orelhas e na base.</p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">3</b>
-          <div>
-            <h2>Crie sua versão</h2>
-            <p>Desenhe uma silhueta em um traço. Feche o contorno, compare as versões e salve o resultado.</p>
-          </div>
-        </article>
-      </section>
-      <section id="professores" class="j-guide">
-        <div class="wrap j-lesson">
-          <figure class="screens">
-            <div role="group" aria-label="Telas da aplicação" hidden>
-              <button
-                type="button"
-                data-wide="fo-list"
-                data-slim="fo-list-m"
-                data-description="Cavalo, pi, borboleta e foguete oferecem contornos bem diferentes."
-                aria-pressed="true"
-              >
-                Galeria</button
-              ><button
-                type="button"
-                data-wide="fo-play"
-                data-slim="fo-play-m"
-                data-description="A ponta do último vetor desenha a linha amarela."
-                aria-pressed="false"
-              >
-                Movimento</button
-              ><button
-                type="button"
-                data-wide="fo-compare"
-                data-slim="fo-compare-m"
-                data-description="O mesmo cavalo reconstruído com 4, 16 e 64 círculos."
-                aria-pressed="false"
-              >
-                Comparação</button
-              ><button
-                type="button"
-                data-wide="fo-draw"
-                data-slim="fo-draw-m"
-                data-description="Feche seu próprio traço e observe o que as rotações conseguem reproduzir."
-                aria-pressed="false"
-              >
-                Desenho livre
-              </button>
-            </div>
-            <a class="enlarge" href="/assets/img/fo-list.png" aria-label="Ampliar captura de tela">
-              <picture
-                ><source
-                  media="(max-width:600px)"
-                  width="390"
-                  height="844"
-                  srcset="/assets/img/fo-list-m.png"
-                />
-                <img
-                  width="1366"
-                  height="768"
-                  loading="lazy"
-                  src="/assets/img/fo-list.png"
-                  alt="Cavalo, pi, borboleta e foguete oferecem contornos bem diferentes."
-                />
-              </picture>
-              <span aria-hidden="true"
-                ><svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                >
-                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
-            ></a>
-            <figcaption aria-live="polite">
-              Cavalo, pi, borboleta e foguete oferecem contornos bem diferentes.
-            </figcaption>
-            <dialog aria-label="Tela ampliada">
-              <button type="button" aria-label="Fechar ampliação">
-                Fechar <span aria-hidden="true">×</span>
-              </button>
-            </dialog>
-          </figure>
-          <div>
-            <div class="kicker">Para professores</div>
-            <h2>Velocidade e detalhe têm o mesmo efeito?</h2>
-            <p>
-              Peça que uma dupla altere apenas a velocidade e outra apenas o número de círculos. Comparem os
-              traços depois de uma volta completa.
-            </p>
-            <details>
-              <summary>Por que a velocidade não muda o contorno?</summary>
-              <p>
-                Todas as rotações aceleram na mesma proporção. As posições aparecem mais cedo, mas a curva
-                completa é a mesma.
-              </p>
-            </details>
-            <details>
-              <summary>Por que o desenho se aproxima do original?</summary>
-              <p>
-                O programa mede o contorno em 384 pontos. Cada círculo acrescenta uma rotação calculada a
-                partir desses pontos. As rotações de maior raio entram primeiro e as seguintes refinam a
-                curva.
-              </p>
-            </details>
-            <a class="btn primary" href="/materiais/#circulos-de-fourier">Folha de atividade</a>
-          </div>
-        </div>
-      </section>
+
       <nav class="wrap j-links" aria-label="Outros caminhos">
         <a target="_blank" rel="noopener" href="https://circulos-de-fourier.vercel.app/#0-24"
           >Desenhar com 24 círculos ↗</a
@@ -264,7 +193,23 @@
       <div class="wrap footer-inner">
         <div>
           <a href="/" class="logo"
-            ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="dc"
+              viewBox="0 0 103 62"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+              />
+              <path
+                fill="currentColor"
+                d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
           >
           <p>Professor de Matemática<br />Campinas, SP</p>
         </div>
@@ -299,5 +244,44 @@
         </div>
       </div>
     </footer>
+    <script type="application/json" id="roteiro">
+      {
+        "name": "Círculos de Fourier",
+        "title": "Como funciona",
+        "accent": "#ffdb35",
+        "bg": "#071937",
+        "glow": "#18386b",
+        "slides": [
+          {
+            "heading": "Escolha um contorno",
+            "text": "Abra a Galeria, escolha o cavalo e toque em Iniciar. Veja onde a ponta amarela começa a desenhar.",
+            "note": "Você também pode importar uma imagem ou criar seu próprio traço.",
+            "alt": "Galeria com cavalo, borboleta, foguete e símbolo de pi.",
+            "image": "fo-list.webp"
+          },
+          {
+            "heading": "Siga a ponta da caneta",
+            "text": "Cada seta gira a partir da ponta da anterior. A última deixa o rastro amarelo. Pause e avance um passo para acompanhar o movimento.",
+            "note": "Mude a velocidade sem alterar o número de círculos. O desenho muda?",
+            "alt": "Setas encadeadas e contorno do cavalo.",
+            "image": "fo-play.webp"
+          },
+          {
+            "heading": "Compare os detalhes",
+            "text": "Toque em Comparar e observe os traços feitos com 4, 16 e 64 círculos. Procure a orelha e a crina do cavalo.",
+            "note": "Sobreponha o original para encontrar as diferenças.",
+            "alt": "O mesmo contorno em três níveis de detalhe.",
+            "image": "fo-compare.webp"
+          },
+          {
+            "heading": "Desenhe sua versão",
+            "text": "Em Desenho livre, faça uma linha contínua e una as pontas com Fechar traço. Comece com poucos círculos e vá aumentando.",
+            "note": "O programa decompõe 384 pontos do contorno em rotações e usa os círculos maiores primeiro.",
+            "alt": "Coração desenhado à mão, com os extremos próximos.",
+            "image": "fo-draw.webp"
+          }
+        ]
+      }
+    </script>
   </body>
 </html>

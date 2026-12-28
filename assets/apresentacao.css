@@ -1,0 +1,232 @@
+/* A primeira tela inclui a barra de navegação. */
+html.project {
+  --bar-height: calc(clamp(76px, 6.6vw, 91px) + 1px);
+  scroll-padding-top: 0;
+}
+html.project.snap-ready {
+  scroll-snap-type: y mandatory;
+}
+.project main > section,
+.project footer {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.project footer {
+  scroll-snap-align: end;
+}
+.project main > section:first-child {
+  scroll-margin-top: var(--bar-height);
+  min-height: calc(100svh - var(--bar-height));
+}
+.project main > :is(.lab-intro, .j-stage, .stage, .lab-demo, .taste) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+}
+.project main > :is(.lab-demo, .taste) {
+  min-height: calc(100svh - 7rem);
+}
+.project main .actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.53em;
+  line-height: 1.15;
+  min-height: clamp(54px, 4.65vw, 67px);
+  padding-inline: 1.05em;
+  font-size: clamp(17px, 1.53vw, 23px);
+  font-weight: 680;
+  border-radius: 18px;
+  transition:
+    box-shadow 0.25s,
+    transform 0.25s,
+    background 0.25s,
+    border-color 0.25s;
+}
+.project .actions .btn svg {
+  flex: none;
+  width: 1.18em;
+  height: 1.18em;
+  transition: transform 0.24s;
+}
+.project main .actions .secondary {
+  background: color-mix(in srgb, var(--paper) 90%, transparent);
+  border: 1.6px solid color-mix(in srgb, var(--ink) 32%, var(--paper));
+  color: var(--ink);
+  box-shadow: 0 4px 14px #06183b0b;
+}
+.project main .actions .secondary svg {
+  color: var(--accent);
+}
+.project .show main .actions .secondary svg,
+.project .math main .actions .secondary svg {
+  color: var(--sun);
+}
+.project .actions .btn:focus-visible,
+.project .j-links a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 5px;
+}
+.project :is(.lab-pitch, .j-copy, .pitch) p {
+  line-height: 1.32;
+  letter-spacing: -0.018em;
+  text-wrap: pretty;
+}
+.project main .j-links {
+  position: static;
+  box-shadow: none;
+  border: 0;
+  padding-inline: 0;
+  gap: 12px;
+  padding-block: 24px;
+  flex-wrap: wrap;
+}
+.project .j-links a {
+  width: auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 9px 17px;
+  border-radius: 15px;
+  background: color-mix(in srgb, var(--accent) 7%, var(--paper));
+  font-size: clamp(16px, 1.4vw, 21px);
+  transition:
+    background 0.25s,
+    transform 0.25s;
+}
+.project .trial button,
+.project .try button,
+.project .taste button {
+  transition:
+    background 0.22s,
+    color 0.22s,
+    border-color 0.22s,
+    transform 0.22s;
+}
+@media (hover: hover) {
+  .project main .actions .btn:hover,
+  .project .j-links a:hover {
+    transform: translateY(-3px);
+  }
+  .project main .actions .secondary:hover {
+    border-color: var(--accent);
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 14%, transparent);
+  }
+  .project .actions .btn:hover svg {
+    transform: scale(1.1);
+  }
+  .project .j-links a:hover {
+    background: color-mix(in srgb, var(--accent) 13%, var(--paper));
+  }
+}
+.project main .actions .btn:active,
+.project .try button:active,
+.project .taste button:active {
+  transform: scale(0.97);
+}
+@media (min-width: 841px) and (max-height: 790px) {
+  .project main :is(.lab-pitch, .j-layout, .game-hero) {
+    padding-block: 24px;
+  }
+  .project .game-hero .emcee {
+    max-height: 78svh;
+  }
+  .project .lab-pitch .lab-art {
+    max-height: 78svh;
+    object-fit: contain;
+  }
+}
+@media (max-width: 840px) {
+  html.project {
+    --bar-height: 71px;
+  }
+  .project main .j-links {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    text-align: center;
+  }
+  .project .j-links a {
+    justify-content: center;
+  }
+}
+@media (max-width: 720px) {
+  .project main .actions {
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+  }
+  .project .actions .btn {
+    flex: 1 1 auto;
+  }
+  .project :is(.lab-pitch, .j-copy, .pitch) p {
+    margin-inline: auto;
+    text-align: center;
+    text-wrap: balance;
+    line-height: 1.24;
+  }
+  .project main .actions .btn {
+    padding-inline: 0.8em;
+    min-height: 52px;
+  }
+  .project .j-links {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    text-align: center;
+  }
+  .project .j-links a {
+    justify-content: center;
+  }
+}
+@media (max-width: 480px) {
+  .project main .actions .btn {
+    width: 100%;
+    flex-basis: 100%;
+    font-size: 19px;
+  }
+  .project main :is(.lab-pitch, .game-hero, .j-layout) {
+    padding-block: 24px;
+  }
+  .project .lab-pitch .lab-art {
+    max-height: 32svh;
+    object-fit: contain;
+  }
+  .project .game-hero .emcee {
+    max-height: 34svh;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes project-in {
+    from {
+      opacity: 0;
+      translate: 0 14px;
+    }
+    to {
+      opacity: 1;
+      translate: 0 0;
+    }
+  }
+  @keyframes project-art {
+    from {
+      opacity: 0;
+      scale: 0.94;
+    }
+    to {
+      opacity: 1;
+      scale: 1;
+    }
+  }
+  .project :is(.j-copy, .game-hero, .lab-pitch) :is(.kicker, h1, p, .actions) {
+    animation: project-in 0.55s cubic-bezier(0.2, 0.7, 0.3, 1) backwards;
+  }
+  .project :is(.j-copy, .game-hero, .lab-pitch) p {
+    animation-delay: 0.08s;
+  }
+  .project main .actions {
+    animation-delay: 0.15s;
+  }
+  .project :is(.emcee, .lab-art, .try) {
+    animation: project-art 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+  }
+}

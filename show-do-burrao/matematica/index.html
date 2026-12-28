@@ -1,10 +1,13 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="project snap-page">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Show do Burrão – Matemática | Davi Cardoso</title>
-    <meta name="description" content="Desafie a turma com perguntas de matemática, lógica e curiosidades." />
+    <meta
+      name="description"
+      content="Desafie a turma com perguntas de matemática, lógica e curiosidades."
+    />
     <link rel="canonical" href="https://davicardosoprof.github.io/show-do-burrao/matematica/" />
     <meta property="og:title" content="Show do Burrão – Matemática | Davi Cardoso" />
     <meta
@@ -14,7 +17,13 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
-    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="/assets/fonts/outfit-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="stylesheet" href="/assets/atividades.css" />
     <script src="/assets/site.js" defer></script>
@@ -27,14 +36,39 @@
     <link rel="stylesheet" href="/assets/show.css" />
     <script defer src="/assets/jogos.js"></script>
     <script defer src="/assets/show.js"></script>
+    <link rel="stylesheet" href="/assets/apresentacao.css" />
+    <link rel="stylesheet" href="/assets/guia.css" />
+    <script type="module" src="/assets/apresentacao.js"></script>
   </head>
   <body class="math" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
       <div class="wrap bar">
         <a href="/" class="logo" aria-label="Davi Cardoso, início"
-          ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
-        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="dc"
+            viewBox="0 0 103 62"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+            />
+            <path
+              fill="currentColor"
+              d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button
+          class="toggle"
+          type="button"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
           <svg
             aria-hidden="true"
             class="ico"
@@ -60,8 +94,8 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Navegação principal">
-          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como jogar</a
-          ><a href="#professores">Para professores</a
+          <a href="/projetos/">Projetos</a><a href="#experimente">Experimente</a
+          ><a href="#como-jogar" aria-haspopup="dialog">Como jogar</a
           ><a class="nav-cta" href="/"
             >Portfólio<svg
               aria-hidden="true"
@@ -110,22 +144,23 @@
                 rel="noopener noreferrer"
                 aria-label="Jogar agora (abre em nova aba)"
                 ><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M5 4v16a1 1 0 0 0 1.5.86l14-8a1 1 0 0 0 0-1.72l-14-8A1 1 0 0 0 5 4Z" /></svg
+                  <path
+                    d="M5 4v16a1 1 0 0 0 1.5.86l14-8a1 1 0 0 0 0-1.72l-14-8A1 1 0 0 0 5 4Z"
+                  /></svg
                 >Jogar agora</a
-              ><a class="btn secondary" href="#como-jogar"
+              ><a id="como-jogar" class="btn secondary" href="#como-jogar" aria-haspopup="dialog"
                 ><svg
-                  aria-hidden="true"
                   class="ico"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
                   stroke-width="2"
-                  stroke-linecap="round"
                   stroke-linejoin="round"
+                  stroke-linecap="round"
+                  aria-hidden="true"
                 >
-                  <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" />
-                </svg>
-                Como jogar</a
+                  <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+                >Como jogar</a
               >
             </div>
           </div>
@@ -180,7 +215,7 @@
           >
         </div>
       </div>
-      <section class="taste" aria-labelledby="demo-title">
+      <section class="taste" id="experimente" aria-labelledby="demo-title">
         <div class="wrap taste-layout">
           <div>
             <div class="kicker">Uma rodada de teste</div>
@@ -209,138 +244,7 @@
           >
         </div>
       </section>
-      <section class="wrap j-steps" id="como-jogar" aria-label="Como jogar">
-        <article>
-          <b aria-hidden="true">1</b>
-          <div>
-            <h2>Monte as equipes</h2>
-            <p>
-              Escolha de duas a cinco equipes. Ajuste o tempo, a pontuação e a categoria. Você também pode
-              escolher a primeira pergunta.
-            </p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">2</b>
-          <div>
-            <h2>Abra o telão</h2>
-            <p>
-              No computador, arraste a janela do telão para a tela estendida. Também dá para jogar em uma
-              única tela.
-            </p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">3</b>
-          <div>
-            <h2>Passe a vez</h2>
-            <p>
-              Registre a escolha da equipe, discuta a explicação e avance. No final, revisitem as questões que
-              ficaram pelo caminho.
-            </p>
-          </div>
-        </article>
-      </section>
-      <section id="professores" class="j-guide">
-        <div class="wrap j-lesson">
-          <figure class="screens">
-            <div role="group" aria-label="Telas da aplicação" hidden>
-              <button
-                type="button"
-                data-wide="mate-play"
-                data-slim="mate-play-mob"
-                data-description="A equipe azul investiga uma propriedade dos números romanos."
-                aria-pressed="true"
-              >
-                Rodada</button
-              ><button
-                type="button"
-                data-wide="mate-cards"
-                data-slim="mate-cards-mob"
-                data-description="O relógio para enquanto a equipe escolhe uma carta."
-                aria-pressed="false"
-              >
-                Cartas</button
-              ><button
-                type="button"
-                data-wide="mate-reveal"
-                data-slim="mate-reveal-mob"
-                data-description="De IV para V. A explicação mostra por que o número aumentou."
-                aria-pressed="false"
-              >
-                Resposta
-              </button>
-            </div>
-            <a class="enlarge" href="/assets/img/mate-play.png" aria-label="Ampliar captura de tela">
-              <picture
-                ><source
-                  media="(max-width:600px)"
-                  width="390"
-                  height="844"
-                  srcset="/assets/img/mate-play-mob.png"
-                />
-                <img
-                  width="1366"
-                  height="768"
-                  loading="lazy"
-                  src="/assets/img/mate-play.png"
-                  alt="A equipe azul investiga uma propriedade dos números romanos."
-                />
-              </picture>
-              <span aria-hidden="true"
-                ><svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                >
-                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
-            ></a>
-            <figcaption aria-live="polite">
-              A equipe azul investiga uma propriedade dos números romanos.
-            </figcaption>
-            <dialog aria-label="Tela ampliada">
-              <button type="button" aria-label="Fechar ampliação">
-                Fechar <span aria-hidden="true">×</span>
-              </button>
-            </dialog>
-          </figure>
-          <div>
-            <div class="kicker">Para professores</div>
-            <h2>Tirar uma letra pode aumentar um número?</h2>
-            <p>
-              Busque “números romanos” ao escolher a pergunta de abertura. Antes de revelar a resposta, peça
-              que cada equipe registre o valor dos quatro números e teste a retirada de uma letra.
-            </p>
-            <details>
-              <summary>Como explorar a regra de subtração?</summary>
-              <p>
-                Compare IV com VI. Em IV, o I à esquerda diminui o valor de V. Em VI, o I à direita aumenta
-                esse valor. Desafie a turma a prever o que muda em IX e XI.
-              </p>
-            </details>
-            <details>
-              <summary>Como ajustar o som?</summary>
-              <p>
-                Abra o alto-falante no jogo para ajustar música e efeitos separadamente. A tecla M silencia ou
-                reativa o áudio. Na projeção, o som sai só pela janela do professor.
-              </p>
-            </details>
-            <details>
-              <summary>Como funcionam as quatro ajudas?</summary>
-              <p>
-                Cada equipe pode usar cada ajuda uma vez. Pular troca a pergunta. Cartas elimina de zero a
-                três alternativas incorretas. Em Placas, o professor registra os votos. Galera abre uma pausa
-                para ouvir a turma.
-              </p>
-            </details>
-            <a class="btn primary" href="/materiais/#show-do-burrao-matematica">Folha de atividade</a>
-          </div>
-        </div>
-      </section>
+
       <nav class="wrap j-links" aria-label="Outros caminhos">
         <a href="/show-do-burrao/">Conhecer a edição clássica →</a>
         <a href="https://github.com/DaviCardosoProf">Perfil no GitHub ↗</a>
@@ -351,7 +255,23 @@
       <div class="wrap footer-inner">
         <div>
           <a href="/" class="logo"
-            ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="dc"
+              viewBox="0 0 103 62"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+              />
+              <path
+                fill="currentColor"
+                d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
           >
           <p>Professor de Matemática<br />Campinas, SP</p>
         </div>
@@ -386,5 +306,51 @@
         </div>
       </div>
     </footer>
+    <script type="application/json" id="roteiro">
+      {
+        "name": "Show do Burrão · Matemática",
+        "title": "Como jogar",
+        "accent": "#ffda45",
+        "bg": "#290841",
+        "glow": "#7731a5",
+        "slides": [
+          {
+            "heading": "Prepare o palco",
+            "text": "Monte de duas a cinco equipes. Escolha a categoria, o número de rodadas, o tempo e os pontos por acerto. Toque em Iniciar partida.",
+            "note": "Para projetar só o jogo, use Abrir telão e mova a nova janela para o projetor.",
+            "alt": "Equipes e configurações antes da partida.",
+            "image": "mate-setup.webp"
+          },
+          {
+            "heading": "Investigue a pergunta",
+            "text": "Leia o desafio sobre os números romanos e dê tempo para a equipe explicar sua escolha. Toque na alternativa ou use as teclas de 1 a 4.",
+            "note": "Espaço pausa e retoma. Cada equipe responde uma vez por rodada.",
+            "alt": "Pergunta de números romanos com quatro alternativas.",
+            "image": "mate-play.webp"
+          },
+          {
+            "heading": "Peça uma ajuda",
+            "text": "Pular troca a pergunta. Em Cartas, vire uma carta para eliminar de zero a três opções erradas. Placas recolhe votos e Galera abre a discussão.",
+            "note": "Com as ajudas ativadas, cada equipe pode usar cada recurso uma vez na partida.",
+            "alt": "Quatro cartas viradas para baixo.",
+            "image": "mate-cards.webp"
+          },
+          {
+            "heading": "Confira o raciocínio",
+            "text": "Compare a solução com o argumento da equipe. Discuta o que mudou ao retirar uma letra do número romano.",
+            "note": "O acerto soma os pontos escolhidos. O erro não desconta. Enter avança.",
+            "alt": "Alternativa correta e explicação da resposta.",
+            "image": "mate-reveal.webp"
+          },
+          {
+            "heading": "Celebre o resultado",
+            "text": "Confira a classificação e use Revisar erros para retomar as perguntas que causaram mais dúvida, sem mudar o placar.",
+            "note": "Quer outra disputa? Comece uma nova partida ou exporte os resultados.",
+            "alt": "Pódio com a equipe vencedora.",
+            "image": "mate-final.webp"
+          }
+        ]
+      }
+    </script>
   </body>
 </html>

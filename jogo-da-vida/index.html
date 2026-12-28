@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="project snap-page">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -14,7 +14,10 @@
       property="og:description"
       content="Desenhe células e descubra como regras simples criam padrões complexos no autômato celular de Conway."
     />
-    <meta property="og:image" content="https://davicardosoprof.github.io/assets/img/capa-life.png" />
+    <meta
+      property="og:image"
+      content="https://davicardosoprof.github.io/assets/img/capa-life.png"
+    />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Jogo da Vida. Um pulsar verde em uma grade escura." />
@@ -22,21 +25,52 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
-    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="/assets/fonts/outfit-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="stylesheet" href="/assets/jogos.css" />
     <script src="/assets/site.js" defer></script>
     <script src="/assets/jogos.js" defer></script>
+    <link rel="stylesheet" href="/assets/apresentacao.css" />
+    <link rel="stylesheet" href="/assets/guia.css" />
+    <script type="module" src="/assets/apresentacao.js"></script>
   </head>
   <body class="life" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
       <div class="wrap bar">
         <a href="/" class="logo" aria-label="Davi Cardoso, início">
-          <svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="dc"
+            viewBox="0 0 103 62"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+            />
+            <path
+              fill="currentColor"
+              d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+            />
+          </svg>
           <span>Davi Cardoso</span>
         </a>
-        <button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+        <button
+          class="toggle"
+          type="button"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
           <svg
             aria-hidden="true"
             class="ico"
@@ -62,10 +96,9 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Navegação principal">
-          <a href="#inicio" aria-current="page">Início</a>
-          <a href="#padroes">Padrões</a>
-          <a href="#professores">Para professores</a>
-          <a class="nav-cta" href="/">
+          <a href="/projetos/">Projetos</a><a href="#experimente">Experimente</a
+          ><a href="#como-jogar" aria-haspopup="dialog">Como simular</a
+          ><a class="nav-cta" href="/">
             Portfólio
             <svg
               aria-hidden="true"
@@ -115,24 +148,23 @@
                 </svg>
                 Iniciar simulação
               </a>
-              <a class="btn secondary" href="#professores">
-                <svg
+              <a id="como-jogar" class="btn secondary" href="#como-jogar" aria-haspopup="dialog"
+                ><svg
                   class="ico"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
                   stroke-width="2"
-                  stroke-linecap="round"
                   stroke-linejoin="round"
+                  stroke-linecap="round"
                   aria-hidden="true"
                 >
-                  <path d="M12 6C8 3 5 3 2 4v15c3-1 6-1 10 1 4-2 7-2 10-1V4c-3-1-6-1-10 2v14" />
-                </svg>
-                Guia de aula
-              </a>
+                  <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+                >Como simular</a
+              >
             </div>
           </div>
-          <section class="try" aria-label="Teste o pisca-pisca">
+          <section class="try" id="experimente" aria-label="Teste o pisca-pisca">
             <div class="chips run">
               <span id="generation">Geração 0</span>
               <span>3 células vivas</span>
@@ -179,146 +211,50 @@
           </section>
         </div>
       </section>
-      <section class="wrap j-steps" id="padroes" aria-label="Padrões para explorar">
-        <article>
-          <b aria-hidden="true">1</b>
-          <div>
-            <h2>Bloco</h2>
-            <p>
-              Quatro células formam um quadrado. Conte as vizinhas de cada uma. Por que nenhuma desaparece?
-            </p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">2</b>
-          <div>
-            <h2>Pisca-pisca</h2>
-            <p>
-              Avance duas gerações e compare os desenhos. Uma população constante garante uma figura imóvel?
-            </p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">3</b>
-          <div>
-            <h2>Planador</h2>
-            <p>
-              Marque a posição inicial. Após quatro gerações, a figura tem a mesma forma. Onde ela está agora?
-            </p>
-          </div>
-        </article>
-      </section>
-      <section class="j-guide" id="professores">
-        <div class="wrap j-lesson">
-          <figure class="screens">
-            <div role="group" aria-label="Telas da aplicação" hidden>
-              <button
-                type="button"
-                data-wide="vida-home"
-                data-slim="vida-mobile"
-                data-description="O padrão Pulsar em pausa, com 48 células vivas."
-                aria-pressed="true"
-              >
-                Simulação</button
-              ><button
-                type="button"
-                data-wide="vida-patterns"
-                data-slim="vida-patterns-mob"
-                data-description="Biblioteca com prévias do Planador, do Bloco e de outros padrões."
-                aria-pressed="false"
-              >
-                Padrões</button
-              ><button
-                type="button"
-                data-wide="vida-task"
-                data-slim="vida-task-mob"
-                data-description="Desafio de prever se a casa destacada ganhará vida."
-                aria-pressed="false"
-              >
-                Desafios
-              </button>
-            </div>
-            <a class="enlarge" href="/assets/img/vida-home.png" aria-label="Ampliar captura de tela">
-              <picture
-                ><source
-                  media="(max-width:600px)"
-                  width="390"
-                  height="844"
-                  srcset="/assets/img/vida-mobile.png"
-                />
-                <img
-                  width="1366"
-                  height="768"
-                  loading="lazy"
-                  src="/assets/img/vida-home.png"
-                  alt="O padrão Pulsar em pausa, com 48 células vivas."
-                />
-              </picture>
-              <span aria-hidden="true"
-                ><svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                >
-                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
-            ></a>
-            <figcaption aria-live="polite">O padrão Pulsar em pausa, com 48 células vivas.</figcaption>
-            <dialog aria-label="Tela ampliada">
-              <button type="button" aria-label="Fechar ampliação">
-                Fechar <span aria-hidden="true">×</span>
-              </button>
-            </dialog>
-          </figure>
-          <div>
-            <div class="kicker">7º ano · Lógica</div>
-            <h2 id="regras">O que fez a célula nascer?</h2>
-            <p>
-              Marque uma posição com a seta e conte as oito vizinhas, inclusive as diagonais. Antes de
-              avançar, peça à turma que preveja o resultado.
-            </p>
-            <details>
-              <summary>Consultar regras e testar um erro</summary>
-              <p>
-                Uma casa vazia ganha vida com exatamente três vizinhas vivas. Uma célula viva sobrevive com
-                duas ou três. Todas mudam juntas. Se um programa permitir nascer com duas, qual casa ao lado
-                de um bloco revela o erro? Corrija a condição e teste outra vez.
-              </p>
-            </details>
-            <a class="btn primary" href="/materiais/#jogo-da-vida">
-              <svg
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M12 6C8 3 5 3 2 4v15c3-1 6-1 10 1 4-2 7-2 10-1V4c-3-1-6-1-10 2v14" />
-              </svg>
-              Folha de atividade
-            </a>
-            <details>
-              <summary>Acessibilidade e uso sem internet</summary>
-              <p>
-                Espaço inicia e pausa. As setas avançam e voltam. Com foco na grade, use Shift e as setas para
-                selecionar uma posição e Enter para editá-la. Antes da aula, abra a aplicação com internet e
-                aguarde a carga completa. Teste sem rede no mesmo navegador. Os dados ficam nesse dispositivo.
-              </p>
-            </details>
-          </div>
-        </div>
-      </section>
     </main>
     <footer class="wrap j-links">
       <a href="/">← Portfólio de Davi Cardoso</a>
       <a href="/projetos/">Todos os projetos</a>
       <a href="/stop-algebrico/">Stop Algébrico →</a>
     </footer>
+    <script type="application/json" id="roteiro">
+      {
+        "name": "Jogo da Vida",
+        "title": "Como simular",
+        "accent": "#60f5ab",
+        "bg": "#071913",
+        "glow": "#12472e",
+        "slides": [
+          {
+            "heading": "Escolha um padrão",
+            "text": "Abra Padrões e selecione o pisca-pisca. Você também pode desenhar três células vivas lado a lado em uma grade vazia.",
+            "note": "Pause a simulação para observar a posição inicial.",
+            "alt": "Biblioteca de padrões do Jogo da Vida.",
+            "image": "vida-patterns.webp"
+          },
+          {
+            "heading": "Conte as vizinhas",
+            "text": "Observe as oito casas ao redor de cada célula. Uma célula viva sobrevive com duas ou três vizinhas vivas. Uma casa vazia ganha vida com três.",
+            "note": "Todas as células mudam ao mesmo tempo.",
+            "alt": "Três células vivas em linha horizontal na geração zero.",
+            "image": "vida-g0.webp"
+          },
+          {
+            "heading": "Avance uma geração",
+            "text": "Dê um passo. As pontas da linha desaparecem e nascem duas células, uma acima e outra abaixo do centro.",
+            "note": "Avance outra vez. A figura volta à posição inicial?",
+            "alt": "Três células vivas em linha vertical.",
+            "image": "vida-g1.webp"
+          },
+          {
+            "heading": "Teste sua previsão",
+            "text": "Com a ferramenta de inspeção, toque numa casa para ver o que acontecerá. Em Desafios, responda antes de revelar a próxima geração.",
+            "note": "Use Shift e as setas para investigar. Com a grade em foco, Enter alterna a célula.",
+            "alt": "Desafio de prever o estado de uma célula.",
+            "image": "vida-task.webp"
+          }
+        ]
+      }
+    </script>
   </body>
 </html>

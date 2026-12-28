@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="project snap-page">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -17,7 +17,13 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
-    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="/assets/fonts/outfit-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="stylesheet" href="/assets/atividades.css" />
     <script src="/assets/site.js" defer></script>
@@ -30,14 +36,39 @@
     <link rel="stylesheet" href="/assets/lab.css" />
     <script defer src="/assets/jogos.js"></script>
     <script defer src="/assets/lab.js"></script>
+    <link rel="stylesheet" href="/assets/apresentacao.css" />
+    <link rel="stylesheet" href="/assets/guia.css" />
+    <script type="module" src="/assets/apresentacao.js"></script>
   </head>
   <body class="langton" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
       <div class="wrap bar">
         <a href="/" class="logo" aria-label="Davi Cardoso, início"
-          ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
-        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="dc"
+            viewBox="0 0 103 62"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+            />
+            <path
+              fill="currentColor"
+              d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button
+          class="toggle"
+          type="button"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
           <svg
             aria-hidden="true"
             class="ico"
@@ -63,8 +94,8 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Navegação principal">
-          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
-          ><a href="#professores">Para professores</a
+          <a href="/projetos/">Projetos</a><a href="#experimente">Experimente</a
+          ><a href="#como-jogar" aria-haspopup="dialog">Como funciona</a
           ><a class="nav-cta" href="/"
             >Portfólio<svg
               aria-hidden="true"
@@ -88,8 +119,8 @@
           <h1>Formiga de <em>Langton</em></h1>
           <img class="lab-art" src="/assets/img/formiga.webp" alt="" fetchpriority="high" />
           <p>
-            Uma formiga vira, pinta e anda. Descubra como esses três movimentos abrem uma estrada no meio do
-            caos.
+            Uma formiga vira, pinta e anda. Descubra como esses três movimentos abrem uma estrada no
+            meio do caos.
           </p>
           <div class="actions">
             <a
@@ -97,19 +128,43 @@
               href="https://formiga-de-langton.vercel.app/"
               target="_blank"
               rel="noopener"
-              >Simular agora <span aria-hidden="true">↗</span></a
-            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M6 4v16l14-8Z" /></svg
+              >Simular agora</a
+            ><a id="como-jogar" class="btn secondary" href="#como-jogar" aria-haspopup="dialog"
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+              >Como funciona</a
+            >
           </div>
         </div>
       </section>
-      <section class="lab-demo" id="como-jogar">
+      <section class="lab-demo" id="experimente">
         <div class="wrap trial">
           <div>
             <div class="kicker">Experimente aqui</div>
             <h2>De volta ao início?</h2>
             <p>
-              A formiga começa olhando para cima. No branco, vira à direita. No preto, à esquerda. Depois
-              troca a cor da casa e anda. O que muda na quinta jogada?
+              A formiga começa olhando para cima. No branco, vira à direita. No preto, à esquerda.
+              Depois troca a cor da casa e anda. O que muda na quinta jogada?
             </p>
             <div class="actions" hidden>
               <button class="btn primary" type="button">Avançar um passo</button
@@ -127,130 +182,7 @@
           </figure>
         </div>
       </section>
-      <section class="wrap j-steps" aria-label="Como explorar">
-        <article>
-          <b aria-hidden="true">1</b>
-          <div>
-            <h2>Prepare a malha</h2>
-            <p>
-              Escolha a regra clássica e uma formiga. Comece em branco ou pinte algumas casas para testar uma
-              hipótese.
-            </p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">2</b>
-          <div>
-            <h2>Preveja a virada</h2>
-            <p>
-              No branco, vire à direita. No preto, à esquerda. Troque a cor da casa e avance. A direita é
-              sempre a da formiga.
-            </p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">3</b>
-          <div>
-            <h2>Procure a estrada</h2>
-            <p>
-              Com uma formiga e a malha em branco, vá ao passo 12.000. Avance de 104 em 104 passos e observe a
-              ponta da trilha.
-            </p>
-          </div>
-        </article>
-      </section>
-      <section id="professores" class="j-guide">
-        <div class="wrap j-lesson">
-          <figure class="screens">
-            <div role="group" aria-label="Telas da aplicação" hidden>
-              <button
-                type="button"
-                data-wide="a-step"
-                data-slim="a-step-m"
-                data-description="No passo 67, a formiga está sobre uma casa branca e há 15 casas pretas."
-                aria-pressed="true"
-              >
-                Passos</button
-              ><button
-                type="button"
-                data-wide="a-road"
-                data-slim="a-road-m"
-                data-description="A lupa mostra a ponta da estrada no passo 12.000."
-                aria-pressed="false"
-              >
-                Estrada</button
-              ><button
-                type="button"
-                data-wide="a-gallery"
-                data-slim="a-gallery-m"
-                data-description="Quatro regras diferentes, todas com 12.000 passos e a mesma posição inicial."
-                aria-pressed="false"
-              >
-                Padrões
-              </button>
-            </div>
-            <a class="enlarge" href="/assets/img/a-step.png" aria-label="Ampliar captura de tela">
-              <picture
-                ><source
-                  media="(max-width:600px)"
-                  width="390"
-                  height="844"
-                  srcset="/assets/img/a-step-m.png"
-                />
-                <img
-                  width="1366"
-                  height="768"
-                  loading="lazy"
-                  src="/assets/img/a-step.png"
-                  alt="No passo 67, a formiga está sobre uma casa branca e há 15 casas pretas."
-                />
-              </picture>
-              <span aria-hidden="true"
-                ><svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                >
-                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
-            ></a>
-            <figcaption aria-live="polite">
-              No passo 67, a formiga está sobre uma casa branca e há 15 casas pretas.
-            </figcaption>
-            <dialog aria-label="Tela ampliada">
-              <button type="button" aria-label="Fechar ampliação">
-                Fechar <span aria-hidden="true">×</span>
-              </button>
-            </dialog>
-          </figure>
-          <div>
-            <div class="kicker">Para professores</div>
-            <h2>A formiga vai dar voltas para sempre?</h2>
-            <p>
-              Desenhe uma malha no quadro e convide a turma a indicar a próxima casa. Pare depois de quatro
-              passos. Se a posição e a direção se repetiram, por que a trajetória vai mudar?
-            </p>
-            <details>
-              <summary>O que acontece no quinto passo?</summary>
-              <p>
-                A formiga voltou à casa inicial, mas agora a casa é preta. Ela vira à esquerda, deixa a casa
-                branca e avança para um ponto novo.
-              </p>
-            </details>
-            <details>
-              <summary>Como investigar o ciclo de 104 passos?</summary>
-              <p>
-                Na galeria, abra Estrada e observe a ponta da trilha. Após 104 passos, a formiga está duas
-                casas à esquerda e duas abaixo. Pergunte qual será o deslocamento em 312 passos.
-              </p>
-            </details>
-            <a class="btn primary" href="/materiais/#formiga-de-langton">Folha de atividade</a>
-          </div>
-        </div>
-      </section>
+
       <nav class="wrap j-links" aria-label="Outros caminhos">
         <a target="_blank" rel="noopener" href="https://formiga-de-langton.vercel.app/#a=DE,1,12000"
           >Saltar para a estrada ↗</a
@@ -262,7 +194,23 @@
       <div class="wrap footer-inner">
         <div>
           <a href="/" class="logo"
-            ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="dc"
+              viewBox="0 0 103 62"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+              />
+              <path
+                fill="currentColor"
+                d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
           >
           <p>Professor de Matemática<br />Campinas, SP</p>
         </div>
@@ -297,5 +245,44 @@
         </div>
       </div>
     </footer>
+    <script type="application/json" id="roteiro">
+      {
+        "name": "Formiga de Langton",
+        "title": "Como funciona",
+        "accent": "#c31935",
+        "bg": "#fff9f7",
+        "glow": "#ffc0c8",
+        "slides": [
+          {
+            "heading": "Escolha uma regra",
+            "text": "Comece com uma formiga e a regra clássica. A cor da casa onde ela está determina a próxima curva.",
+            "note": "Na casa branca, ela gira à direita. Na preta, à esquerda.",
+            "alt": "Tela de configuração com regra, formigas e malha.",
+            "image": "a-set.webp"
+          },
+          {
+            "heading": "Preveja a virada",
+            "text": "A formiga gira 90°, troca a cor da casa e avança uma posição. Use as setas para conferir cada passo.",
+            "note": "Desative a pista nas configurações e faça uma previsão.",
+            "alt": "Formiga sobre a trilha e indicação da próxima virada.",
+            "image": "a-step.webp"
+          },
+          {
+            "heading": "Encontre a estrada",
+            "text": "Acelere a simulação clássica. Observe o caminho que sai do emaranhado após milhares de passos.",
+            "note": "Procure um trecho que se repete, deslocado na diagonal.",
+            "alt": "Estrada diagonal formada pela formiga.",
+            "image": "a-road.webp"
+          },
+          {
+            "heading": "Invente outra regra",
+            "text": "Na galeria, compare trajetórias com o mesmo número de passos. Depois teste DDEE, com duas curvas à direita e duas à esquerda na lista de cores.",
+            "note": "Cada letra indica a curva de uma cor. A casa passa à próxima cor após o giro.",
+            "alt": "Quatro desenhos com regras diferentes.",
+            "image": "a-gallery.webp"
+          }
+        ]
+      }
+    </script>
   </body>
 </html>

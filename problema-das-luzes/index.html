@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="project snap-page">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -17,7 +17,13 @@
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
     <link rel="icon" href="/assets/dc.svg" type="image/svg+xml" />
-    <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link
+      rel="preload"
+      href="/assets/fonts/outfit-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="/assets/site.css" />
     <link rel="stylesheet" href="/assets/atividades.css" />
     <script src="/assets/site.js" defer></script>
@@ -30,14 +36,39 @@
     <link rel="stylesheet" href="/assets/four.css" />
     <script defer src="/assets/jogos.js"></script>
     <script defer src="/assets/four.js"></script>
+    <link rel="stylesheet" href="/assets/apresentacao.css" />
+    <link rel="stylesheet" href="/assets/guia.css" />
+    <script type="module" src="/assets/apresentacao.js"></script>
   </head>
   <body class="lights" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
       <div class="wrap bar">
         <a href="/" class="logo" aria-label="Davi Cardoso, início"
-          ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
-        ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="dc"
+            viewBox="0 0 103 62"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+            />
+            <path
+              fill="currentColor"
+              d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+            /></svg
+          ><span>Davi Cardoso</span></a
+        ><button
+          class="toggle"
+          type="button"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Menu"
+        >
           <svg
             aria-hidden="true"
             class="ico"
@@ -63,8 +94,8 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Navegação principal">
-          <a href="#inicio" aria-current="page">Início</a><a href="#como-jogar">Como explorar</a
-          ><a href="#professores">Para professores</a
+          <a href="/projetos/">Projetos</a><a href="#experimente">Experimente</a
+          ><a href="#como-jogar" aria-haspopup="dialog">Como jogar</a
           ><a class="nav-cta" href="/"
             >Portfólio<svg
               aria-hidden="true"
@@ -88,7 +119,8 @@
           <h1>Problema das <em>Luzes</em></h1>
           <img class="lab-art" src="/assets/img/lampada.webp" alt="" fetchpriority="high" />
           <p>
-            Um toque muda várias luzes de uma vez. Descubra como apagar o painel com o menor número de toques.
+            Um toque muda várias luzes de uma vez. Descubra como apagar o painel com o menor número
+            de toques.
           </p>
           <div class="actions">
             <a
@@ -96,19 +128,43 @@
               href="https://problema-das-luzes.vercel.app/"
               target="_blank"
               rel="noopener"
-              >Apagar as luzes <span aria-hidden="true">↗</span></a
-            ><a class="btn secondary" href="#como-jogar">Como explorar</a>
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M6 4v16l14-8Z" /></svg
+              >Apagar as luzes</a
+            ><a id="como-jogar" class="btn secondary" href="#como-jogar" aria-haspopup="dialog"
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+              >Como jogar</a
+            >
           </div>
         </div>
       </section>
-      <section class="lab-demo" id="como-jogar">
+      <section class="lab-demo" id="experimente">
         <div class="wrap trial">
           <div>
             <div class="kicker">Experimente aqui</div>
             <h2>E se uma luz mudar duas vezes?</h2>
             <p>
-              O centro e seus quatro vizinhos estão acesos. Toque no centro duas vezes e observe o painel após
-              cada toque.
+              O centro e seus quatro vizinhos estão acesos. Toque no centro duas vezes e observe o
+              painel após cada toque.
             </p>
             <div class="actions" hidden>
               <button class="btn primary" type="button">Tocar no centro</button
@@ -126,127 +182,7 @@
           </figure>
         </div>
       </section>
-      <section class="wrap j-steps" aria-label="Como explorar">
-        <article>
-          <b aria-hidden="true">1</b>
-          <div>
-            <h2>Comece pelo centro</h2>
-            <p>Abra Primeiro toque. Quais luzes mudam se você tocar na casa central?</p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">2</b>
-          <div>
-            <h2>Experimente a borda</h2>
-            <p>Em Zigue-zague, compare os efeitos de um toque no canto e de outro no meio.</p>
-          </div>
-        </article>
-        <article>
-          <b aria-hidden="true">3</b>
-          <div>
-            <h2>Desenhe uma fase</h2>
-            <p>Crie um desafio no editor. Investigue como a escolha entre cruz e X altera a solução.</p>
-          </div>
-        </article>
-      </section>
-      <section id="professores" class="j-guide">
-        <div class="wrap j-lesson">
-          <figure class="screens">
-            <div role="group" aria-label="Telas da aplicação" hidden>
-              <button
-                type="button"
-                data-wide="lu-list"
-                data-slim="lu-list-m"
-                data-description="Três painéis com tamanhos e soluções diferentes."
-                aria-pressed="true"
-              >
-                Desafios</button
-              ><button
-                type="button"
-                data-wide="lu-play"
-                data-slim="lu-play-m"
-                data-description="O primeiro toque sugerido apaga o centro e acende quatro vizinhas."
-                aria-pressed="false"
-              >
-                Órbita</button
-              ><button
-                type="button"
-                data-wide="lu-guide"
-                data-slim="lu-guide-m"
-                data-description="Compare o antes e o depois. A quantidade de luzes acesas pode aumentar durante uma solução mínima."
-                aria-pressed="false"
-              >
-                Solução guiada</button
-              ><button
-                type="button"
-                data-wide="lu-create"
-                data-slim="lu-create-m"
-                data-description="Escolha a grade, a vizinhança e a posição inicial antes de testar a fase."
-                aria-pressed="false"
-              >
-                Editor
-              </button>
-            </div>
-            <a class="enlarge" href="/assets/img/lu-list.png" aria-label="Ampliar captura de tela">
-              <picture
-                ><source
-                  media="(max-width:600px)"
-                  width="390"
-                  height="844"
-                  srcset="/assets/img/lu-list-m.png"
-                />
-                <img
-                  width="1366"
-                  height="768"
-                  loading="lazy"
-                  src="/assets/img/lu-list.png"
-                  alt="Três painéis com tamanhos e soluções diferentes."
-                />
-              </picture>
-              <span aria-hidden="true"
-                ><svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                >
-                  <path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6" /></svg></span
-            ></a>
-            <figcaption aria-live="polite">Três painéis com tamanhos e soluções diferentes.</figcaption>
-            <dialog aria-label="Tela ampliada">
-              <button type="button" aria-label="Fechar ampliação">
-                Fechar <span aria-hidden="true">×</span>
-              </button>
-            </dialog>
-          </figure>
-          <div>
-            <div class="kicker">Para professores</div>
-            <h2>Acender mais luzes pode ajudar?</h2>
-            <p>
-              Abra Órbita e registre a quantidade de luzes acesas. Peça uma previsão antes de mostrar o
-              primeiro passo da solução guiada.
-            </p>
-            <details>
-              <summary>Por que passar de 13 para 16?</summary>
-              <p>
-                O centro apaga e as quatro vizinhas acendem. Agora cada um dos quatro toques no meio de uma
-                borda apaga quatro luzes.
-              </p>
-            </details>
-            <details>
-              <summary>A ordem dos toques importa?</summary>
-              <p>
-                O resultado de cada luz depende de quantas vezes ela mudou. Uma quantidade par de inversões
-                preserva seu estado. A ordem altera as etapas intermediárias.
-              </p>
-            </details>
-            <a class="btn primary" href="/materiais/#problema-das-luzes">Folha de atividade</a>
-          </div>
-        </div>
-      </section>
+
       <nav class="wrap j-links" aria-label="Outros caminhos">
         <a target="_blank" rel="noopener" href="https://problema-das-luzes.vercel.app/#5-0-15259182"
           >Resolver Órbita ↗</a
@@ -257,7 +193,23 @@
       <div class="wrap footer-inner">
         <div>
           <a href="/" class="logo"
-            ><svg xmlns="http://www.w3.org/2000/svg" class="dc" viewBox="0 0 103 62" fill="none" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"/><path fill="currentColor" d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"/></svg><span>Davi Cardoso</span></a
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="dc"
+              viewBox="0 0 103 62"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
+              />
+              <path
+                fill="currentColor"
+                d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
+              /></svg
+            ><span>Davi Cardoso</span></a
           >
           <p>Professor de Matemática<br />Campinas, SP</p>
         </div>
@@ -292,5 +244,44 @@
         </div>
       </div>
     </footer>
+    <script type="application/json" id="roteiro">
+      {
+        "name": "Problema das Luzes",
+        "title": "Como jogar",
+        "accent": "#ffdf48",
+        "bg": "#091737",
+        "glow": "#184775",
+        "slides": [
+          {
+            "heading": "Escolha um desafio",
+            "text": "Seu objetivo é apagar todas as luzes. Observe as casas amarelas e a regra do tabuleiro antes de tocar.",
+            "note": "Experimente primeiro uma fase pequena.",
+            "alt": "Galeria de tabuleiros com luzes acesas.",
+            "image": "lu-list.webp"
+          },
+          {
+            "heading": "Preveja o efeito",
+            "text": "Um toque inverte a casa escolhida e as vizinhas indicadas pela regra. No canto, há menos vizinhas.",
+            "note": "Toque duas vezes na mesma casa. O que aconteceu com as luzes?",
+            "alt": "Uma luz central destacada entre as vizinhas.",
+            "image": "lu-play.webp"
+          },
+          {
+            "heading": "Compare dois toques",
+            "text": "Use a dica para acompanhar a solução guiada. Compare o tabuleiro antes e depois de cada movimento.",
+            "note": "Tente trocar a ordem de dois toques. A solução mínima vale três estrelas.",
+            "alt": "Dois tabuleiros da solução guiada.",
+            "image": "lu-guide.webp"
+          },
+          {
+            "heading": "Desenhe uma fase",
+            "text": "Em Criar desafio, escolha o tamanho e a vizinhança. Prepare um novo tabuleiro e teste seu caminho até apagar as luzes.",
+            "note": "Entregue a posição a outra pessoa e comparem as estratégias.",
+            "alt": "Configuração do tamanho e da regra da fase.",
+            "image": "lu-create.webp"
+          }
+        ]
+      }
+    </script>
   </body>
 </html>

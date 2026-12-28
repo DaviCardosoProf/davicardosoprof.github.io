@@ -66,7 +66,7 @@ all(".life-preview").forEach((canvas) => {
 // O teclado e a roda avançam uma seção. Em telas pequenas, o conteúdo
 // que ultrapassa a área visível continua com a rolagem normal do navegador.
 if (document.documentElement.classList.contains("snap-page")) {
-  const panels = all(".cover, .showcase, .fieldwork, .cv-part, footer");
+  const panels = all(".cover, .showcase, .fieldwork, .cv-part, .project main > section, footer");
   const root = document.documentElement;
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const stopAt = (section) => {
@@ -83,6 +83,7 @@ if (document.documentElement.classList.contains("snap-page")) {
   function navigate(event) {
     const wheel = event.type === "wheel";
     if (
+      document.querySelector("dialog[open]") ||
       event.defaultPrevented ||
       event.metaKey ||
       event.altKey ||
