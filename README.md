@@ -1,16 +1,12 @@
 [![Davi Cardoso · Professor de Matemática](assets/img/perfil.png)](https://davicardosoprof.github.io/)
 
-[Portfólio](https://davicardosoprof.github.io/) · [Currículo](https://davicardosoprof.github.io/sobre/#curriculo) · [Projetos](https://davicardosoprof.github.io/projetos/) · [Materiais para impressão](https://davicardosoprof.github.io/materiais/)
+[Portfólio](https://davicardosoprof.github.io/) · [Currículo](https://davicardosoprof.github.io/sobre/#curriculo) · [Projetos](https://davicardosoprof.github.io/projetos/)
 
 Crio jogos e simulações para explorar problemas de matemática em sala de aula. O GitHub Pages reúne as apresentações, as orientações de aula e as folhas para impressão. Cada botão de acesso abre o aplicativo completo na Vercel em uma nova aba.
 
 ## Identidade e currículo
 
-O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória docente, as pesquisas, a formação e os projetos. A versão [em PDF](curriculo.pdf) cabe em uma folha A4. A identidade inclui o [monograma DC](assets/monograma-dc.svg) e um [avatar ilustrado](assets/img/davi-cardoso.webp).
-
-## Gire um nó matemático
-
-Na [seção Experimente](https://davicardosoprof.github.io/#explorar), arraste o nó de trevo ou use as setas com o modelo em foco. Selecione o nome para entender como o fio dá voltas em uma superfície em forma de boia. As setas ao lado do nome alternam entre três nós. A tecla `Home` restaura a vista inicial.
+O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória docente, as pesquisas, a formação e os projetos. A versão [em PDF](curriculo.pdf) tem duas páginas A4. O [acervo](https://davicardosoprof.github.io/sobre/#acervo) permite consultar cursos, palestras, projetos, eventos e olimpíadas por tema, categoria e ano. A identidade inclui o [monograma DC](assets/monograma-dc.svg) e um [avatar ilustrado](assets/img/davi-cardoso.webp).
 
 ## Oito investigações para a turma
 
@@ -67,6 +63,6 @@ Abra [localhost na porta 8000](http://127.0.0.1:8000/). Os caminhos partem da ra
 
 ## Manutenção
 
-O [modelo interativo](assets/forma.js) calcula a projeção da curva e a iluminação da superfície no próprio navegador, com Canvas 2D. Cada página tem seu próprio `index.html`. O menu, a busca e a impressão usam `assets/site.js`. Os exemplos interativos do Stop e do Jogo da Vida ficam em `assets/jogos.js` e `assets/jogos.css`. As duas edições do Show do Burrão compartilham a galeria e usam `assets/show.js` e `assets/show.css` para as perguntas de demonstração. Os dois laboratórios usam `assets/lab.js` e `assets/lab.css` para demonstrar as regras. Os tabuleiros de demonstração usam `assets/games.js` e `assets/games.css`. Os links de produção estão nas respectivas páginas de apresentação. O portfólio não depende de credenciais de banco de dados.
+Cada página tem seu próprio `index.html`. O menu, a busca e a impressão usam `assets/site.js`. Os exemplos interativos do Stop e do Jogo da Vida ficam em `assets/jogos.js` e `assets/jogos.css`. As duas edições do Show do Burrão compartilham a galeria e usam `assets/show.js` e `assets/show.css` para as perguntas de demonstração. Os dois laboratórios usam `assets/lab.js` e `assets/lab.css` para demonstrar as regras. Os tabuleiros de demonstração usam `assets/games.js` e `assets/games.css`. Os links de produção estão nas respectivas páginas de apresentação. O portfólio não depende de credenciais de banco de dados.
 
 As fontes Outfit e Montserrat são distribuídas com suas licenças na pasta `assets/fonts`.

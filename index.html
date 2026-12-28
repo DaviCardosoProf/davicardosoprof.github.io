@@ -28,8 +28,7 @@
     <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/site.css" />
     <script src="/assets/site.js" defer></script>
-    <link rel="stylesheet" href="/assets/perfil.css" />
-    <script src="/assets/perfil.js" defer></script>
+    <link rel="stylesheet" href="/assets/perfil.css?v=3" />
   </head>
   <body class="home" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -80,7 +79,7 @@
         </button>
         <nav id="nav" aria-label="Navegação principal">
           <a href="/" aria-current="page">Início</a><a href="/sobre/">Currículo</a
-          ><a href="/projetos/">Projetos</a><a href="/materiais/">Materiais</a
+          ><a href="/projetos/">Projetos</a
           ><a class="nav-cta" href="#contato"
             >Contato<svg
               aria-hidden="true"
@@ -167,14 +166,11 @@
             ></a>
           </div>
           <div class="tiles">
-            <a
-              class="card orbits-tile"
-              href="/circulos-de-fourier/"
-              data-key="simulacoes matematica arte circulos fourier vetores epiciclos rotacao desenho"
-              ><div class="visual"><div class="art orbits-art" aria-hidden="true"></div></div>
-              <span class="kind">Desenho e movimento</span>
+            <a class="card stop-tile" href="/stop-algebrico/" data-key="jogos algebra expressoes matematica"
+              ><div class="visual"><div class="art stop" aria-hidden="true"></div></div>
+              <span class="kind">Álgebra em equipes</span>
               <div class="tile-title">
-                Círculos de Fourier<svg
+                Stop Algébrico<svg
                   aria-hidden="true"
                   class="ico"
                   viewBox="0 0 24 24"
@@ -187,16 +183,17 @@
                   <path d="M5 19 19 5M5 5h14v14" />
                 </svg>
               </div>
-              <p>Combine rotações e compare três aproximações de um mesmo desenho.</p></a
-            >
-            <a
-              class="card cocoa-tile"
-              href="/chocolate-envenenado/"
-              data-key="jogos matematica chocolate envenenado chomp simetria estrategia logica area retangulo"
-              ><div class="visual"><div class="art cocoa-art" aria-hidden="true"></div></div>
-              <span class="kind">Estratégia e simetria</span>
+              <p>Quanto vale cada expressão quando a turma sorteia novos valores para x e y?</p></a
+            ><a
+              class="card life-tile"
+              href="/jogo-da-vida/"
+              data-key="simulacoes tecnologia conway automato padroes matematica"
+              ><div class="visual">
+                <canvas width="710" height="420" class="life-preview" aria-hidden="true"></canvas>
+              </div>
+              <span class="kind">Autômato de Conway</span>
               <div class="tile-title">
-                Chocolate Envenenado<svg
+                Jogo da Vida<svg
                   aria-hidden="true"
                   class="ico"
                   viewBox="0 0 24 24"
@@ -209,16 +206,12 @@
                   <path d="M5 19 19 5M5 5h14v14" />
                 </svg>
               </div>
-              <p>Recorte a barra e use a simetria para deixar o veneno para o adversário.</p></a
-            >
-            <a
-              class="card arctic-tile"
-              href="/circulo-artico/"
-              data-key="simulacoes matematica circulo artico diamante asteca probabilidade dominos geometria aleatorio"
-              ><div class="visual"><div class="art arctic-art" aria-hidden="true"></div></div>
-              <span class="kind">Probabilidade e geometria</span>
+              <p>Que formas conseguem se mover na malha sem perder o desenho inicial?</p></a
+            ><a class="card show-tile" href="/show-do-burrao/" data-key="jogos quiz matematica gincana logica"
+              ><div class="visual"><div class="art show" aria-hidden="true"></div></div>
+              <span class="kind">Edição clássica</span>
               <div class="tile-title">
-                Círculo Ártico<svg
+                Show do Burrão<svg
                   aria-hidden="true"
                   class="ico"
                   viewBox="0 0 24 24"
@@ -232,7 +225,7 @@
                 </svg>
               </div>
               <p>
-                Aumente o diamante de dominós e investigue a fronteira entre o acaso e as regiões uniformes.
+                Qual detalhe da pergunta muda a resposta? Um desafio de atenção e cultura geral em equipes.
               </p></a
             >
           </div>
@@ -268,101 +261,6 @@
             <li><span>03</span> Interpretar os dados</li>
           </ol>
         </figure>
-      </section>
-      <section class="activity" id="explorar">
-        <div class="wrap fieldwork">
-          <div>
-            <div class="role">Experimente</div>
-            <h2>Quantas voltas tem este nó?</h2>
-            <p>
-              Arraste a figura para mudar o ponto de vista. Use as setas para trocar de nó e selecione o nome
-              para descobrir como a curva foi construída.
-            </p>
-            <a href="/materiais/" class="inline"
-              >Atividades para a sala de aula
-              <svg
-                class="ico"
-                aria-hidden="true"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M4 12h16m-7-7 7 7-7 7" /></svg
-            ></a>
-          </div>
-          <div class="model">
-            <div class="art knot" role="img" aria-label="Nó de trevo azul sobre um plano cartesiano"></div>
-            <canvas hidden tabindex="0" role="img" aria-describedby="move"></canvas>
-            <div class="spin" hidden>
-              <div role="group" aria-label="Nós matemáticos">
-                <button type="button" aria-label="Nó anterior">
-                  <svg
-                    class="ico"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    aria-hidden="true"
-                  >
-                    <path d="m15 5-7 7 7 7" />
-                  </svg>
-                </button>
-                <button
-                  type="button"
-                  class="explain"
-                  aria-expanded="false"
-                  aria-controls="explainer"
-                  title="Sobre este nó"
-                >
-                  <b aria-live="polite">Nó de trevo</b
-                  ><svg
-                    class="ico"
-                    viewBox="0 0 24 24"
-                    aria-hidden="true"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                  >
-                    <circle cx="12" cy="12" r="9.25" />
-                    <path d="M12 10v7M12 6v2" />
-                  </svg>
-                </button>
-                <button type="button" aria-label="Próximo nó">
-                  <svg
-                    class="ico"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    aria-hidden="true"
-                  >
-                    <path d="m9 5 7 7-7 7" />
-                  </svg>
-                </button>
-              </div>
-              <button type="button" aria-label="Girar modelo" title="Girar modelo">
-                <svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.9"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                  aria-hidden="true"
-                >
-                  <path d="M3 10a9 9 0 1 1 2 8M3 4v6h6" />
-                </svg>
-              </button>
-            </div>
-            <p id="explainer" hidden></p>
-            <span id="move" hidden>Arraste para girar ou use as setas do teclado.</span>
-          </div>
-          <script defer src="/assets/forma.js"></script>
-        </div>
       </section>
     </main>
     <footer id="contato">

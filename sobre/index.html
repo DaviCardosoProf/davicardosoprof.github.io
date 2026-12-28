@@ -28,8 +28,8 @@
     <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/site.css" />
     <script src="/assets/site.js" defer></script>
-    <link rel="stylesheet" href="/assets/perfil.css" />
-    <script src="/assets/perfil.js" defer></script>
+    <link rel="stylesheet" href="/assets/perfil.css?v=3" />
+    <script src="/assets/perfil.js?v=3" defer></script>
   </head>
   <body class="profile" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -80,7 +80,7 @@
         </button>
         <nav id="nav" aria-label="Navegação principal">
           <a href="/">Início</a><a href="/sobre/" aria-current="page">Currículo</a
-          ><a href="/projetos/">Projetos</a><a href="/materiais/">Materiais</a
+          ><a href="/projetos/">Projetos</a
           ><a class="nav-cta" href="#contato"
             >Contato<svg
               aria-hidden="true"
@@ -98,287 +98,1738 @@
       </div>
     </header>
     <main id="conteudo">
-      <div class="wrap">
-        <section class="cvHead" id="curriculo">
-          <div>
-            <div class="role">Professor de Matemática</div>
-            <h1>Currículo<em>.</em></h1>
-            <p class="byline">Davi Cardoso <span> / </span> Campinas, SP</p>
-            <div class="links">
-              <a class="btn primary" href="/curriculo.pdf" download="Davi-Cardoso-Curriculo.pdf"
-                >Baixar PDF
-                <svg
-                  class="ico"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg></a
-              ><a class="btn secondary" href="#contato"
-                >Contato
-                <svg
-                  class="ico"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M4 12h16m-7-7 7 7-7 7" /></svg
-              ></a>
-            </div>
-          </div>
+      <section id="curriculo" class="cv-banner">
+        <div class="wrap cv-id">
           <img
             src="/assets/img/davi-cardoso.webp"
             width="1060"
             height="1060"
             alt="Retrato ilustrado de Davi Cardoso"
+            fetchpriority="high"
           />
-        </section>
-        <div class="cvContent">
-          <aside aria-label="Seções do currículo">
-            <div class="chapterLinks">
-              <a href="#sobre"><span>01</span>Sobre e objetivo</a
-              ><a href="#experiencia"><span>02</span>Experiência</a
-              ><a href="#pesquisa"><span>03</span>Pesquisa</a><a href="#formacao"><span>04</span>Formação</a
-              ><a href="#projetos"><span>05</span>Projetos</a
-              ><a href="#competencias"><span>06</span>Competências</a>
+          <div class="cv-name">
+            <h1>Davi Cardoso<em>.</em></h1>
+            <p>Professor de Matemática</p>
+            <div class="cv-contact">
+              <span
+                ><svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Zm-5 0a3 3 0 1 0-6 0 3 3 0 0 0 6 0Z"
+                  /></svg
+                >Campinas, SP</span
+              ><a href="mailto:DaviCardosoProf@gmail.com"
+                ><svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M2 5h20v14H2zM2 6l10 7L22 6" /></svg
+                >DaviCardosoProf@gmail.com</a
+              >
             </div>
-          </aside>
-          <div class="chapters">
-            <section id="sobre">
-              <h2>Sobre mim</h2>
-              <p class="introtext">
-                Sou professor de Matemática nos anos finais do Ensino Fundamental. Gosto de começar a aula com
-                um problema que admita diferentes estratégias e pedir que os alunos defendam suas escolhas.
-              </p>
-              <h3>Objetivo profissional</h3>
-              <p>
-                Aproximar o ensino de Matemática da investigação científica. Quero desenvolver e avaliar
-                recursos que ajudem os estudantes a formular hipóteses, interpretar dados e justificar
-                conclusões.
-              </p>
-            </section>
-            <section id="experiencia">
-              <h2>Experiência profissional</h2>
-              <div class="when">2025 – atual <span>Rede estadual de São Paulo</span></div>
-              <h3>Professor de Matemática</h3>
-              <p class="place">E.E. Dr. Telêmaco Paioli Melges · Campinas, SP</p>
-              <ul>
-                <li>
-                  Planejo aulas de Matemática e de Orientação de Estudos no Programa Ensino Integral, com
-                  atenção às dificuldades que aparecem nas resoluções dos alunos.
-                </li>
-                <li>
-                  Preparo estudantes para a OBMEP e para processos seletivos de escolas técnicas. Acompanho
-                  equipes na Olimpíada de Matemática da Unicamp.
-                </li>
-                <li>
-                  Organizo oficinas de xadrez e gincanas em que as equipes explicam e comparam estratégias.
-                </li>
-              </ul>
-              <div class="when">2020 – 2022 <span>IFSP · Araraquara</span></div>
-              <h3>Iniciação à docência</h3>
-              <p>
-                Participei como bolsista do Programa Institucional de Bolsa de Iniciação à Docência (PIBID)
-                durante a licenciatura em Matemática.
-              </p>
-            </section>
-            <section id="pesquisa">
-              <h2>Pesquisa e orientação</h2>
-              <div class="when">2026 <span>Orientação de estudantes</span></div>
-              <h3>Desperdício alimentar no contexto escolar</h3>
-              <p>
-                Orientei três estudantes na investigação das sobras de alimentos na escola. O grupo combinou
-                pesagens, entrevistas e um questionário para relacionar a quantidade desperdiçada aos hábitos
-                da comunidade escolar.
-              </p>
-              <p class="distinction">Finalista da 14ª Mostra de Ciências e Tecnologia Instituto 3M.</p>
-              <div class="when">2022 <span>Iniciação científica · IFSP</span></div>
-              <h3>Argumentação e demonstração em geometria</h3>
-              <p>
-                Em minha iniciação científica voluntária, investiguei como construções no GeoGebra e animações
-                com a biblioteca Manim, em Python, podem apoiar o ensino de geometria euclidiana. O projeto
-                resultou em um minicurso para licenciandos e professores de Matemática.
-              </p>
-              <details class="paper">
-                <summary>Trabalho apresentado no VII EnICT</summary>
-                <p>
-                  Cardoso, Davi.
-                  <cite
-                    >Argumentação e prova em geometria plana na educação básica apoiadas pelo uso do software
-                    GeoGebra e de animações matemáticas.</cite
-                  >
-                  VII Encontro de Iniciação Científica e Tecnológica, IFSP, Araraquara, 2022.
-                </p>
-                <a class="inline" href="https://arq.ifsp.edu.br/eventos/enict/7EnICT/paper/view/581"
-                  >Registro no IFSP
-                  <svg
-                    class="ico"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14" /></svg
-                ></a>
-              </details>
-            </section>
-            <section id="formacao">
-              <h2>Formação acadêmica</h2>
-              <div class="when">2019 – 2022 <span>IFSP · Câmpus Araraquara</span></div>
-              <h3>Licenciatura em Matemática</h3>
-              <p>
-                Instituto Federal de Educação, Ciência e Tecnologia de São Paulo. Colação de grau em fevereiro
-                de 2023. Índice de rendimento acadêmico de 8,95.
-              </p>
-              <h3>Formação complementar</h3>
-              <dl class="courses">
-                <div>
-                  <dt>PROLÍMPICO · IMPA</dt>
-                  <dd>120 h</dd>
-                </div>
-                <div>
-                  <dt>Iniciação científica na Educação Básica · Instituto 3M e FEBRACE</dt>
-                  <dd>120 h</dd>
-                </div>
-                <div>
-                  <dt>Multiplica SP · EFAPE</dt>
-                  <dd>90 h</dd>
-                </div>
-              </dl>
-            </section>
-            <section id="projetos">
-              <h2>Projetos educacionais</h2>
-              <p>
-                Desenvolvo atividades digitais para usar em aula. Cada proposta traz uma pergunta para a turma
-                e um roteiro que o professor pode imprimir.
-              </p>
-              <div class="worklist">
-                <a href="/circulos-de-fourier/"
-                  ><img
-                    src="/assets/img/epiciclos.webp"
-                    loading="lazy"
-                    alt=""
-                    width="116"
-                    height="116" /><span
-                    ><strong>Círculos de Fourier</strong>Como círculos em movimento reproduzem um
-                    desenho?</span
-                  ><svg
-                    class="ico"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14" /></svg></a
-                ><a href="/triangulo-proibido/"
-                  ><img
-                    src="/assets/img/triangulos.webp"
-                    loading="lazy"
-                    alt=""
-                    width="116"
-                    height="116" /><span
-                    ><strong>Triângulo Proibido</strong>É possível ligar seis pontos sem fechar um triângulo
-                    de uma só cor?</span
-                  ><svg
-                    class="ico"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14" /></svg></a
-                ><a href="/circulo-artico/"
-                  ><img src="/assets/img/dominos.webp" loading="lazy" alt="" width="116" height="116" /><span
-                    ><strong>Círculo Ártico</strong>Por que surge um círculo ao distribuir dominós ao
-                    acaso?</span
-                  ><svg
-                    class="ico"
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  >
-                    <path d="M5 19 19 5M5 5h14v14" /></svg
-                ></a>
-              </div>
-              <a href="/projetos/" class="inline"
-                >Todos os projetos
-                <svg
-                  class="ico"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M4 12h16m-7-7 7 7-7 7" /></svg
-              ></a>
-            </section>
-            <section id="competencias">
-              <h2>Habilidades e competências</h2>
-              <dl class="skills">
-                <div>
-                  <dt>Ensino de Matemática</dt>
-                  <dd>Resolução de problemas, avaliação formativa e preparação para olimpíadas.</dd>
-                </div>
-                <div>
-                  <dt>Pesquisa</dt>
-                  <dd>
-                    Orientação de estudantes, coleta e interpretação de dados e apresentação de resultados.
-                  </dd>
-                </div>
-                <div>
-                  <dt>Tecnologia educacional</dt>
-                  <dd>
-                    Visualizações com GeoGebra e Python. Desenvolvimento de aplicações interativas com
-                    TypeScript, Svelte e React.
-                  </dd>
-                </div>
-                <div>
-                  <dt>Idiomas</dt>
-                  <dd>Português nativo e japonês com certificação JLPT N2.</dd>
-                </div>
-              </dl>
-              <a class="inline" href="/curriculo.pdf" download="Davi-Cardoso-Curriculo.pdf"
-                >Baixar currículo em PDF
-                <svg
-                  class="ico"
-                  aria-hidden="true"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg
-              ></a>
-            </section>
+          </div>
+          <div class="cv-actions">
+            <a class="btn primary" href="/curriculo.pdf" download="Davi-Cardoso-Curriculo.pdf"
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" /></svg
+              >Baixar PDF</a
+            ><a class="btn secondary" href="https://lattes.cnpq.br/2995972630319162"
+              >Currículo Lattes<svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 18 18 6M7 6h11v11" /></svg
+            ></a>
           </div>
         </div>
+      </section>
+      <div class="cv-menu" role="navigation" aria-label="Seções do currículo">
+        <div class="wrap cv-index">
+          <a href="#sobre"
+            ><svg
+              class="ico"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM4 21a8 7 0 0 1 16 0" /></svg
+            >Sobre</a
+          ><a href="#experiencia"
+            ><svg
+              class="ico"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 7h18v14H3zM8 7V4h8v3M3 12q9 5 18 0M12 13v3" /></svg
+            >Experiência</a
+          ><a href="#pesquisa"
+            ><svg
+              class="ico"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M9 3h6M10 3v6L4 19q-1 2 1.5 2h13q2.5 0 1.5-2L14 9V3M8 14q2-1 4 0t4 0" /></svg
+            >Pesquisa</a
+          ><a href="#formacao"
+            ><svg
+              class="ico"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 10v6" /></svg
+            >Formação</a
+          ><a href="#acervo"
+            ><svg
+              class="ico"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 4v16M9 4v16M14 5l4-1 3 15-4 1z" /></svg
+            >Acervo</a
+          ><a href="#projetos"
+            ><svg
+              class="ico"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 3h7v7H3zM14 3h7v7h-7zM14 14h7v7h-7zM3 14h7v7H3z" /></svg
+            >Projetos</a
+          ><a href="#competencias"
+            ><svg
+              class="ico"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m13 2-9 12h7v8l9-12h-7z" /></svg
+            >Competências</a
+          >
+        </div>
       </div>
+      <section class="cv-part" id="sobre" aria-labelledby="sobre-title">
+        <div class="wrap">
+          <h2 id="sobre-title"><span aria-hidden="true">01</span>Sobre mim</h2>
+          <div class="cv-duo">
+            <div class="overview">
+              <p>Ensino Matemática nos anos finais do Ensino Fundamental na rede estadual de São Paulo.</p>
+              <p>
+                Nas minhas aulas, gosto de propor um problema e pedir uma previsão antes de fazer as contas.
+                Quando aparecem respostas diferentes, a turma compara estratégias e discute o que seria
+                preciso demonstrar.
+              </p>
+            </div>
+            <div class="mission">
+              <h3>
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M21 12a9 9 0 1 1-9-9M16 12a4 4 0 1 1-4-4m0 4 9-9m-4 0v4h4" /></svg
+                >Objetivo profissional
+              </h3>
+              <p>
+                Quero aproximar a pesquisa da sala de aula. Desenvolvo jogos e simulações para que os
+                estudantes testem hipóteses, interpretem dados e expliquem por que uma solução funciona.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="cv-part" id="experiencia" aria-labelledby="experiencia-title">
+        <div class="wrap">
+          <h2 id="experiencia-title"><span aria-hidden="true">02</span>Experiência profissional</h2>
+          <div class="career">
+            <article>
+              <div class="period">Jan. 2025 – atual</div>
+              <div>
+                <h3>Professor de Matemática</h3>
+                <b>E.E. Dr. Telêmaco Paioli Melges · Campinas, SP</b>
+                <p>
+                  Sou professor efetivo da rede estadual no Programa Ensino Integral. Leciono Matemática e
+                  Orientação de Estudos, preparo alunos para a OBMEP e para o ingresso em escolas técnicas e
+                  organizo oficinas de xadrez e gincanas.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div class="period">Mai. – nov. 2022</div>
+              <div>
+                <h3>Colaborador de extensão</h3>
+                <b>Laboratório de Ensino de Matemática · IFSP</b>
+                <p>
+                  Dediquei 305 horas ao projeto “Um espaço de formação”. Preparei atividades no Moodle,
+                  acompanhei plantões de Matemática Básica e de preparação para o Enem e atuei como monitor de
+                  GeoGebra.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div class="period">Out. 2020 – mar. 2022</div>
+              <div>
+                <h3>Iniciação à docência</h3>
+                <b>PIBID · CAPES e IFSP</b>
+                <p>
+                  Recebi bolsa da CAPES de outubro de 2020 a fevereiro de 2022. Participei do subprojeto de
+                  Matemática do núcleo de Araraquara e Bragança Paulista até março de 2022.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div class="period">Mai. – dez. 2019</div>
+              <div>
+                <h3>Monitor bolsista</h3>
+                <b>Laboratório de Ensino de Matemática · IFSP</b>
+                <p>
+                  Iniciei minha atuação no laboratório do Câmpus Araraquara com uma bolsa de monitoria de 20
+                  horas semanais.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="cv-part" id="pesquisa" aria-labelledby="pesquisa-title">
+        <div class="wrap">
+          <h2 id="pesquisa-title"><span aria-hidden="true">03</span>Pesquisa e orientação</h2>
+          <div class="cv-duo studies">
+            <article class="note mint">
+              <div class="tag">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 3v17h17M9 15v-4m5 4V5m5 10V8" /></svg
+                >Orientação de estudantes · 2026
+              </div>
+              <h3>Desperdício alimentar no contexto escolar</h3>
+              <p>
+                Quanto do almoço servido na escola sobra no prato? Orientei três estudantes que pesaram as
+                sobras e relacionaram os dados aos hábitos alimentares descritos em entrevistas e em um
+                questionário.
+              </p>
+              <strong
+                ><svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 3h10v6a5 5 0 1 1-10 0zM7 5H3v2q0 5 5 5m9-7h4v2q0 5-5 5M12 14v6m-5 1h10" /></svg
+                >Projeto finalista da 14ª Mostra de Ciências e Tecnologia Instituto 3M</strong
+              >
+            </article>
+            <article class="note lilac">
+              <div class="tag">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M9 3h6M10 3v6L4 19q-1 2 1.5 2h13q2.5 0 1.5-2L14 9V3M8 14q2-1 4 0t4 0" /></svg
+                >Iniciação científica · 2022
+              </div>
+              <h3>Argumentação e prova em geometria plana</h3>
+              <p>
+                Como passar de uma construção visual a uma demonstração? Na iniciação científica voluntária do
+                IFSP, investiguei o uso de construções no GeoGebra e de animações em Python com a biblioteca
+                Manim. O projeto deu origem a um minicurso para professores e licenciandos.
+              </p>
+              <details>
+                <summary>
+                  Trabalho apresentado no VII EnICT
+                  <svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <p>
+                  “Argumentação e prova em geometria plana na educação básica apoiadas pelo uso do software
+                  GeoGebra e de animações matemáticas”. IFSP, Araraquara, 2022.
+                </p>
+                <p>Orientação de Robinson Antão da Cruz Filho.</p>
+              </details>
+            </article>
+          </div>
+          <article class="interest">
+            <div>
+              <div class="tag">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M21 12a9 9 0 1 1-9-9M16 12a4 4 0 1 1-4-4m0 4 9-9m-4 0v4h4" /></svg
+                >Interesse de pesquisa
+              </div>
+              <h3>O que retomar depois de uma avaliação?</h3>
+            </div>
+            <p>
+              Desenvolvi o Conselho-Web para organizar notas e frequência e a plataforma ETECs para criar
+              simulados por conteúdo. Quero usar estatística para estimar o domínio de cada habilidade e
+              otimização combinatória para ajudar o professor a distribuir o tempo entre os grupos.
+            </p>
+          </article>
+          <div class="olympics">
+            <h3>
+              <svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M7 3h10v6a5 5 0 1 1-10 0zM7 5H3v2q0 5 5 5m9-7h4v2q0 5-5 5M12 14v6m-5 1h10" /></svg
+              >Olimpíadas científicas
+            </h3>
+            <p>
+              Em 2025, a equipe que orientei recebeu menção honrosa na Olimpíada de Matemática da Unicamp. Em
+              2026, das duas equipes que acompanhei na modalidade Alfa, uma chegou à final e a outra à segunda
+              fase. Também representei a escola na Olimpíada Nacional de Ciências.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="cv-part" id="formacao" aria-labelledby="formacao-title">
+        <div class="wrap">
+          <h2 id="formacao-title"><span aria-hidden="true">04</span>Formação acadêmica</h2>
+          <article class="diploma">
+            <div>
+              <div class="tag">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 10v6" /></svg
+                >IFSP · Câmpus Araraquara
+              </div>
+              <h3>Licenciatura em Matemática</h3>
+              <p>2019 a 2022 · Colação de grau em fevereiro de 2023</p>
+            </div>
+            <div class="ira"><strong>8,95</strong>Índice de rendimento acadêmico</div>
+          </article>
+          <h3 class="subhead">Formação complementar</h3>
+          <div class="highlights">
+            <article>
+              <div class="tag">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 3h10v6a5 5 0 1 1-10 0zM7 5H3v2q0 5 5 5m9-7h4v2q0 5-5 5M12 14v6m-5 1h10" /></svg
+                >IMPA · 2026
+              </div>
+              <h4>PROLÍMPICO</h4>
+              <p>
+                Quatro módulos sobre divisibilidade, equações diofantinas, análise combinatória e geometria
+                olímpica.
+              </p>
+              <strong>120 h</strong>
+            </article>
+            <article>
+              <div class="tag">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 4h18v13H3zM12 17v4m-5 0h10M6 9h7m-7 4h4" /></svg
+                >EFAPE · 2025 e 2026
+              </div>
+              <h4>Multiplica SP Professores</h4>
+              <p>Quatro edições de 30 horas de formação entre professores da rede estadual.</p>
+              <strong>120 h</strong>
+            </article>
+            <article>
+              <div class="tag">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16" /></svg
+                >EFAPE · 2025
+              </div>
+              <h4>Pensamento Computacional e Programação</h4>
+              <p>Curso voltado ao 8º ano do Ensino Fundamental.</p>
+              <strong>68 h</strong>
+            </article>
+          </div>
+          <div class="further">
+            <h4>
+              <svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M9 3h6M10 3v6L4 19q-1 2 1.5 2h13q2.5 0 1.5-2L14 9V3M8 14q2-1 4 0t4 0" /></svg
+              >Iniciação científica e tecnológica na Educação Básica
+            </h4>
+            <p>LSI-TEC, Instituto 3M e FEBRACE · 2026 · 120 h</p>
+          </div>
+        </div>
+      </section>
+      <section class="cv-part" id="acervo" aria-labelledby="acervo-title">
+        <div class="wrap">
+          <h2 id="acervo-title"><span aria-hidden="true">05</span>Acervo de atividades</h2>
+          <p class="lead">
+            Cursos, palestras, projetos de extensão e participações em eventos. Abra um registro para ver as
+            atividades de cada edição.
+          </p>
+          <div class="ac-box">
+            <div class="ac-tools" hidden>
+              <label
+                ><span>Busca</span
+                ><span class="ac-query"
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0ZM15 15l6 6" /></svg
+                  ><input
+                    type="text"
+                    inputmode="search"
+                    id="consulta"
+                    placeholder="Tema ou instituição"
+                    autocomplete="off" /></span
+              ></label>
+              <label
+                ><span>Categoria</span
+                ><select id="categoria">
+                  <option value="">Todas as categorias</option>
+                  <option value="0">Cursos</option>
+                  <option value="1">Docência e extensão</option>
+                  <option value="2">Eventos</option>
+                  <option value="3">Palestras e organização</option>
+                  <option value="4">Pesquisa</option>
+                  <option value="5">Olimpíadas</option>
+                  <option value="6">Formação e idiomas</option>
+                </select></label
+              >
+              <label
+                ><span>Ano</span
+                ><select id="ano">
+                  <option value="">Todos</option>
+                  <option>2026</option>
+                  <option>2025</option>
+                  <option>2022</option>
+                  <option>2021</option>
+                  <option>2020</option>
+                  <option>2019</option>
+                </select></label
+              >
+            </div>
+            <div class="ac-status" hidden>
+              <span role="status" id="contagem"></span
+              ><button type="button" id="limpar">Limpar filtros</button>
+            </div>
+            <div id="registros" tabindex="-1" role="group" aria-label="Registros de atividades">
+              <details data-area="0" data-years="2026">
+                <summary>
+                  <span class="ac-date">2026</span
+                  ><span class="ac-title"><strong>PROLÍMPICO · Nível 1</strong><small>IMPA</small></span
+                  ><span class="ac-tag">60 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Programa de Aperfeiçoamento de Professores Olímpicos. Concluí dois módulos de 30 h com
+                    nota máxima nas duas avaliações.
+                  </p>
+                  <ul>
+                    <li>Dígitos e divisibilidade</li>
+                    <li>Equações diofantinas</li>
+                  </ul>
+                </div>
+              </details>
+              <details data-area="0" data-years="2026">
+                <summary>
+                  <span class="ac-date">2026</span
+                  ><span class="ac-title"><strong>PROLÍMPICO · Nível 2</strong><small>IMPA</small></span
+                  ><span class="ac-tag">60 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Concluí dois módulos de 30 h do Programa de Aperfeiçoamento de Professores Olímpicos, com
+                    nota máxima em ambas as avaliações.
+                  </p>
+                  <ul>
+                    <li>Análise combinatória olímpica</li>
+                    <li>Geometria olímpica · Teoremas de Ceva e Menelaus</li>
+                  </ul>
+                </div>
+              </details>
+              <details data-area="0" data-years="2026">
+                <summary>
+                  <span class="ac-date">2026</span
+                  ><span class="ac-title"
+                    ><strong>Iniciação científica e tecnológica na Educação Básica</strong
+                    ><small>LSI-TEC, Instituto 3M e FEBRACE</small></span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Concluí a formação de 120 h para orientar investigações científicas na Educação Básica. A
+                    certificação da Poli-USP abrange parte desse período.
+                  </p>
+                  <ul>
+                    <li>LSI-TEC, Instituto 3M e FEBRACE · abril a novembro · 120 h</li>
+                    <li>
+                      Escola Politécnica da USP · 2ª edição · 11 de agosto a 5 de novembro · 90 h, sem
+                      acréscimo à carga total
+                    </li>
+                  </ul>
+                </div>
+              </details>
+              <details data-area="0" data-years="2026">
+                <summary>
+                  <span class="ac-date">2026</span
+                  ><span class="ac-title"
+                    ><strong>Multiplica SP Professores</strong><small>EFAPE · SEDUC-SP</small></span
+                  ><span class="ac-tag">60 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Formação continuada entre professores da rede estadual de São Paulo.</p>
+                  <ul>
+                    <li>1ª edição · 2 de março a 19 de junho · 30 h</li>
+                    <li>2ª edição · 3 de agosto a 11 de dezembro · 30 h</li>
+                  </ul>
+                </div>
+              </details>
+              <details data-area="4" data-years="2026">
+                <summary>
+                  <span class="ac-date">2026</span
+                  ><span class="ac-title"
+                    ><strong>Desperdício alimentar no contexto escolar</strong
+                    ><small>14ª Mostra de Ciências e Tecnologia Instituto 3M</small></span
+                  ><span class="ac-tag">Orientação</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Orientei três estudantes em um projeto finalista. A equipe mediu as sobras de comida,
+                    entrevistou a comunidade escolar e aplicou um questionário sobre o almoço na escola.
+                  </p>
+                </div>
+              </details>
+              <details data-area="5" data-years="2026">
+                <summary>
+                  <span class="ac-date">2026</span
+                  ><span class="ac-title"
+                    ><strong>42ª Olimpíada de Matemática da Unicamp</strong
+                    ><small>OMU · Modalidade Alfa</small></span
+                  ><span class="ac-tag">Orientação</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Orientei duas equipes. Uma chegou à final e a outra, à segunda fase.</p>
+                </div>
+              </details>
+              <details data-area="5" data-years="2026">
+                <summary>
+                  <span class="ac-date">2026</span
+                  ><span class="ac-title"
+                    ><strong>Olimpíada Nacional de Ciências</strong><small>ONC</small></span
+                  ><span class="ac-tag">40 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Representei a escola na edição de 2026, entre agosto e setembro.</p>
+                </div>
+              </details>
+              <details data-area="6" data-years="2026">
+                <summary>
+                  <span class="ac-date">2026</span
+                  ><span class="ac-title"
+                    ><strong>Proficiência em língua japonesa</strong
+                    ><small>Japanese-Language Proficiency Test</small></span
+                  ><span class="ac-tag">JLPT N2</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Aprovação no exame de 5 de julho de 2026, organizado pela Japan Foundation e pela Japan
+                    Educational Exchanges and Services.
+                  </p>
+                </div>
+              </details>
+              <details data-area="0" data-years="2025">
+                <summary>
+                  <span class="ac-date">2025</span
+                  ><span class="ac-title"
+                    ><strong>Pensamento Computacional e Programação</strong
+                    ><small>EFAPE · SEDUC-SP</small></span
+                  ><span class="ac-tag">68 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Formação voltada ao 8º ano do Ensino Fundamental. Concluí o curso em 2025 e recebi o
+                    certificado em 2026.
+                  </p>
+                </div>
+              </details>
+              <details data-area="0" data-years="2025">
+                <summary>
+                  <span class="ac-date">2025</span
+                  ><span class="ac-title"
+                    ><strong>Multiplica SP Professores</strong><small>EFAPE · SEDUC-SP</small></span
+                  ><span class="ac-tag">60 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Formação continuada entre professores da rede estadual de São Paulo.</p>
+                  <ul>
+                    <li>1ª edição · 24 de fevereiro a 11 de julho · 30 h</li>
+                    <li>2ª edição · 4 de agosto a 12 de dezembro · 30 h</li>
+                  </ul>
+                </div>
+              </details>
+              <details data-area="5" data-years="2025">
+                <summary>
+                  <span class="ac-date">2025</span
+                  ><span class="ac-title"
+                    ><strong>41ª Olimpíada de Matemática da Unicamp</strong
+                    ><small>OMU · Modalidade Alfa</small></span
+                  ><span class="ac-tag">Orientação</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra"><p>A equipe que orientei recebeu menção honrosa.</p></div>
+              </details>
+              <details data-area="6" data-years="2019–2022">
+                <summary>
+                  <span class="ac-date">2019–2022</span
+                  ><span class="ac-title"
+                    ><strong>Licenciatura em Matemática</strong><small>IFSP · Câmpus Araraquara</small></span
+                  ><span class="ac-tag">IRA 8,95</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Colação de grau em fevereiro de 2023. Obtive nota 10 em Cálculo Numérico, Equações
+                    Diferenciais Ordinárias e Probabilidade e Estatística I e II.
+                  </p>
+                </div>
+              </details>
+              <details data-area="1" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>Laboratório de Ensino de Matemática · Um espaço de formação</strong
+                    ><small>IFSP · Extensão</small></span
+                  ><span class="ac-tag">305 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Como colaborador voluntário, preparei atividades no Moodle, acompanhei plantões e corrigi
+                    exercícios de Matemática Básica e de preparação para o Enem. Também atuei na monitoria de
+                    GeoGebra e colaborei em um minicurso de Scratch.
+                  </p>
+                </div>
+              </details>
+              <details data-area="1" data-years="2020–2022">
+                <summary>
+                  <span class="ac-date">2020–2022</span
+                  ><span class="ac-title"
+                    ><strong>Programa Institucional de Bolsa de Iniciação à Docência</strong
+                    ><small>PIBID · CAPES e IFSP</small></span
+                  ><span class="ac-tag">Bolsista</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Recebi bolsa da CAPES por 17 meses, de outubro de 2020 a fevereiro de 2022. Participei do
+                    subprojeto de Matemática do núcleo de Araraquara e Bragança Paulista até março de 2022.
+                  </p>
+                </div>
+              </details>
+              <details data-area="4" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>Um estudo de geometria euclidiana avançada com uso do GeoGebra</strong
+                    ><small>PIVICT · IFSP</small></span
+                  ><span class="ac-tag">Iniciação científica</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    De março a dezembro, desenvolvi uma pesquisa voluntária sobre argumentação e prova em
+                    geometria plana, sob orientação de Robinson Antão da Cruz Filho. Explorei construções
+                    dinâmicas e animações matemáticas com Manim em Python.
+                  </p>
+                </div>
+              </details>
+              <details data-area="4" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>Argumentação e prova em geometria plana na educação básica</strong
+                    ><small>VII EnICT · IFSP Araraquara</small></span
+                  ><span class="ac-tag">Apresentação</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Apresentei o trabalho “Argumentação e prova em geometria plana na educação básica apoiadas
+                    pelo uso do software GeoGebra e de animações matemáticas” no VII Encontro de Iniciação
+                    Científica e Tecnológica. Também participei como ouvinte nos dias 20 e 21 de outubro.
+                  </p>
+                </div>
+              </details>
+              <details data-area="0" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>Formação de professores de Matemática</strong><small>IFSP</small></span
+                  ><span class="ac-tag">30 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Curso de formação docente no Câmpus Araraquara, de 16 de maio a 27 de junho de 2022.</p>
+                </div>
+              </details>
+              <details data-area="0" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>Introdução ao universo GeoGebra</strong><small>IFSP</small></span
+                  ><span class="ac-tag">16 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Estudei ferramentas básicas do GeoGebra aplicadas ao ensino de Matemática entre 7 e 28 de
+                    junho de 2022.
+                  </p>
+                </div>
+              </details>
+              <details data-area="3" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>Anki, sistemas de repetição espaçada e o processo de memorização</strong
+                    ><small>XI SEMATED · IFSP</small></span
+                  ><span class="ac-tag">Palestrante</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Em 6 de maio de 2022, apresentei o uso do Anki para organizar revisões com repetição
+                    espaçada.
+                  </p>
+                </div>
+              </details>
+              <details data-area="3" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>PIBID e Programa Residência Pedagógica</strong
+                    ><small>XI SEMATED · IFSP</small></span
+                  ><span class="ac-tag">Palestrante</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Em 5 de maio de 2022, compartilhei minha experiência de iniciação à docência com os
+                    participantes da semana acadêmica.
+                  </p>
+                </div>
+              </details>
+              <details data-area="3" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>XI Semana da Matemática e Educação</strong><small>XI SEMATED · IFSP</small></span
+                  ><span class="ac-tag">30 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Integrei a comissão organizadora da semana acadêmica do Câmpus Araraquara.</p>
+                </div>
+              </details>
+              <details data-area="3" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>Argumentação e prova com GeoGebra e Manim</strong
+                    ><small>Semana Nacional de Ciência e Tecnologia · IFSP</small></span
+                  ><span class="ac-tag">10 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Organizei atividades de geometria plana para a Educação Básica em dois níveis, básico e
+                    intermediário, com 5 h cada.
+                  </p>
+                </div>
+              </details>
+              <details data-area="3" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>Pensamento computacional em Matemática segundo a BNCC</strong
+                    ><small>IFSP · Minicurso de Scratch</small></span
+                  ><span class="ac-tag">10 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Participei da organização do minicurso sobre possibilidades de uso do Scratch para o
+                    ensino de Matemática.
+                  </p>
+                </div>
+              </details>
+              <details data-area="2" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>Seminário Institucional PIBID</strong
+                    ><small>IFSP · Licenciaturas em Matemática</small></span
+                  ><span class="ac-tag">15 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Participei de cinco encontros do seminário.</p>
+                  <ul>
+                    <li>Abertura</li>
+                    <li>Histórico e perspectivas do PIBID</li>
+                    <li>Matemática na BNCC</li>
+                    <li>O olhar dos supervisores</li>
+                    <li>Papo de pibidianos</li>
+                  </ul>
+                </div>
+              </details>
+              <details data-area="2" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>XI SEMATED · Semana da Matemática e Educação</strong
+                    ><small>IFSP · Araraquara</small></span
+                  ><span class="ac-tag">Participação</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Além de organizar o evento e ministrar duas palestras, acompanhei as seguintes atividades.
+                  </p>
+                  <ul>
+                    <li>A guerra da equação cúbica</li>
+                    <li>Curricularização da extensão</li>
+                    <li>Matemática, magia e outros mistérios</li>
+                    <li>Mesa de egressos sobre aprendizagem na pandemia</li>
+                    <li>Probabilidade além da combinatória</li>
+                    <li>Probabilidade e Excel</li>
+                  </ul>
+                </div>
+              </details>
+              <details data-area="2" data-years="2022">
+                <summary>
+                  <span class="ac-date">2022</span
+                  ><span class="ac-title"
+                    ><strong>Alguns aspectos da questão negra no Brasil</strong
+                    ><small>IFSP · Araraquara</small></span
+                  ><span class="ac-tag">Participação</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Acompanhei o debate no Câmpus Araraquara em 18 de novembro de 2022.</p>
+                </div>
+              </details>
+              <details data-area="0" data-years="2021">
+                <summary>
+                  <span class="ac-date">2021</span
+                  ><span class="ac-title"
+                    ><strong>Transtornos específicos de aprendizagem</strong><small>IFSP</small></span
+                  ><span class="ac-tag">19 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Concluí a formação no Câmpus Araraquara, de 13 de outubro a 1º de dezembro de 2021.</p>
+                </div>
+              </details>
+              <details data-area="3" data-years="2021">
+                <summary>
+                  <span class="ac-date">2021</span
+                  ><span class="ac-title"
+                    ><strong>Mães pretas · Maternidade solo e dororidade</strong
+                    ><small>Semana da Consciência Negra e Diversidade · IFSP</small></span
+                  ><span class="ac-tag">4 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Participei da organização da atividade no Câmpus Araraquara.</p>
+                </div>
+              </details>
+              <details data-area="2" data-years="2021">
+                <summary>
+                  <span class="ac-date">2021</span
+                  ><span class="ac-title"
+                    ><strong>Semana da Consciência Negra e Diversidade</strong
+                    ><small>IFSP · Araraquara</small></span
+                  ><span class="ac-tag">Participação</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Acompanhei duas atividades de 4 h cada.</p>
+                  <ul>
+                    <li>Cinedebate “Estrelas além do tempo”</li>
+                    <li>Educação inclusiva e capacitismo</li>
+                  </ul>
+                </div>
+              </details>
+              <details data-area="2" data-years="2021">
+                <summary>
+                  <span class="ac-date">2021</span
+                  ><span class="ac-title"
+                    ><strong>XVIII Semana Nacional de Ciência e Tecnologia</strong
+                    ><small>SNCT · IFSP</small></span
+                  ><span class="ac-tag">Participação</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Acompanhei sete turnos de atividades entre 18 e 21 de outubro.</p>
+                </div>
+              </details>
+              <details data-area="2" data-years="2021">
+                <summary>
+                  <span class="ac-date">2021</span
+                  ><span class="ac-title"
+                    ><strong>X SEMATED · Semana da Matemática e Educação</strong
+                    ><small>IFSP · Araraquara</small></span
+                  ><span class="ac-tag">Participação</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Participei de dez atividades da semana acadêmica.</p>
+                  <ul>
+                    <li>Acesso ao conhecimento</li>
+                    <li>Formação docente de perspectiva decolonial</li>
+                    <li>Introdução ao LaTeX</li>
+                    <li>Mesa-redonda de coordenadores</li>
+                    <li>Mesa-redonda de egressos</li>
+                    <li>Pensamento computacional no ensino</li>
+                    <li>PIBID · Núcleo de Araraquara e Bragança Paulista</li>
+                    <li>Política de formação de professores</li>
+                    <li>Sarau BECO Cultural</li>
+                    <li>Sessão de apresentação de trabalhos</li>
+                  </ul>
+                </div>
+              </details>
+              <details data-area="2" data-years="2020">
+                <summary>
+                  <span class="ac-date">2020</span
+                  ><span class="ac-title"
+                    ><strong>IX SEMATED · Semana da Matemática e Educação</strong
+                    ><small>IFSP · Araraquara</small></span
+                  ><span class="ac-tag">Participação</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Participei de cinco atividades da semana acadêmica.</p>
+                  <ul>
+                    <li>Ambientes gamificados no Moodle</li>
+                    <li>Desafios do ensino no século XXI</li>
+                    <li>Mesa de egressos sobre ensino na pandemia</li>
+                    <li>Modelo dialógico de prevenção e resolução de conflitos</li>
+                    <li>Sessão de apresentação de trabalhos</li>
+                  </ul>
+                </div>
+              </details>
+              <details data-area="1" data-years="2019">
+                <summary>
+                  <span class="ac-date">2019</span
+                  ><span class="ac-title"
+                    ><strong>Monitoria no Laboratório de Ensino de Matemática</strong
+                    ><small>IFSP · Araraquara</small></span
+                  ><span class="ac-tag">20 h semanais</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Atuei como monitor bolsista no LEM de maio a dezembro de 2019.</p>
+                </div>
+              </details>
+              <details data-area="3" data-years="2019">
+                <summary>
+                  <span class="ac-date">2019</span
+                  ><span class="ac-title"
+                    ><strong>Mediação da exposição na FACIRA</strong><small>IFSP · Araraquara</small></span
+                  ><span class="ac-tag">5 h</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>
+                    Apresentei ao público os cursos do IFSP de Araraquara na feira, entre 21 e 25 de agosto de
+                    2019.
+                  </p>
+                </div>
+              </details>
+              <details data-area="2" data-years="2019">
+                <summary>
+                  <span class="ac-date">2019</span
+                  ><span class="ac-title"
+                    ><strong>VIII SEMATED · Semana da Matemática e Educação</strong
+                    ><small>IFSP · Araraquara</small></span
+                  ><span class="ac-tag">Participação</span
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.9"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M12 5v14" />
+                  </svg>
+                </summary>
+                <div class="ac-extra">
+                  <p>Participei de sete atividades da semana acadêmica.</p>
+                  <ul>
+                    <li>Afinal, o que é matemática?</li>
+                    <li>BNCC na formação docente</li>
+                    <li>Comunicação não violenta</li>
+                    <li>Formação continuada e identidade docente</li>
+                    <li>Geometria espacial e vistas ortogonais</li>
+                    <li>PIBID e Residência Pedagógica</li>
+                    <li>Possibilidades da pós-graduação</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+            <div class="pager" hidden>
+              <button type="button" aria-label="Página anterior">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M19 12H5m6-6-6 6 6 6" />
+                </svg></button
+              ><span></span
+              ><button type="button" aria-label="Próxima página">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="cv-part" id="projetos" aria-labelledby="projetos-title">
+        <div class="wrap">
+          <h2 id="projetos-title"><span aria-hidden="true">06</span>Projetos em destaque</h2>
+          <div class="tiles">
+            <a class="card stop-tile" href="/stop-algebrico/" data-key="jogos algebra expressoes matematica"
+              ><div class="visual"><div class="art stop" aria-hidden="true"></div></div>
+              <span class="kind">Álgebra em equipes</span>
+              <div class="tile-title">
+                Stop Algébrico<svg
+                  aria-hidden="true"
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" />
+                </svg>
+              </div>
+              <p>Quanto vale cada expressão quando a turma sorteia novos valores para x e y?</p></a
+            ><a
+              class="card life-tile"
+              href="/jogo-da-vida/"
+              data-key="simulacoes tecnologia conway automato padroes matematica"
+              ><div class="visual">
+                <canvas width="710" height="420" class="life-preview" aria-hidden="true"></canvas>
+              </div>
+              <span class="kind">Autômato de Conway</span>
+              <div class="tile-title">
+                Jogo da Vida<svg
+                  aria-hidden="true"
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" />
+                </svg>
+              </div>
+              <p>Que formas conseguem se mover na malha sem perder o desenho inicial?</p></a
+            ><a class="card show-tile" href="/show-do-burrao/" data-key="jogos quiz matematica gincana logica"
+              ><div class="visual"><div class="art show" aria-hidden="true"></div></div>
+              <span class="kind">Edição clássica</span>
+              <div class="tile-title">
+                Show do Burrão<svg
+                  aria-hidden="true"
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" />
+                </svg>
+              </div>
+              <p>
+                Qual detalhe da pergunta muda a resposta? Um desafio de atenção e cultura geral em equipes.
+              </p></a
+            >
+          </div>
+          <a class="inline" href="/projetos/"
+            >Ver todos os projetos
+            <svg
+              class="ico"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.9"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 12h14m-6-6 6 6-6 6" /></svg
+          ></a>
+        </div>
+      </section>
+      <section class="cv-part" id="competencias" aria-labelledby="competencias-title">
+        <div class="wrap">
+          <h2 id="competencias-title"><span aria-hidden="true">07</span>Habilidades e competências</h2>
+          <div class="skills">
+            <article>
+              <h3>
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M3 4h18v13H3zM12 17v4m-5 0h10M6 9h7m-7 4h4" /></svg
+                >Ensino de Matemática
+              </h3>
+              <p>Resolução de problemas, avaliação formativa e preparação para olimpíadas.</p>
+            </article>
+            <article>
+              <h3>
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 3v17h17M9 15v-4m5 4V5m5 10V8" /></svg
+                >Pesquisa e orientação
+              </h3>
+              <p>
+                Planejamento de investigações com estudantes, análise de dados e comunicação de resultados.
+              </p>
+            </article>
+            <article>
+              <h3>
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16" /></svg
+                >Tecnologia educacional
+              </h3>
+              <p>
+                GeoGebra, Python, Manim, LaTeX e Moodle. Desenvolvimento de aplicações com TypeScript, Svelte
+                e React.
+              </p>
+            </article>
+            <article>
+              <h3>
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM3 12h18M12 3q-8 9 0 18 8-9 0-18Z" /></svg
+                >Idiomas
+              </h3>
+              <p>Português nativo e japonês com certificação de proficiência JLPT N2.</p>
+            </article>
+          </div>
+          <div class="cv-actions">
+            <a class="btn primary" href="/curriculo.pdf" download="Davi-Cardoso-Curriculo.pdf"
+              ><svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5" /></svg
+              >Baixar PDF</a
+            ><a class="btn secondary" href="https://lattes.cnpq.br/2995972630319162"
+              >Currículo Lattes<svg
+                class="ico"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 18 18 6M7 6h11v11" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
     </main>
     <footer id="contato">
       <div class="wrap footer-inner">
