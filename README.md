@@ -2,11 +2,11 @@
 
 [Portfólio](https://davicardosoprof.github.io/) · [Currículo](https://davicardosoprof.github.io/sobre/#curriculo) · [Projetos](https://davicardosoprof.github.io/projetos/)
 
-Crio jogos e simulações para explorar problemas de matemática em sala de aula. O GitHub Pages reúne as apresentações, os exemplos interativos e os guias visuais. Cada botão de acesso abre o aplicativo completo na Vercel em uma nova aba.
+Crio jogos e simulações para explorar problemas de matemática em sala de aula. O GitHub Pages reúne as apresentações e os guias visuais. Cada botão de acesso abre o aplicativo completo na Vercel em uma nova aba.
 
 ## Identidade e currículo
 
-O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória docente, as pesquisas, a formação e os projetos. A versão [em PDF](curriculo.pdf) tem duas páginas A4. O [acervo](https://davicardosoprof.github.io/sobre/#acervo) permite consultar cursos, palestras, projetos, eventos e olimpíadas por tema, categoria e ano. A identidade inclui o [monograma DC](assets/monograma-dc.svg) e um [avatar ilustrado](assets/img/davi-cardoso.webp).
+O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória docente, as pesquisas, a formação, os projetos, as olimpíadas e as distinções individuais. A versão [em PDF](curriculo.pdf) tem três páginas A4. O [acervo](https://davicardosoprof.github.io/sobre/#acervo) permite consultar cursos, palestras, projetos, eventos e olimpíadas por tema, categoria e ano. A identidade inclui o [monograma DC](assets/monograma-dc.svg) e um [avatar ilustrado](assets/img/davi-cardoso.webp).
 
 ## Oito investigações para a turma
 
@@ -26,7 +26,7 @@ O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória do
 | [Stop Algébrico](https://davicardosoprof.github.io/stop-algebrico/) | [Jogo da Vida](https://davicardosoprof.github.io/jogo-da-vida/) |
 | --- | --- |
 | [![Rodada do Stop com seis expressões](assets/img/stop-play.png)](https://davicardosoprof.github.io/stop-algebrico/) | [![Pulsar com 48 células vivas](assets/img/vida-home.png)](https://davicardosoprof.github.io/jogo-da-vida/) |
-| Troque os valores de x e y. O que acontece com a soma e a diferença? | Observe três células por duas gerações. A população revela o formato? |
+| Substitua as letras pelos valores sorteados e resolva as expressões. | Desenhe um padrão e acompanhe a evolução das células. |
 
 Cada guia apresenta uma ação por vez, com capturas reais. Use as setas, deslize no celular ou amplie uma imagem para ver os detalhes.
 
@@ -63,6 +63,6 @@ Abra [localhost na porta 8000](http://127.0.0.1:8000/). Os caminhos partem da ra
 
 ## Manutenção
 
-Cada página tem seu próprio `index.html`. O menu, a busca e a impressão usam `assets/site.js`. Os exemplos interativos do Stop e do Jogo da Vida ficam em `assets/jogos.js` e `assets/jogos.css`. As duas edições do Show do Burrão compartilham o guia visual e usam `assets/show.js` e `assets/show.css` para as perguntas de demonstração. Os dois laboratórios usam `assets/lab.js` e `assets/lab.css` para demonstrar as regras. Os tabuleiros de demonstração usam `assets/games.js` e `assets/games.css`. Os links de produção estão nas respectivas páginas de apresentação. O portfólio não depende de credenciais de banco de dados.
+Cada apresentação cabe em uma tela. A capa e os quatro links do cabeçalho usam os estilos de apresentação em assets/apresentacao.css. O botão Como jogar abre o guia visual em assets/guia.js. O botão principal abre o aplicativo correspondente na Vercel.
 
 As fontes Outfit e Montserrat são distribuídas com suas licenças na pasta `assets/fonts`.

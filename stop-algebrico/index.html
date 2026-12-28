@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" class="project snap-page">
+<html lang="pt-BR" class="project">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -36,19 +36,62 @@
       crossorigin
     />
     <link rel="stylesheet" href="/assets/site.css" />
-    <link rel="stylesheet" href="/assets/jogos.css" />
-    <script src="/assets/site.js" defer></script>
-    <script src="/assets/jogos.js" defer></script>
-    <link rel="stylesheet" href="/assets/apresentacao.css" />
-    <link rel="stylesheet" href="/assets/guia.css" />
-    <script type="module" src="/assets/apresentacao.js"></script>
+
+    <link rel="stylesheet" href="/assets/apresentacao.css?v=2" />
+    <link rel="stylesheet" href="/assets/guia.css?v=2" />
+
+    <script type="module" src="/assets/apresentacao.js?v=2"></script>
   </head>
-  <body class="stop" id="inicio">
-    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <body class="stop">
     <header>
-      <div class="wrap bar">
-        <a href="/" class="logo" aria-label="Davi Cardoso, início">
-          <svg
+      <nav aria-label="Navegação principal">
+        <a href="/projetos/"
+          ><svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.25"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M20 12H4m7-7-7 7 7 7" /></svg
+          >Projetos</a
+        ><a href="#como-jogar" aria-haspopup="dialog"
+          ><svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.25"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+          >Como jogar</a
+        ><a
+          class="source"
+          href="https://github.com/DaviCardosoProf/stop-algebrico"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub<svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.25"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg></a
+        ><a class="portfolio" href="/"
+          ><svg
             xmlns="http://www.w3.org/2000/svg"
             class="dc"
             viewBox="0 0 103 62"
@@ -63,158 +106,58 @@
             <path
               fill="currentColor"
               d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
-            />
-          </svg>
-          <span>Davi Cardoso</span>
-        </a>
-        <button
-          class="toggle"
-          type="button"
-          aria-controls="nav"
-          aria-expanded="false"
-          aria-label="Menu"
+            /></svg
+          >Portfólio</a
         >
-          <svg
-            aria-hidden="true"
-            class="ico"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M3 6h18M3 12h18M3 18h18" /></svg
-          ><svg
-            aria-hidden="true"
-            class="ico"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="m5 5 14 14M5 19 19 5" />
-          </svg>
-        </button>
-        <nav id="nav" aria-label="Navegação principal">
-          <a href="/projetos/">Projetos</a><a href="#experimente">Experimente</a
-          ><a href="#como-jogar" aria-haspopup="dialog">Como jogar</a
-          ><a class="nav-cta" href="/">
-            Portfólio
-            <svg
-              aria-hidden="true"
-              class="ico"
+      </nav>
+    </header>
+    <main id="conteudo">
+      <div class="scene">
+        <div class="heading">
+          <div class="topic">Desafio em equipes</div>
+          <h1>Stop <em>Algébrico</em></h1>
+        </div>
+        <div class="illustration" aria-hidden="true">
+          <img fetchpriority="high" src="/assets/img/tempo.webp" alt="" />
+        </div>
+        <p>Sorteie os valores, resolva as expressões e seja o primeiro a gritar STOP!</p>
+        <div class="actions">
+          <a
+            class="primary"
+            href="https://stop-algebrico.vercel.app/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><svg
               viewBox="0 0 24 24"
-              fill="none"
+              width="24"
+              height="24"
+              aria-hidden="true"
+              fill="currentColor"
               stroke="currentColor"
-              stroke-width="2"
+              stroke-width="2.25"
               stroke-linecap="round"
               stroke-linejoin="round"
             >
-              <path d="M5 19 19 5M5 5h14v14" />
-            </svg>
-          </a>
-        </nav>
-      </div>
-    </header>
-    <main id="conteudo">
-      <section class="j-stage">
-        <div class="wrap j-layout">
-          <div class="j-copy">
-            <div class="kicker">Desafio em equipes</div>
-            <h1>
-              Stop
-              <br />
-              <em>Algébrico</em>
-            </h1>
-            <p>
-              O que muda quando
-              <b>x</b>
-              e
-              <b>y</b>
-              trocam de lugar? Faça as contas e teste sua hipótese.
-            </p>
-            <div class="actions">
-              <a
-                class="btn primary launch"
-                href="https://stop-algebrico.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M6 4L20 12 6 20Z" />
-                </svg>
-                Jogar agora
-              </a>
-              <a id="como-jogar" class="btn secondary" href="#como-jogar" aria-haspopup="dialog"
-                ><svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                  aria-hidden="true"
-                >
-                  <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
-                >Como jogar</a
-              >
-            </div>
-          </div>
-          <section class="try" id="experimente" aria-label="Teste as expressões">
-            <div class="sample">
-              <img width="58" height="58" alt="" src="/assets/img/tempo.webp" /><span
-                >Rodada de teste</span
-              >
-            </div>
-            <div class="chips">
-              <b class="x">x = 5</b>
-              <b class="y">y = 2</b>
-            </div>
-            <div class="pairs" id="results" aria-live="polite" aria-atomic="true">
-              <b id="sum">x + y</b>
-              <b id="difference">x − y</b>
-            </div>
-            <p role="status">Quanto valem a soma e a diferença?</p>
-            <div class="try-controls">
-              <button id="swap">
-                <svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d="M3 7h17l-4-4M21 17H4l4 4" />
-                </svg>
-                Trocar x e y
-              </button>
-              <button id="show" aria-expanded="false" aria-controls="results">Conferir</button>
-            </div>
-          </section>
+              <path d="M6 4v16l14-8Z" /></svg
+            >Jogar agora</a
+          ><a class="secondary" id="como-jogar" href="#como-jogar" aria-haspopup="dialog"
+            ><svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.25"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+            >Como jogar</a
+          >
         </div>
-      </section>
+      </div>
     </main>
-    <footer class="wrap j-links">
-      <a href="/">← Portfólio de Davi Cardoso</a>
-      <a href="https://github.com/DaviCardosoProf/stop-algebrico">Código no GitHub ↗</a>
-      <a href="/jogo-da-vida/">Jogo da Vida →</a>
-    </footer>
     <script type="application/json" id="roteiro">
       {
         "name": "Stop Algébrico",

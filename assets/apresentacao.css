@@ -1,232 +1,513 @@
-/* A primeira tela inclui a barra de navegação. */
-html.project {
-  --bar-height: calc(clamp(76px, 6.6vw, 91px) + 1px);
-  scroll-padding-top: 0;
-}
-html.project.snap-ready {
-  scroll-snap-type: y mandatory;
-}
-.project main > section,
-.project footer {
-  scroll-snap-align: start;
-  scroll-snap-stop: always;
-}
-.project footer {
-  scroll-snap-align: end;
-}
-.project main > section:first-child {
-  scroll-margin-top: var(--bar-height);
-  min-height: calc(100svh - var(--bar-height));
-}
-.project main > :is(.lab-intro, .j-stage, .stage, .lab-demo, .taste) {
+/* A área central ocupa o espaço restante abaixo dos quatro links. */
+.project body {
+  --paper: #050e25;
+  --ink: #fffcf2;
+  --accent: #ffda16;
+  --on: var(--paper);
+  --flare: color-mix(in srgb, var(--accent) 13%, transparent);
+  --scale: 1;
+  --heading: var(--accent);
+  --gutter: clamp(12px, 4.9vw, 104px);
+  height: 100vh;
+  height: 100dvh;
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: clamp(46px, 10dvh, 90px) minmax(0, 1fr);
+  background: radial-gradient(ellipse 65% 80% at 76% 52%, var(--flare), transparent), var(--paper);
+}
+.project .cocoa {
+  --paper: #ffce49;
+  --flare: #fff7c1;
+  --ink: #481607;
+  --accent: #006b62;
+  --heading: #800153;
+  --on: white;
+  --scale: 0.94;
+}
+.project .arctic {
+  --paper: #f5f8ff;
+  --ink: #051037;
+  --accent: #092bf8;
+  --on: white;
+  --scale: 1.24;
+}
+.project .orbits {
+  --paper: #04102b;
+  --flare: #0b366d;
+}
+.project .chess {
+  --paper: #001911;
+  --accent: #ffda89;
+  --flare: #0b4b34;
+}
+.project .knights {
+  --paper: #231008;
+  --accent: #ffd579;
+  --scale: 0.82;
+}
+.project .fractal {
+  --paper: #0a0724;
+  --accent: #d2aeff;
+  --flare: #34135a;
+  --scale: 0.85;
+}
+.project .langton {
+  --paper: #fffcf6;
+  --ink: #121216;
+  --accent: #d90023;
+  --on: white;
+}
+.project .topo {
+  --paper: #030f2b;
+  --accent: #42f8ff;
+  --scale: 0.88;
+}
+.project .life {
+  --paper: #06100f;
+  --accent: #56f5a2;
+  --scale: 1.21;
+}
+.project .chaos {
+  --paper: #030917;
+  --accent: #0cf1d6;
+  --scale: 1.2;
+}
+.project .lights {
+  --paper: #03102c;
+  --accent: #ffda00;
+  --flare: #0d3079;
+  --scale: 0.87;
+}
+.project .show {
+  --paper: #04123d;
+  --accent: #ffdc22;
+  --flare: #1348c4;
+  --halo: #137aff;
+}
+.project .math {
+  --paper: #22052e;
+  --accent: #ffdc22;
+  --flare: #762199;
+  --halo: #c835fd;
+}
+.project .stop {
+  --paper: #fff;
+  --ink: #101936;
+  --accent: #203ff0;
+  --on: white;
+}
+.project .river {
+  --paper: #e9ffe8;
+  --ink: #013a21;
+  --accent: #006e38;
+  --on: white;
+  --flare: #fffdec;
+}
+.project .neon {
+  --paper: #030719;
+  --accent: #49c9ff;
+  --heading: #ff4767;
+  --flare: #111a4c;
+}
+
+.project header {
+  border-bottom: 1px solid color-mix(in srgb, var(--ink) 15%, transparent);
+  background: none;
+  display: grid;
+}
+.project nav {
+  position: static;
+  display: flex;
+  flex-direction: row;
   align-items: center;
+  width: min(calc(100% - 2 * var(--gutter)), 1520px);
+  margin: auto;
+  gap: clamp(12px, 3.6vw, 66px);
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  color: inherit;
+  font:
+    590 clamp(15px, 1.45vw, 22px)/1.1 Outfit,
+    Arial,
+    sans-serif;
 }
-.project main > :is(.lab-demo, .taste) {
-  min-height: calc(100svh - 7rem);
-}
-.project main .actions .btn {
+.project nav a,
+.scene .actions a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.53em;
-  line-height: 1.15;
-  min-height: clamp(54px, 4.65vw, 67px);
-  padding-inline: 1.05em;
-  font-size: clamp(17px, 1.53vw, 23px);
-  font-weight: 680;
-  border-radius: 18px;
+  white-space: nowrap;
+  gap: 0.48em;
   transition:
-    box-shadow 0.25s,
-    transform 0.25s,
-    background 0.25s,
-    border-color 0.25s;
+    transform 0.18s,
+    color 0.18s,
+    background 0.18s;
 }
-.project .actions .btn svg {
-  flex: none;
-  width: 1.18em;
-  height: 1.18em;
-  transition: transform 0.24s;
+.project nav a {
+  padding: 0;
+  min-height: 40px;
 }
-.project main .actions .secondary {
-  background: color-mix(in srgb, var(--paper) 90%, transparent);
-  border: 1.6px solid color-mix(in srgb, var(--ink) 32%, var(--paper));
-  color: var(--ink);
-  box-shadow: 0 4px 14px #06183b0b;
+.project nav .source {
+  margin-left: auto;
 }
-.project main .actions .secondary svg {
+.project nav svg {
+  height: 1.13em;
+  width: auto;
   color: var(--accent);
 }
-.project .show main .actions .secondary svg,
-.project .math main .actions .secondary svg {
-  color: var(--sun);
+.project nav .dc {
+  height: 1.06em;
 }
-.project .actions .btn:focus-visible,
-.project .j-links a:focus-visible {
-  outline: 3px solid currentColor;
-  outline-offset: 5px;
+.project nav a:hover {
+  transform: translateY(-2px);
 }
-.project :is(.lab-pitch, .j-copy, .pitch) p {
-  line-height: 1.32;
-  letter-spacing: -0.018em;
-  text-wrap: pretty;
+.project main {
+  min-height: 0;
+  display: grid;
+  place-items: center;
 }
-.project main .j-links {
-  position: static;
-  box-shadow: none;
-  border: 0;
-  padding-inline: 0;
-  gap: 12px;
-  padding-block: 24px;
-  flex-wrap: wrap;
-}
-.project .j-links a {
-  width: auto;
-  display: inline-flex;
+.scene {
+  width: min(calc(100vw - 2 * var(--gutter)), 1520px);
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 49% 51%;
+  grid-template-rows: minmax(0, 1fr) auto auto auto minmax(0, 1fr);
   align-items: center;
-  min-height: 44px;
-  padding: 9px 17px;
-  border-radius: 15px;
-  background: color-mix(in srgb, var(--accent) 7%, var(--paper));
-  font-size: clamp(16px, 1.4vw, 21px);
-  transition:
-    background 0.25s,
-    transform 0.25s;
+  --space: clamp(9px, min(3.6dvh, 2.6vw), 46px);
 }
-.project .trial button,
-.project .try button,
-.project .taste button {
-  transition:
-    background 0.22s,
-    color 0.22s,
-    border-color 0.22s,
-    transform 0.22s;
+.heading {
+  grid-area: 2/1;
 }
-@media (hover: hover) {
-  .project main .actions .btn:hover,
-  .project .j-links a:hover {
-    transform: translateY(-3px);
-  }
-  .project main .actions .secondary:hover {
-    border-color: var(--accent);
-    box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 14%, transparent);
-  }
-  .project .actions .btn:hover svg {
-    transform: scale(1.1);
-  }
-  .project .j-links a:hover {
-    background: color-mix(in srgb, var(--accent) 13%, var(--paper));
-  }
+.topic {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  font-size: clamp(12px, min(1.34vw, 2.35dvh), 20px);
+  letter-spacing: 0.105em;
+  text-transform: uppercase;
+  font-weight: 710;
+  color: var(--accent);
+  margin-bottom: var(--space);
+  line-height: 1.15;
 }
-.project main .actions .btn:active,
-.project .try button:active,
-.project .taste button:active {
-  transform: scale(0.97);
+.topic::before {
+  content: "";
+  width: 2.3em;
+  height: 2px;
+  background: currentColor;
 }
-@media (min-width: 841px) and (max-height: 790px) {
-  .project main :is(.lab-pitch, .j-layout, .game-hero) {
-    padding-block: 24px;
-  }
-  .project .game-hero .emcee {
-    max-height: 78svh;
-  }
-  .project .lab-pitch .lab-art {
-    max-height: 78svh;
-    object-fit: contain;
-  }
+.scene h1 {
+  font:
+    820 calc(var(--scale) * min(6.65vw, 11.55dvh, 111px))/0.99 Montserrat,
+    Arial,
+    sans-serif;
+  letter-spacing: -0.066em;
 }
-@media (max-width: 840px) {
-  html.project {
-    --bar-height: 71px;
-  }
-  .project main .j-links {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 10px;
-    text-align: center;
-  }
-  .project .j-links a {
-    justify-content: center;
-  }
+.scene h1 em,
+.scene h1 strong {
+  display: block;
+  white-space: nowrap;
+  color: var(--heading);
+}
+.scene p {
+  grid-area: 3/1;
+  margin-block: var(--space);
+  max-width: min(96%, 24em);
+  font-size: clamp(15px, min(2.02vw, 3.45dvh), 32px);
+  line-height: 1.31;
+  text-wrap: pretty;
+  letter-spacing: -0.018em;
+}
+.scene .actions {
+  grid-area: 4/1;
+  gap: clamp(8px, 1.1vw, 20px);
+  margin: 0;
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: flex-start;
+}
+.scene .actions a {
+  border: 2px solid var(--accent);
+  min-height: clamp(44px, 9.5dvh, 91px);
+  padding: 0.55em 0.88em;
+  font-size: clamp(15px, min(1.8vw, 3.45dvh), 30px);
+  font-weight: 710;
+  line-height: 1.1;
+  letter-spacing: -0.026em;
+  border-radius: 0.8em;
+}
+.scene .actions svg {
+  width: 1.16em;
+  height: 1.16em;
+  flex: none;
+}
+.scene .primary {
+  background: var(--accent);
+  color: var(--on);
+  box-shadow: 0 9px 26px color-mix(in srgb, var(--accent) 18%, transparent);
+}
+.scene .secondary svg {
+  color: var(--accent);
+}
+.scene .actions a:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.06);
+}
+.scene .secondary:hover {
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+.scene .actions a:active {
+  transform: translateY(1px) scale(0.98);
+}
+.illustration {
+  grid-area: 1/2/-1;
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  container-type: size;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  pointer-events: none;
+}
+.illustration > * {
+  width: min(108cqw, 98cqh);
+  aspect-ratio: 1;
+  display: block;
+  object-fit: contain;
+  justify-self: center;
+}
+.illustration img {
+  mask-image: radial-gradient(ellipse closest-side, #000 68%, transparent 100%);
+}
+.illustration canvas {
+  width: min(83cqw, 80cqh);
+}
+.stop .illustration img {
+  mask-image: none;
+  width: min(93cqw, 90cqh);
+}
+.stop h1 {
+  color: #ee4f15;
+  font-style: italic;
+}
+.stop h1 em {
+  font-style: inherit;
+}
+.cocoa h1,
+.river h1 {
+  font-family: Outfit, Arial, sans-serif;
+  font-weight: 885;
+  letter-spacing: -0.044em;
+}
+.cocoa h1 {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 0.085em #fff6d9;
+  filter: drop-shadow(0 0.046em 0.025em #a4571c6b);
+  line-height: 1.06;
+}
+.cocoa .actions a,
+.river .actions a {
+  border-radius: 4em;
+}
+.cocoa .secondary {
+  background: #fff6d9;
+  border-color: var(--ink);
+}
+:is(.chess, .knights) h1 {
+  font-family: Georgia, serif;
+  letter-spacing: -0.05em;
+}
+:is(.math, .show) h1 {
+  font-style: italic;
+  text-shadow: 0 0.054em 0 #0006;
+}
+.scene h1 strong {
+  font-size: 1.34em;
+  letter-spacing: -0.074em;
+}
+.scene h1 small {
+  display: block;
+  font-size: 0.34em;
+  line-height: 1.1;
+  letter-spacing: 0;
+  margin-top: 0.42em;
+}
+:is(.math, .show) .primary {
+  background: linear-gradient(#fff6ad, #ffdc34 35%, #ffb70a);
+  box-shadow:
+    0 4px #b96007,
+    0 10px 20px #0307224f;
+}
+.host {
+  position: relative;
+  width: min(96cqw, 90cqh);
+}
+.host::before,
+.host::after,
+.host span {
+  position: absolute;
+  content: "";
+  border-radius: 50%;
+}
+.host::before {
+  inset: 7% 2% 1%;
+  background: radial-gradient(circle, var(--flare) 28%, var(--paper) 75%);
+  box-shadow:
+    inset 0 0 28px var(--halo),
+    0 0 44px var(--halo);
+  border: 2px solid #fff5;
+}
+.host::after {
+  inset: 11% 6% 5%;
+  border: clamp(3px, 0.72vw, 12px) dotted #fffad5;
+  filter: drop-shadow(0 0 7px orange);
+}
+.host span {
+  inset: 0;
+  background: url(img/palco-novo.webp) left center/200% 100% no-repeat;
+  mask-image: linear-gradient(#000 82%, transparent);
+  z-index: 1;
+  border-radius: 0;
+}
+.math .host span {
+  background-position: right center;
 }
 @media (max-width: 720px) {
-  .project main .actions {
-    flex-wrap: wrap;
-    gap: 12px;
-    justify-content: center;
+  .project nav {
+    justify-content: space-between;
+    gap: 0;
+    font-size: clamp(12px, 3.72vw, 17px);
   }
-  .project .actions .btn {
-    flex: 1 1 auto;
+  .project nav .source {
+    margin: 0;
   }
-  .project :is(.lab-pitch, .j-copy, .pitch) p {
-    margin-inline: auto;
-    text-align: center;
-    text-wrap: balance;
-    line-height: 1.24;
-  }
-  .project main .actions .btn {
-    padding-inline: 0.8em;
-    min-height: 52px;
-  }
-  .project .j-links {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 10px;
-    text-align: center;
-  }
-  .project .j-links a {
-    justify-content: center;
+  .project nav svg {
+    display: none;
   }
 }
-@media (max-width: 480px) {
-  .project main .actions .btn {
+@media (max-aspect-ratio: 1/1) {
+  .project body {
+    grid-template-rows: clamp(50px, 8dvh, 84px) minmax(0, 1fr);
+    background: radial-gradient(ellipse 84% 45% at center, var(--flare), transparent), var(--paper);
+  }
+  .scene {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr) auto auto;
+    text-align: center;
+    padding-block: clamp(10px, 2.9dvh, 36px) max(3.4dvh, env(safe-area-inset-bottom));
+  }
+  .heading {
+    grid-area: 1/1;
+  }
+  .scene h1 {
+    font-size: calc(var(--scale) * min(12.5vw, 8.2dvh, 92px));
+  }
+  .topic {
+    justify-content: center;
+    margin-bottom: 1.6dvh;
+    font-size: clamp(11px, 1.85dvh, 17px);
+  }
+  .topic::before {
+    content: none;
+  }
+  .illustration {
+    grid-area: 2/1;
+  }
+  .illustration > * {
+    width: min(106cqw, 100cqh);
+  }
+  .illustration .host {
+    width: min(96cqw, 94cqh);
+  }
+  .scene p {
+    margin: 1.4dvh auto 2.6dvh;
+    max-width: min(96%, 25em);
+    font-size: clamp(15px, min(4.7vw, 2.65dvh), 26px);
+    text-wrap: balance;
+  }
+  .scene .actions {
+    justify-content: center;
+    gap: 2.8vw;
+  }
+  .scene .actions a {
+    font-size: clamp(14px, 4.25vw, 26px);
+    min-height: clamp(48px, 7.8dvh, 82px);
+    padding: 0.4em;
+    flex: 1;
+    max-width: 13em;
+  }
+}
+@media (max-aspect-ratio: 2/3) and (min-height: 680px) {
+  .scene .actions {
+    flex-direction: column;
+    gap: 1.3dvh;
+  }
+  .scene .actions a {
     width: 100%;
-    flex-basis: 100%;
-    font-size: 19px;
+    max-width: 22em;
+    font-size: clamp(18px, 5.3vw, 28px);
   }
-  .project main :is(.lab-pitch, .game-hero, .j-layout) {
-    padding-block: 24px;
+}
+@media (max-height: 585px) and (orientation: landscape) {
+  .scene {
+    --space: 2.9dvh;
   }
-  .project .lab-pitch .lab-art {
-    max-height: 32svh;
-    object-fit: contain;
+  .scene .topic {
+    display: none;
   }
-  .project .game-hero .emcee {
-    max-height: 34svh;
+  .scene p {
+    font-size: clamp(13px, min(2.45vw, 4.4dvh), 20px);
+    line-height: 1.22;
+  }
+  .scene .actions a {
+    min-height: 40px;
+    padding: 0.5em 0.69em;
+    font-size: clamp(13px, 1.94vw, 20px);
+  }
+}
+@media (max-width: 630px) and (orientation: landscape) {
+  .scene {
+    grid-template-columns: 55% 45%;
+  }
+  .scene .actions a {
+    padding: 0.52em 0.58em;
+  }
+  .scene .actions svg {
+    display: none;
+  }
+}
+@media (max-height: 490px) and (orientation: portrait) {
+  .topic {
+    display: none;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  @keyframes project-in {
+  .heading,
+  .scene p,
+  .scene .actions {
+    animation: arrive 0.47s both;
+  }
+  .scene p {
+    animation-delay: 0.05s;
+  }
+  .scene .actions {
+    animation-delay: 0.1s;
+  }
+  .illustration > * {
+    animation: focus-in 0.62s cubic-bezier(0.19, 0.8, 0.25, 1) both;
+  }
+  @keyframes arrive {
     from {
       opacity: 0;
-      translate: 0 14px;
-    }
-    to {
-      opacity: 1;
-      translate: 0 0;
+      transform: translateY(10px);
     }
   }
-  @keyframes project-art {
+  @keyframes focus-in {
     from {
       opacity: 0;
-      scale: 0.94;
+      transform: scale(0.94);
     }
-    to {
-      opacity: 1;
-      scale: 1;
-    }
-  }
-  .project :is(.j-copy, .game-hero, .lab-pitch) :is(.kicker, h1, p, .actions) {
-    animation: project-in 0.55s cubic-bezier(0.2, 0.7, 0.3, 1) backwards;
-  }
-  .project :is(.j-copy, .game-hero, .lab-pitch) p {
-    animation-delay: 0.08s;
-  }
-  .project main .actions {
-    animation-delay: 0.15s;
-  }
-  .project :is(.emcee, .lab-art, .try) {
-    animation: project-art 0.65s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
   }
 }

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="pt-BR" class="project snap-page">
+<html lang="pt-BR" class="project">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -25,26 +25,67 @@
       crossorigin
     />
     <link rel="stylesheet" href="/assets/site.css" />
-    <link rel="stylesheet" href="/assets/atividades.css" />
-    <script src="/assets/site.js" defer></script>
+
     <meta
       property="og:image"
       content="https://davicardosoprof.github.io/assets/img/travessia-do-rio-capa.png"
     />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="stylesheet" href="/assets/jogos.css" />
-    <link rel="stylesheet" href="/assets/four.css" />
-    <script defer src="/assets/jogos.js"></script>
-    <script defer src="/assets/four.js"></script>
-    <link rel="stylesheet" href="/assets/apresentacao.css" />
-    <link rel="stylesheet" href="/assets/guia.css" />
-    <script type="module" src="/assets/apresentacao.js"></script>
+
+    <link rel="stylesheet" href="/assets/apresentacao.css?v=2" />
+    <link rel="stylesheet" href="/assets/guia.css?v=2" />
+
+    <script type="module" src="/assets/apresentacao.js?v=2"></script>
   </head>
-  <body class="river" id="inicio">
-    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <body class="river">
     <header>
-      <div class="wrap bar">
-        <a href="/" class="logo" aria-label="Davi Cardoso, início"
+      <nav aria-label="Navegação principal">
+        <a href="/projetos/"
+          ><svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.25"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M20 12H4m7-7-7 7 7 7" /></svg
+          >Projetos</a
+        ><a href="#como-jogar" aria-haspopup="dialog"
+          ><svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.25"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+          >Como jogar</a
+        ><a
+          class="source"
+          href="https://github.com/DaviCardosoProf/travessia-do-rio"
+          target="_blank"
+          rel="noopener noreferrer"
+          >GitHub<svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.25"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 19 19 5M5 5h14v14" /></svg></a
+        ><a class="portfolio" href="/"
           ><svg
             xmlns="http://www.w3.org/2000/svg"
             class="dc"
@@ -61,190 +102,57 @@
               fill="currentColor"
               d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
             /></svg
-          ><span>Davi Cardoso</span></a
-        ><button
-          class="toggle"
-          type="button"
-          aria-controls="nav"
-          aria-expanded="false"
-          aria-label="Menu"
+          >Portfólio</a
         >
-          <svg
-            aria-hidden="true"
-            class="ico"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M3 6h18M3 12h18M3 18h18" /></svg
-          ><svg
-            aria-hidden="true"
-            class="ico"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="m5 5 14 14M5 19 19 5" />
-          </svg>
-        </button>
-        <nav id="nav" aria-label="Navegação principal">
-          <a href="/projetos/">Projetos</a><a href="#experimente">Experimente</a
-          ><a href="#como-jogar" aria-haspopup="dialog">Como jogar</a
-          ><a class="nav-cta" href="/"
-            >Portfólio<svg
-              aria-hidden="true"
-              class="ico"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg
-          ></a>
-        </nav>
-      </div>
+      </nav>
     </header>
     <main id="conteudo">
-      <section class="lab-intro">
-        <div class="wrap lab-pitch">
-          <div class="kicker">Lógica e estratégia</div>
+      <div class="scene">
+        <div class="heading">
+          <div class="topic">Lógica e estratégia</div>
           <h1>Travessia <em>do Rio</em></h1>
-          <img class="lab-art" src="/assets/img/barqueira.webp" alt="" fetchpriority="high" />
-          <p>
-            Leve o lobo, a cabra e o repolho à outra margem. Quem pode ficar junto quando a
-            barqueira se afasta?
-          </p>
-          <div class="actions">
-            <a
-              class="btn primary"
-              href="https://travessia-do-rio.vercel.app/"
-              target="_blank"
-              rel="noopener"
-              ><svg
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-                aria-hidden="true"
-              >
-                <path d="M6 4v16l14-8Z" /></svg
-              >Iniciar travessia</a
-            ><a id="como-jogar" class="btn secondary" href="#como-jogar" aria-haspopup="dialog"
-              ><svg
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linejoin="round"
-                stroke-linecap="round"
-                aria-hidden="true"
-              >
-                <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
-              >Como jogar</a
-            >
-          </div>
         </div>
-      </section>
-      <section class="lab-demo" id="experimente">
-        <div class="wrap trial">
-          <div>
-            <div class="kicker">Experimente aqui</div>
-            <h2>Quem deve ir primeiro?</h2>
-            <p>
-              Experimente cada passageiro. O lobo não pode ficar com a cabra sem a barqueira. A
-              cabra também não pode ficar com o repolho.
-            </p>
-            <div class="actions" hidden>
-              <button class="btn primary" type="button">Testar passageiro</button
-              ><button type="button" class="btn secondary">Reiniciar</button>
-            </div>
-            <noscript
-              ><a class="btn primary" href="https://travessia-do-rio.vercel.app/#0-7-1-36-2.0"
-                >Continuar após a primeira volta</a
-              ></noscript
-            >
-          </div>
-          <figure hidden>
-            <canvas width="810" height="540" aria-hidden="true"></canvas>
-            <figcaption role="status"></figcaption>
-          </figure>
+        <div class="illustration" aria-hidden="true">
+          <img fetchpriority="high" src="/assets/img/barqueira.webp" alt="" />
         </div>
-      </section>
-
-      <nav class="wrap j-links" aria-label="Outros caminhos">
-        <a target="_blank" rel="noopener" href="https://travessia-do-rio.vercel.app/#0-7-1-36-2.0"
-          >Continuar após a primeira volta ↗</a
-        ><a href="/desafio-dos-quatro-cavalos/">Desafio dos Quatro Cavalos →</a
-        ><a href="/projetos/">Todos os projetos →</a>
-      </nav>
-    </main>
-    <footer id="contato">
-      <div class="wrap footer-inner">
-        <div>
-          <a href="/" class="logo"
+        <p>Leve o lobo, a cabra e o repolho à outra margem. Quem pode ficar a sós?</p>
+        <div class="actions">
+          <a
+            class="primary"
+            href="https://travessia-do-rio.vercel.app/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
             ><svg
-              xmlns="http://www.w3.org/2000/svg"
-              class="dc"
-              viewBox="0 0 103 62"
-              fill="none"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
               aria-hidden="true"
+              fill="currentColor"
+              stroke="currentColor"
+              stroke-width="2.25"
+              stroke-linecap="round"
+              stroke-linejoin="round"
             >
-              <path
-                fill="currentColor"
-                fill-rule="evenodd"
-                d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
-              />
-              <path
-                fill="currentColor"
-                d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
-              /></svg
-            ><span>Davi Cardoso</span></a
+              <path d="M6 4v16l14-8Z" /></svg
+            >Jogar agora</a
+          ><a class="secondary" id="como-jogar" href="#como-jogar" aria-haspopup="dialog"
+            ><svg
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.25"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
+            >Como jogar</a
           >
-          <p>Professor de Matemática<br />Campinas, SP</p>
-        </div>
-        <div class="foot-links">
-          <a href="mailto:DaviCardosoProf@gmail.com"
-            >DaviCardosoProf@gmail.com<svg
-              aria-hidden="true"
-              class="ico"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <rect x="2" y="5" width="20" height="14" rx="2" />
-              <path d="m3 6 9 7 9-7" /></svg></a
-          ><a href="https://github.com/DaviCardosoProf"
-            >GitHub
-            <svg
-              aria-hidden="true"
-              class="ico"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <path d="M5 19 19 5M5 5h14v14" /></svg
-          ></a>
         </div>
       </div>
-    </footer>
+    </main>
     <script type="application/json" id="roteiro">
       {
         "name": "Travessia do Rio",

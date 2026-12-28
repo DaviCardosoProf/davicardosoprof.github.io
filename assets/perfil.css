@@ -339,7 +339,8 @@ body.materials {
 }
 .cv-banner {
   background:
-    radial-gradient(ellipse at 10% 0%, #e4edff, transparent 65%), linear-gradient(115deg, #f9fbff, #f2f6ff);
+    radial-gradient(ellipse at 10% 0%, #e4edff, transparent 65%),
+    linear-gradient(115deg, #f9fbff, #f2f6ff);
 }
 .cv-id {
   display: flex;
@@ -1919,10 +1920,154 @@ body.materials {
     :is(.career article, .note, .highlights article, .skills article, .tiles .card):nth-child(2) {
     animation-delay: 55ms;
   }
-  .cv-part.current :is(.career article, .highlights article, .skills article, .tiles .card):nth-child(3) {
+  .cv-part.current
+    :is(.career article, .highlights article, .skills article, .tiles .card):nth-child(3) {
     animation-delay: 105ms;
   }
   .cv-part.current :is(.career article, .skills article):nth-child(4) {
     animation-delay: 155ms;
+  }
+}
+
+/* Currículo público */
+.profile .cv-ref {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+.profile .cv-ref:hover {
+  color: var(--accent);
+}
+.cv-cases {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 2vh, 28px);
+}
+.cv-cases article {
+  border-radius: 22px;
+  border: 1px solid var(--line);
+  padding: clamp(19px, min(2.5vw, 3.5vh), 36px);
+  background: white;
+  box-shadow: 0 6px 18px #162d6908;
+}
+.cv-part .cv-cases h3 {
+  margin: 0.42em 0 0.33em;
+}
+.cv-cases .tag,
+.distinctions strong {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  color: var(--accent);
+  font-weight: 650;
+}
+.cv-cases .tag .ico {
+  width: 1.3em;
+  height: 1.3em;
+}
+.cv-cases article:nth-child(2) .tag {
+  color: #7041b3;
+}
+.cv-cases article:nth-child(3) .tag {
+  color: #007158;
+}
+.cv-cases article:nth-child(4) .tag {
+  color: #9f4a02;
+}
+.cv-cases p strong {
+  color: var(--ink);
+}
+.distinctions {
+  background: #eaf1ff;
+  display: flex;
+  align-items: center;
+  gap: 1.4em;
+  padding: 1em 1.35em;
+  border-radius: 18px;
+  margin-top: clamp(14px, 2vh, 28px);
+}
+.distinctions strong {
+  white-space: nowrap;
+}
+#sistemas .inline {
+  margin-top: 1.4em;
+}
+.studies .note .cv-ref {
+  text-wrap: balance;
+}
+@media screen and (min-width: 871px) and (max-height: 810px) {
+  .cv-part#formacao {
+    padding-block: 18px;
+  }
+  .cv-part#formacao .highlights article {
+    padding-block: 18px;
+  }
+}
+@media screen and (min-width: 871px) {
+  .profile .cv-index a {
+    padding-inline: 0.56em;
+    gap: 0.4em;
+    font-size: clamp(15px, 1.23vw, 18px);
+  }
+  .cv-part:is(#sistemas, #olimpiadas) {
+    padding-block: clamp(20px, 4vh, 60px);
+  }
+}
+@media screen and (min-width: 871px) and (max-width: 1199px) {
+  .profile .cv-index a .ico {
+    display: none;
+  }
+  .profile .cv-index a {
+    padding-inline: 0.4em;
+  }
+}
+@media screen and (max-height: 810px) and (min-width: 871px) {
+  .cv-cases article {
+    padding: 16px 22px;
+  }
+  .cv-cases p {
+    font-size: clamp(16px, 1.32vw, 18px);
+    line-height: 1.35;
+  }
+  .cv-part .cv-cases h3 {
+    margin-block: 0.32em;
+    font-size: clamp(22px, 1.93vw, 26px);
+  }
+  .cv-part:is(#sistemas, #olimpiadas) {
+    padding-block: 18px;
+  }
+  .cv-part:is(#sistemas, #olimpiadas) h2 {
+    margin-bottom: 18px;
+  }
+}
+@media (max-width: 870px) {
+  .distinctions {
+    display: grid;
+    gap: 0.5em;
+  }
+}
+@media (max-width: 760px) {
+  .cv-cases {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media screen and (prefers-reduced-motion: no-preference) {
+  .cv-part.current .cv-cases article {
+    animation: chapter-in 0.42s cubic-bezier(0.18, 0.82, 0.25, 1) backwards;
+  }
+  .cv-cases article:nth-child(2n) {
+    animation-delay: 55ms;
+  }
+}
+@media print {
+  .cv-cases article,
+  .distinctions {
+    break-inside: avoid;
+    padding: 3mm;
+    box-shadow: none;
+  }
+  .cv-cases {
+    gap: 3mm;
   }
 }
