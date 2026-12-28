@@ -3,13 +3,13 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sobre e currículo | Davi Cardoso</title>
+    <title>Currículo | Davi Cardoso</title>
     <meta
       name="description"
       content="Formação, experiência docente e projetos de Davi Cardoso em Campinas, SP."
     />
     <link rel="canonical" href="https://davicardosoprof.github.io/sobre/" />
-    <meta property="og:title" content="Sobre e currículo | Davi Cardoso" />
+    <meta property="og:title" content="Currículo | Davi Cardoso" />
     <meta
       property="og:description"
       content="Formação, experiência docente e projetos de Davi Cardoso em Campinas, SP."
@@ -19,7 +19,7 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Davi Cardoso, professor de Matemática e Robótica. Um nó de trevo azul em três dimensões."
+      content="Davi Cardoso, professor de Matemática. Retrato ilustrado e monograma DC."
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:locale" content="pt_BR" />
@@ -28,19 +28,29 @@
     <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/site.css" />
     <script src="/assets/site.js" defer></script>
+    <link rel="stylesheet" href="/assets/perfil.css" />
+    <script src="/assets/perfil.js" defer></script>
   </head>
-  <body class="about" id="inicio">
+  <body class="profile" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
       <div class="wrap bar">
         <a href="/" class="logo" aria-label="Davi Cardoso, início"
-          ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="dc"
+            viewBox="0 0 103 62"
+            fill="none"
+            aria-hidden="true"
+          >
             <path
+              fill="currentColor"
               fill-rule="evenodd"
-              d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+              d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
             />
             <path
-              d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+              fill="currentColor"
+              d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
             /></svg
           ><span>Davi Cardoso</span></a
         ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
@@ -69,7 +79,7 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Navegação principal">
-          <a href="/">Início</a><a href="/sobre/" aria-current="page">Sobre</a
+          <a href="/">Início</a><a href="/sobre/" aria-current="page">Currículo</a
           ><a href="/projetos/">Projetos</a><a href="/materiais/">Materiais</a
           ><a class="nav-cta" href="#contato"
             >Contato<svg
@@ -88,94 +98,311 @@
       </div>
     </header>
     <main id="conteudo">
-      <section class="wrap catalog-head">
-        <div>
-          <div class="kicker">Professor em Campinas, SP</div>
-          <h1>Sobre mim<em>.</em></h1>
-        </div>
-        <div class="art solids" aria-hidden="true"></div>
-      </section>
-      <section class="wrap bio">
-        <div class="lead">
-          <p>
-            Sou Davi Cardoso, professor de Matemática e Robótica na rede estadual paulista. Gosto de criar
-            situações em que os alunos possam testar uma ideia, explicar uma estratégia e aprender com a
-            resposta de um colega.
-          </p>
-          <p>
-            Na EE Dr. Telêmaco Paioli Melges, trabalho com os anos finais do Ensino Fundamental. Também
-            acompanho estudantes em olimpíadas, projetos de iniciação científica e atividades de xadrez.
-          </p>
-        </div>
-        <div id="curriculo" class="resume">
-          <div class="section-head">
-            <h2>Currículo</h2>
-            <a href="/curriculo.pdf" download="Curriculo-Davi-Cardoso.pdf"
-              >Baixar PDF
-              <svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg
-            ></a>
+      <div class="wrap">
+        <section class="cvHead" id="curriculo">
+          <div>
+            <div class="role">Professor de Matemática</div>
+            <h1>Currículo<em>.</em></h1>
+            <p class="byline">Davi Cardoso <span> / </span> Campinas, SP</p>
+            <div class="links">
+              <a class="btn primary" href="/curriculo.pdf" download="Davi-Cardoso-Curriculo.pdf"
+                >Baixar PDF
+                <svg
+                  class="ico"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg></a
+              ><a class="btn secondary" href="#contato"
+                >Contato
+                <svg
+                  class="ico"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+              ></a>
+            </div>
           </div>
-          <article>
-            <h3>Formação em Matemática</h3>
-            <p>
-              Licenciatura pelo IFSP, Câmpus Araraquara, com colação de grau em 2023. Durante o curso,
-              participei do PIBID e investiguei o ensino de geometria euclidiana com GeoGebra e animações em
-              Python.
-            </p>
-          </article>
-          <article>
-            <h3>Docência e orientação</h3>
-            <p>
-              Atuo no Programa Ensino Integral da rede estadual de São Paulo. Além das aulas de Matemática,
-              Robótica e Orientação de Estudos, preparo estudantes para olimpíadas e processos seletivos de
-              escolas técnicas.
-            </p>
-          </article>
-          <article>
-            <h3>Iniciação científica na escola</h3>
-            <p>
-              Em 2026, orientei uma equipe que investigou o desperdício de alimentos na escola. O estudo
-              chegou à final da Mostra de Ciências e Tecnologia Instituto 3M.
-            </p>
-          </article>
-          <article>
-            <h3>Tecnologia educacional</h3>
-            <p>
-              Desenvolvo jogos para gincanas, simuladores e ferramentas de estudo. No
-              <a href="https://davicardosoprof.github.io/stop-algebrico/">Stop Algébrico</a>, a turma
-              substitui letras por números e compara estratégias. No
-              <a href="https://davicardosoprof.github.io/jogo-da-vida/">Jogo da Vida</a>, investiga como
-              regras simples geram padrões.
-            </p>
-          </article>
+          <img
+            src="/assets/img/davi-cardoso.webp"
+            width="1060"
+            height="1060"
+            alt="Retrato ilustrado de Davi Cardoso"
+          />
+        </section>
+        <div class="cvContent">
+          <aside aria-label="Seções do currículo">
+            <div class="chapterLinks">
+              <a href="#sobre"><span>01</span>Sobre e objetivo</a
+              ><a href="#experiencia"><span>02</span>Experiência</a
+              ><a href="#pesquisa"><span>03</span>Pesquisa</a><a href="#formacao"><span>04</span>Formação</a
+              ><a href="#projetos"><span>05</span>Projetos</a
+              ><a href="#competencias"><span>06</span>Competências</a>
+            </div>
+          </aside>
+          <div class="chapters">
+            <section id="sobre">
+              <h2>Sobre mim</h2>
+              <p class="introtext">
+                Sou professor de Matemática nos anos finais do Ensino Fundamental. Gosto de começar a aula com
+                um problema que admita diferentes estratégias e pedir que os alunos defendam suas escolhas.
+              </p>
+              <h3>Objetivo profissional</h3>
+              <p>
+                Aproximar o ensino de Matemática da investigação científica. Quero desenvolver e avaliar
+                recursos que ajudem os estudantes a formular hipóteses, interpretar dados e justificar
+                conclusões.
+              </p>
+            </section>
+            <section id="experiencia">
+              <h2>Experiência profissional</h2>
+              <div class="when">2025 – atual <span>Rede estadual de São Paulo</span></div>
+              <h3>Professor de Matemática</h3>
+              <p class="place">E.E. Dr. Telêmaco Paioli Melges · Campinas, SP</p>
+              <ul>
+                <li>
+                  Planejo aulas de Matemática e de Orientação de Estudos no Programa Ensino Integral, com
+                  atenção às dificuldades que aparecem nas resoluções dos alunos.
+                </li>
+                <li>
+                  Preparo estudantes para a OBMEP e para processos seletivos de escolas técnicas. Acompanho
+                  equipes na Olimpíada de Matemática da Unicamp.
+                </li>
+                <li>
+                  Organizo oficinas de xadrez e gincanas em que as equipes explicam e comparam estratégias.
+                </li>
+              </ul>
+              <div class="when">2020 – 2022 <span>IFSP · Araraquara</span></div>
+              <h3>Iniciação à docência</h3>
+              <p>
+                Participei como bolsista do Programa Institucional de Bolsa de Iniciação à Docência (PIBID)
+                durante a licenciatura em Matemática.
+              </p>
+            </section>
+            <section id="pesquisa">
+              <h2>Pesquisa e orientação</h2>
+              <div class="when">2026 <span>Orientação de estudantes</span></div>
+              <h3>Desperdício alimentar no contexto escolar</h3>
+              <p>
+                Orientei três estudantes na investigação das sobras de alimentos na escola. O grupo combinou
+                pesagens, entrevistas e um questionário para relacionar a quantidade desperdiçada aos hábitos
+                da comunidade escolar.
+              </p>
+              <p class="distinction">Finalista da 14ª Mostra de Ciências e Tecnologia Instituto 3M.</p>
+              <div class="when">2022 <span>Iniciação científica · IFSP</span></div>
+              <h3>Argumentação e demonstração em geometria</h3>
+              <p>
+                Em minha iniciação científica voluntária, investiguei como construções no GeoGebra e animações
+                com a biblioteca Manim, em Python, podem apoiar o ensino de geometria euclidiana. O projeto
+                resultou em um minicurso para licenciandos e professores de Matemática.
+              </p>
+              <details class="paper">
+                <summary>Trabalho apresentado no VII EnICT</summary>
+                <p>
+                  Cardoso, Davi.
+                  <cite
+                    >Argumentação e prova em geometria plana na educação básica apoiadas pelo uso do software
+                    GeoGebra e de animações matemáticas.</cite
+                  >
+                  VII Encontro de Iniciação Científica e Tecnológica, IFSP, Araraquara, 2022.
+                </p>
+                <a class="inline" href="https://arq.ifsp.edu.br/eventos/enict/7EnICT/paper/view/581"
+                  >Registro no IFSP
+                  <svg
+                    class="ico"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14" /></svg
+                ></a>
+              </details>
+            </section>
+            <section id="formacao">
+              <h2>Formação acadêmica</h2>
+              <div class="when">2019 – 2022 <span>IFSP · Câmpus Araraquara</span></div>
+              <h3>Licenciatura em Matemática</h3>
+              <p>
+                Instituto Federal de Educação, Ciência e Tecnologia de São Paulo. Colação de grau em fevereiro
+                de 2023. Índice de rendimento acadêmico de 8,95.
+              </p>
+              <h3>Formação complementar</h3>
+              <dl class="courses">
+                <div>
+                  <dt>PROLÍMPICO · IMPA</dt>
+                  <dd>120 h</dd>
+                </div>
+                <div>
+                  <dt>Iniciação científica na Educação Básica · Instituto 3M e FEBRACE</dt>
+                  <dd>120 h</dd>
+                </div>
+                <div>
+                  <dt>Multiplica SP · EFAPE</dt>
+                  <dd>90 h</dd>
+                </div>
+              </dl>
+            </section>
+            <section id="projetos">
+              <h2>Projetos educacionais</h2>
+              <p>
+                Desenvolvo atividades digitais para usar em aula. Cada proposta traz uma pergunta para a turma
+                e um roteiro que o professor pode imprimir.
+              </p>
+              <div class="worklist">
+                <a href="/circulos-de-fourier/"
+                  ><img
+                    src="/assets/img/epiciclos.webp"
+                    loading="lazy"
+                    alt=""
+                    width="116"
+                    height="116" /><span
+                    ><strong>Círculos de Fourier</strong>Como círculos em movimento reproduzem um
+                    desenho?</span
+                  ><svg
+                    class="ico"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14" /></svg></a
+                ><a href="/triangulo-proibido/"
+                  ><img
+                    src="/assets/img/triangulos.webp"
+                    loading="lazy"
+                    alt=""
+                    width="116"
+                    height="116" /><span
+                    ><strong>Triângulo Proibido</strong>É possível ligar seis pontos sem fechar um triângulo
+                    de uma só cor?</span
+                  ><svg
+                    class="ico"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14" /></svg></a
+                ><a href="/circulo-artico/"
+                  ><img src="/assets/img/dominos.webp" loading="lazy" alt="" width="116" height="116" /><span
+                    ><strong>Círculo Ártico</strong>Por que surge um círculo ao distribuir dominós ao
+                    acaso?</span
+                  ><svg
+                    class="ico"
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 19 19 5M5 5h14v14" /></svg
+                ></a>
+              </div>
+              <a href="/projetos/" class="inline"
+                >Todos os projetos
+                <svg
+                  class="ico"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+              ></a>
+            </section>
+            <section id="competencias">
+              <h2>Habilidades e competências</h2>
+              <dl class="skills">
+                <div>
+                  <dt>Ensino de Matemática</dt>
+                  <dd>Resolução de problemas, avaliação formativa e preparação para olimpíadas.</dd>
+                </div>
+                <div>
+                  <dt>Pesquisa</dt>
+                  <dd>
+                    Orientação de estudantes, coleta e interpretação de dados e apresentação de resultados.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Tecnologia educacional</dt>
+                  <dd>
+                    Visualizações com GeoGebra e Python. Desenvolvimento de aplicações interativas com
+                    TypeScript, Svelte e React.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Idiomas</dt>
+                  <dd>Português nativo e japonês com certificação JLPT N2.</dd>
+                </div>
+              </dl>
+              <a class="inline" href="/curriculo.pdf" download="Davi-Cardoso-Curriculo.pdf"
+                >Baixar currículo em PDF
+                <svg
+                  class="ico"
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5" /></svg
+              ></a>
+            </section>
+          </div>
         </div>
-      </section>
+      </div>
     </main>
     <footer id="contato">
       <div class="wrap footer-inner">
         <div>
           <a href="/" class="logo"
-            ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="dc"
+              viewBox="0 0 103 62"
+              fill="none"
+              aria-hidden="true"
+            >
               <path
+                fill="currentColor"
                 fill-rule="evenodd"
-                d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+                d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
               />
               <path
-                d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+                fill="currentColor"
+                d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
               /></svg
             ><span>Davi Cardoso</span></a
           >
-          <p>Professor de Matemática e Robótica<br />Campinas, SP</p>
+          <p>Professor de Matemática<br />Campinas, SP</p>
         </div>
         <div class="foot-links">
           <a href="mailto:DaviCardosoProf@gmail.com"

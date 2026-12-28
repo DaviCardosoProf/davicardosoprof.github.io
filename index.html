@@ -3,23 +3,23 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Professor de Matemática e Robótica | Davi Cardoso</title>
+    <title>Davi Cardoso | Professor de Matemática</title>
     <meta
       name="description"
-      content="Jogos, simulações e atividades de Davi Cardoso para levar a matemática à sala de aula."
+      content="Davi Cardoso, professor de Matemática em Campinas. Conheça meu currículo, projetos de iniciação científica, jogos e simulações para a sala de aula."
     />
     <link rel="canonical" href="https://davicardosoprof.github.io/" />
-    <meta property="og:title" content="Professor de Matemática e Robótica | Davi Cardoso" />
+    <meta property="og:title" content="Davi Cardoso | Professor de Matemática" />
     <meta
       property="og:description"
-      content="Jogos, simulações e atividades de Davi Cardoso para levar a matemática à sala de aula."
+      content="Davi Cardoso, professor de Matemática em Campinas. Conheça meu currículo, projetos de iniciação científica, jogos e simulações para a sala de aula."
     />
     <meta property="og:image" content="https://davicardosoprof.github.io/assets/img/capa-prof.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Davi Cardoso, professor de Matemática e Robótica. Um nó de trevo azul em três dimensões."
+      content="Davi Cardoso, professor de Matemática. Retrato ilustrado e monograma DC."
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:locale" content="pt_BR" />
@@ -28,19 +28,29 @@
     <link rel="preload" href="/assets/fonts/outfit-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/assets/site.css" />
     <script src="/assets/site.js" defer></script>
+    <link rel="stylesheet" href="/assets/perfil.css" />
+    <script src="/assets/perfil.js" defer></script>
   </head>
   <body class="home" id="inicio">
     <a class="skip" href="#conteudo">Pular para o conteúdo</a>
     <header>
       <div class="wrap bar">
         <a href="/" class="logo" aria-label="Davi Cardoso, início"
-          ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+          ><svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="dc"
+            viewBox="0 0 103 62"
+            fill="none"
+            aria-hidden="true"
+          >
             <path
+              fill="currentColor"
               fill-rule="evenodd"
-              d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+              d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
             />
             <path
-              d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+              fill="currentColor"
+              d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
             /></svg
           ><span>Davi Cardoso</span></a
         ><button class="toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
@@ -69,7 +79,7 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Navegação principal">
-          <a href="/" aria-current="page">Início</a><a href="/sobre/">Sobre</a
+          <a href="/" aria-current="page">Início</a><a href="/sobre/">Currículo</a
           ><a href="/projetos/">Projetos</a><a href="/materiais/">Materiais</a
           ><a class="nav-cta" href="#contato"
             >Contato<svg
@@ -88,17 +98,30 @@
       </div>
     </header>
     <main id="conteudo">
-      <section class="wrap intro">
-        <div class="headline">
-          <div class="kicker">Professor de Matemática e Robótica</div>
-          <h1>Davi<br />Cardoso<em>.</em></h1>
-          <p>Crio jogos e simulações para explorar a matemática em sala de aula.</p>
-          <div class="actions">
-            <a class="btn primary" href="/projetos/"
-              >Ver projetos
+      <section class="wrap cover" aria-labelledby="author">
+        <div class="identity">
+          <div class="role">Professor de Matemática</div>
+          <h1 id="author">Davi <br />Cardoso<em>.</em></h1>
+        </div>
+        <img
+          class="portrait"
+          src="/assets/img/davi-cardoso.webp"
+          alt="Retrato ilustrado de Davi Cardoso"
+          width="1060"
+          height="1060"
+          fetchpriority="high"
+        />
+        <div class="welcome">
+          <p>
+            Dou aulas na rede estadual em Campinas e crio jogos e simulações para investigar matemática com
+            meus alunos.
+          </p>
+          <div class="links">
+            <a class="btn primary" href="/sobre/"
+              >Ver currículo
               <svg
-                aria-hidden="true"
                 class="ico"
+                aria-hidden="true"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
@@ -106,12 +129,12 @@
                 stroke-linecap="round"
                 stroke-linejoin="round"
               >
-                <path d="M5 5l14 14M5 19h14V5" /></svg></a
-            ><a class="btn secondary" href="/sobre/#curriculo"
-              >Currículo
+                <path d="M4 12h16m-7-7 7 7-7 7" /></svg></a
+            ><a class="btn secondary" href="/projetos/"
+              >Projetos
               <svg
-                aria-hidden="true"
                 class="ico"
+                aria-hidden="true"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
@@ -123,84 +146,111 @@
             ></a>
           </div>
         </div>
-        <div class="model">
-          <div class="art knot" role="img" aria-label="Nó de trevo azul sobre um plano cartesiano"></div>
-          <canvas hidden tabindex="0" role="img" aria-describedby="move"></canvas>
-          <div class="spin" hidden>
-            <div role="group" aria-label="Nós matemáticos">
-              <button type="button" aria-label="Nó anterior">
-                <svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  aria-hidden="true"
-                >
-                  <path d="m15 5-7 7 7 7" />
-                </svg>
-              </button>
-              <button
-                type="button"
-                class="explain"
-                aria-expanded="false"
-                aria-controls="explainer"
-                title="Sobre este nó"
-              >
-                <b aria-live="polite">Nó de trevo</b
-                ><svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  aria-hidden="true"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                >
-                  <circle cx="12" cy="12" r="9.25" />
-                  <path d="M12 10v7M12 6v2" />
-                </svg>
-              </button>
-              <button type="button" aria-label="Próximo nó">
-                <svg
-                  class="ico"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  aria-hidden="true"
-                >
-                  <path d="m9 5 7 7-7 7" />
-                </svg>
-              </button>
-            </div>
-            <button type="button" aria-label="Girar modelo" title="Girar modelo">
+      </section>
+      <section class="showcase" id="projetos">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>Projetos em destaque</h2>
+            <a href="/projetos/"
+              >Ver todos
               <svg
                 class="ico"
+                aria-hidden="true"
                 viewBox="0 0 24 24"
                 fill="none"
                 stroke="currentColor"
-                stroke-width="1.9"
-                stroke-linejoin="round"
+                stroke-width="2"
                 stroke-linecap="round"
-                aria-hidden="true"
+                stroke-linejoin="round"
               >
-                <path d="M3 10a9 9 0 1 1 2 8M3 4v6h6" />
-              </svg>
-            </button>
+                <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+            ></a>
           </div>
-          <p id="explainer" hidden></p>
-          <span id="move" hidden>Arraste para girar ou use as setas do teclado.</span>
+          <div class="tiles">
+            <a
+              class="card orbits-tile"
+              href="/circulos-de-fourier/"
+              data-key="simulacoes matematica arte circulos fourier vetores epiciclos rotacao desenho"
+              ><div class="visual"><div class="art orbits-art" aria-hidden="true"></div></div>
+              <span class="kind">Desenho e movimento</span>
+              <div class="tile-title">
+                Círculos de Fourier<svg
+                  aria-hidden="true"
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" />
+                </svg>
+              </div>
+              <p>Combine rotações e compare três aproximações de um mesmo desenho.</p></a
+            >
+            <a
+              class="card cocoa-tile"
+              href="/chocolate-envenenado/"
+              data-key="jogos matematica chocolate envenenado chomp simetria estrategia logica area retangulo"
+              ><div class="visual"><div class="art cocoa-art" aria-hidden="true"></div></div>
+              <span class="kind">Estratégia e simetria</span>
+              <div class="tile-title">
+                Chocolate Envenenado<svg
+                  aria-hidden="true"
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" />
+                </svg>
+              </div>
+              <p>Recorte a barra e use a simetria para deixar o veneno para o adversário.</p></a
+            >
+            <a
+              class="card arctic-tile"
+              href="/circulo-artico/"
+              data-key="simulacoes matematica circulo artico diamante asteca probabilidade dominos geometria aleatorio"
+              ><div class="visual"><div class="art arctic-art" aria-hidden="true"></div></div>
+              <span class="kind">Probabilidade e geometria</span>
+              <div class="tile-title">
+                Círculo Ártico<svg
+                  aria-hidden="true"
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 19 19 5M5 5h14v14" />
+                </svg>
+              </div>
+              <p>
+                Aumente o diamante de dominós e investigue a fronteira entre o acaso e as regiões uniformes.
+              </p></a
+            >
+          </div>
         </div>
-        <script defer src="/assets/forma.js"></script>
       </section>
-      <section class="wrap featured">
-        <div class="section-head">
-          <h2>Projetos em destaque</h2>
-          <a href="/projetos/"
-            >Ver todos
+      <section class="wrap fieldwork">
+        <div>
+          <div class="role">Iniciação científica · 2026</div>
+          <h2>Quanto alimento a escola desperdiça?</h2>
+          <p>
+            Orientei três estudantes que pesaram as sobras das refeições, fizeram entrevistas e aplicaram um
+            questionário. A pesquisa chegou à final da 14ª Mostra de Ciências e Tecnologia Instituto 3M.
+          </p>
+          <a class="inline" href="/sobre/#pesquisa"
+            >Conhecer a pesquisa
             <svg
-              aria-hidden="true"
               class="ico"
+              aria-hidden="true"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
@@ -208,390 +258,136 @@
               stroke-linecap="round"
               stroke-linejoin="round"
             >
-              <path d="M5 19 19 5M5 5h14v14" /></svg
+              <path d="M4 12h16m-7-7 7 7-7 7" /></svg
           ></a>
         </div>
-        <div class="tiles">
-          <a
-            class="card cocoa-tile"
-            href="/chocolate-envenenado/"
-            data-key="jogos matematica chocolate envenenado chomp simetria estrategia logica area retangulo"
-            ><div class="visual"><div class="art cocoa-art" aria-hidden="true"></div></div>
-            <span class="kind">Estratégia e simetria</span>
-            <div class="tile-title">
-              Chocolate Envenenado<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Recorte a barra e use a simetria para deixar o veneno para o adversário.</p></a
-          ><a
-            class="card neon-tile"
-            href="/triangulo-proibido/"
-            data-key="jogos triangulo proibido matematica grafos ramsey logica combinatoria estrategia"
-            ><div class="visual"><div class="art neon-art" aria-hidden="true"></div></div>
-            <span class="kind">Jogos em grafos</span>
-            <div class="tile-title">
-              Triângulo Proibido<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Ligue dois pontos e evite completar um triângulo da sua cor.</p></a
-          ><a
-            class="card orbits-tile"
-            href="/circulos-de-fourier/"
-            data-key="simulacoes matematica arte circulos fourier vetores epiciclos rotacao desenho"
-            ><div class="visual"><div class="art orbits-art" aria-hidden="true"></div></div>
-            <span class="kind">Desenho e movimento</span>
-            <div class="tile-title">
-              Círculos de Fourier<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Combine rotações e compare três aproximações de um mesmo desenho.</p></a
-          ><a
-            class="card arctic-tile"
-            href="/circulo-artico/"
-            data-key="simulacoes matematica circulo artico diamante asteca probabilidade dominos geometria aleatorio"
-            ><div class="visual"><div class="art arctic-art" aria-hidden="true"></div></div>
-            <span class="kind">Probabilidade e geometria</span>
-            <div class="tile-title">
-              Círculo Ártico<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>
-              Aumente o diamante de dominós e investigue a fronteira entre o acaso e as regiões uniformes.
-            </p></a
-          >
-          <a
-            class="card chaos-tile"
-            href="/jogo-do-caos/"
-            data-key="simulacoes matematica geometria jogo do caos fractais probabilidade sorteio triangulo sierpinski"
-            ><div class="visual"><div class="art chaos-art" aria-hidden="true"></div></div>
-            <span class="kind">Geometria fractal</span>
-            <div class="tile-title">
-              Jogo do Caos<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Construa um fractal ponto a ponto e mude as regras para criar novos padrões.</p></a
-          ><a
-            class="card lights-tile"
-            href="/problema-das-luzes/"
-            data-key="jogos logica algebra matematica paridade problema das luzes interruptores matriz"
-            ><div class="visual"><div class="art lights-art" aria-hidden="true"></div></div>
-            <span class="kind">Lógica e paridade</span>
-            <div class="tile-title">
-              Problema das Luzes<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Inverta luzes em cruz ou em X e encontre a sequência mais curta para apagar o painel.</p></a
-          ><a
-            class="card knights-tile"
-            href="/desafio-dos-quatro-cavalos/"
-            data-key="jogos logica matematica xadrez grafos quatro cavalos combinatoria saltos"
-            ><div class="visual"><div class="art knights-art" aria-hidden="true"></div></div>
-            <span class="kind">Xadrez e grafos</span>
-            <div class="tile-title">
-              Desafio dos Quatro Cavalos<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Transforme os saltos dos cavalos em um grafo e descubra quais trocas são possíveis.</p></a
-          ><a
-            class="card river-tile"
-            href="/travessia-do-rio/"
-            data-key="jogos logica matematica grafos estrategia travessia rio lobo cabra repolho"
-            ><div class="visual"><div class="art river-art" aria-hidden="true"></div></div>
-            <span class="kind">Lógica e estratégia</span>
-            <div class="tile-title">
-              Travessia do Rio<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Planeje as idas e voltas do barco sem deixar uma dupla em perigo.</p></a
-          >
-          <a
-            class="card chess-tile"
-            href="/desafio-das-oito-damas/"
-            data-key="jogos logica matematica xadrez combinatoria damas rainhas simetria"
-            ><div class="visual"><div class="art chess-art" aria-hidden="true"></div></div>
-            <span class="kind">Xadrez e lógica</span>
-            <div class="tile-title">
-              Desafio das Oito Damas<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Posicione as damas e descubra quais soluções são reflexos umas das outras.</p></a
-          ><a
-            class="card topo-tile"
-            href="/jogo-da-velha-topologico/"
-            data-key="jogos logica matematica geometria topologia cilindro mobius toro estrategia"
-            ><div class="visual"><div class="art topo-art" aria-hidden="true"></div></div>
-            <span class="kind">Topologia e estratégia</span>
-            <div class="tile-title">
-              Jogo da Velha Topológico<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Una as bordas e encontre novas maneiras de alinhar três símbolos.</p></a
-          >
-          <a
-            class="card fractal-tile"
-            href="/explorador-de-fractais/"
-            data-key="simulacoes matematica algebra geometria sierpinski koch mandelbrot julia potencias area"
-            ><div class="visual"><div class="art fractal-art" aria-hidden="true"></div></div>
-            <span class="kind">Geometria fractal</span>
-            <div class="tile-title">
-              Explorador de Fractais<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Repita uma regra ou mergulhe na fronteira de Mandelbrot com o zoom.</p></a
-          ><a
-            class="card langton-tile"
-            href="/formiga-de-langton/"
-            data-key="simulacoes matematica logica programacao algoritmos robotica automatos"
-            ><div class="visual"><div class="art langton-art" aria-hidden="true"></div></div>
-            <span class="kind">Lógica e programação</span>
-            <div class="tile-title">
-              Formiga de Langton<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Preveja cada virada e descubra como duas regras criam uma estrada.</p></a
-          >
-          <a class="card show-tile" href="/show-do-burrao/" data-key="jogos quiz matematica gincana logica"
-            ><div class="visual"><div class="art show" aria-hidden="true"></div></div>
-            <span class="kind">Quiz em equipes</span>
-            <div class="tile-title">
-              Show do Burrão<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Pegadinhas, perguntas de cultura geral e uma edição só de matemática.</p></a
-          ><a class="card stop-tile" href="/stop-algebrico/" data-key="jogos algebra expressoes matematica"
-            ><div class="visual"><div class="art stop" aria-hidden="true"></div></div>
-            <span class="kind">Álgebra em equipes</span>
-            <div class="tile-title">
-              Stop Algébrico<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Sorteie valores e desafie as equipes a calcular o valor de cada expressão.</p></a
-          ><a
-            class="card life-tile"
-            href="/jogo-da-vida/"
-            data-key="simulacoes tecnologia conway automato padroes matematica"
-            ><div class="visual">
-              <canvas width="710" height="420" class="life-preview" aria-hidden="true"></canvas>
-            </div>
-            <span class="kind">Simulação interativa</span>
-            <div class="tile-title">
-              Jogo da Vida<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Desenhe células e investigue o que acontece de uma geração para a outra.</p></a
-          ><a
-            class="card math-tile"
-            href="/show-do-burrao/matematica/"
-            data-key="jogos quiz matematica logica"
-            ><div class="visual"><div class="art math" aria-hidden="true"></div></div>
-            <span class="kind">Quiz de matemática</span>
-            <div class="tile-title">
-              Show do Burrão • Matemática<svg
-                aria-hidden="true"
-                class="ico"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M5 19 19 5M5 5h14v14" />
-              </svg>
-            </div>
-            <p>Questões de lógica e matemática com explicações para discutir em grupo.</p></a
-          >
-        </div>
+        <figure class="weigh" aria-label="Etapas da investigação">
+          <ol>
+            <li><span>01</span> Medir as sobras</li>
+            <li><span>02</span> Ouvir a comunidade</li>
+            <li><span>03</span> Interpretar os dados</li>
+          </ol>
+        </figure>
       </section>
-      <section class="wrap callout">
-        <div>
-          <h2>Vai usar em aula?</h2>
-          <p>
-            Escolha uma atividade e imprima a folha da turma. Os roteiros incluem perguntas para discutir
-            depois da partida.
-          </p>
+      <section class="activity" id="explorar">
+        <div class="wrap fieldwork">
+          <div>
+            <div class="role">Experimente</div>
+            <h2>Quantas voltas tem este nó?</h2>
+            <p>
+              Arraste a figura para mudar o ponto de vista. Use as setas para trocar de nó e selecione o nome
+              para descobrir como a curva foi construída.
+            </p>
+            <a href="/materiais/" class="inline"
+              >Atividades para a sala de aula
+              <svg
+                class="ico"
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+            ></a>
+          </div>
+          <div class="model">
+            <div class="art knot" role="img" aria-label="Nó de trevo azul sobre um plano cartesiano"></div>
+            <canvas hidden tabindex="0" role="img" aria-describedby="move"></canvas>
+            <div class="spin" hidden>
+              <div role="group" aria-label="Nós matemáticos">
+                <button type="button" aria-label="Nó anterior">
+                  <svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <path d="m15 5-7 7 7 7" />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  class="explain"
+                  aria-expanded="false"
+                  aria-controls="explainer"
+                  title="Sobre este nó"
+                >
+                  <b aria-live="polite">Nó de trevo</b
+                  ><svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <circle cx="12" cy="12" r="9.25" />
+                    <path d="M12 10v7M12 6v2" />
+                  </svg>
+                </button>
+                <button type="button" aria-label="Próximo nó">
+                  <svg
+                    class="ico"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    aria-hidden="true"
+                  >
+                    <path d="m9 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+              <button type="button" aria-label="Girar modelo" title="Girar modelo">
+                <svg
+                  class="ico"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.9"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path d="M3 10a9 9 0 1 1 2 8M3 4v6h6" />
+                </svg>
+              </button>
+            </div>
+            <p id="explainer" hidden></p>
+            <span id="move" hidden>Arraste para girar ou use as setas do teclado.</span>
+          </div>
+          <script defer src="/assets/forma.js"></script>
         </div>
-        <a class="btn primary" href="/materiais/"
-          >Ver materiais
-          <svg
-            aria-hidden="true"
-            class="ico"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M4 12h16m-7-7 7 7-7 7" /></svg
-        ></a>
       </section>
     </main>
     <footer id="contato">
       <div class="wrap footer-inner">
         <div>
           <a href="/" class="logo"
-            ><svg class="dc" viewBox="0 0 74 42" fill="currentColor" aria-hidden="true">
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="dc"
+              viewBox="0 0 103 62"
+              fill="none"
+              aria-hidden="true"
+            >
               <path
+                fill="currentColor"
                 fill-rule="evenodd"
-                d="M1 1h18c12.5 0 22 8.2 22 20S31.5 41 19 41H1zM12.6 11.7v18.6h6.2c6.3 0 10.1-3.4 10.1-9.3s-3.8-9.3-10.1-9.3z"
+                d="M2 2H25C40 2 51 11 54 24L45 53Q37 60 25 60H2ZM16 16V46H25A15 15 0 1 0 25 16Z"
               />
               <path
-                d="M73 8.5 64.6 16C58.5 7.7 46 11.5 46 21s12.5 13.3 18.6 5L73 33.5C61 49.6 34 41 34 21S61-7.6 73 8.5Z"
+                fill="currentColor"
+                d="M101 13 90 22A15.4 15.4 0 1 0 90 40L101 49C89 65 62 65 52 46L63 7C75-2 92 1 101 13Z"
               /></svg
             ><span>Davi Cardoso</span></a
           >
-          <p>Professor de Matemática e Robótica<br />Campinas, SP</p>
+          <p>Professor de Matemática<br />Campinas, SP</p>
         </div>
         <div class="foot-links">
           <a href="mailto:DaviCardosoProf@gmail.com"

@@ -1,0 +1,633 @@
+/* Apresentação e currículo */
+:root {
+  --dc-blue: #173ee0;
+  --dc-deep: #101e39;
+  --dc-fog: #f3f6fc;
+}
+body.home,
+body.profile,
+body.catalog,
+body.materials {
+  --ink: var(--dc-deep);
+  --accent: var(--dc-blue);
+  --line: #dbe2ef;
+  --sub: #41516a;
+  --radius: 14px;
+}
+.logo {
+  gap: 0.52em;
+  font-size: clamp(20px, 1.8vw, 25px);
+  font-weight: 750;
+  letter-spacing: -0.04em;
+}
+.logo .dc {
+  height: 1.44em;
+  flex: none;
+}
+.bar .nav-cta {
+  margin-left: 1vw;
+  border-width: 1.5px;
+}
+.cover {
+  min-height: clamp(560px, calc(100svh - 94px), 860px);
+  padding: clamp(46px, 6vw, 92px) 0;
+  display: grid;
+  grid-template-columns: 1.12fr 1fr;
+  column-gap: 6%;
+  align-content: center;
+  align-items: center;
+}
+.cover .identity {
+  align-self: end;
+}
+.cover .welcome {
+  align-self: start;
+}
+.portrait {
+  grid-area: 1/2/3/3;
+  width: 100%;
+  height: auto;
+  max-width: min(535px, 68svh);
+  justify-self: end;
+  border-radius: 50%;
+  outline: 1px solid #14295510;
+  outline-offset: -1px;
+}
+.role,
+.when {
+  font-size: clamp(15px, 1.33vw, 19px);
+  color: var(--accent);
+  font-weight: 665;
+  letter-spacing: 0.028em;
+}
+.role {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+.role:before {
+  content: "";
+  height: 3px;
+  width: 34px;
+  border-radius: 3px;
+  background: currentColor;
+}
+.cover h1,
+.cvHead h1 {
+  font-size: clamp(70px, min(9.65vw, 16svh), 136px);
+  line-height: 0.92;
+  margin: 0.15em 0 0.22em;
+  letter-spacing: -0.067em;
+  font-weight: 815;
+}
+.welcome p,
+.fieldwork p,
+.byline {
+  font-size: clamp(20px, 1.95vw, 27px);
+  line-height: 1.37;
+  letter-spacing: -0.016em;
+  color: var(--sub);
+  max-width: 37ch;
+  text-wrap: pretty;
+}
+.links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-top: clamp(22px, 2.6vw, 40px);
+}
+.links .btn {
+  box-shadow: none !important;
+  min-height: clamp(55px, 5vw, 69px);
+  font-size: clamp(18px, 1.55vw, 22px);
+  padding: 12px 1.42em;
+  font-weight: 610;
+}
+.links .btn.primary {
+  background: var(--accent) !important;
+}
+.links .btn:hover {
+  box-shadow: 0 9px 24px #123eeb1a !important;
+}
+.links .secondary {
+  border-color: #b6c6de !important;
+}
+.showcase,
+.activity {
+  background: var(--dc-fog);
+}
+.showcase,
+.fieldwork {
+  padding-block: clamp(64px, 8vw, 114px);
+}
+.showcase .section-head {
+  margin: 0 0 38px;
+}
+.showcase .section-head h2,
+.fieldwork h2,
+.chapters h2 {
+  font-weight: 730;
+  line-height: 1.06;
+  letter-spacing: -0.043em;
+  font-size: clamp(35px, 4.15vw, 59px);
+}
+.showcase .tiles {
+  gap: clamp(14px, 2.5vw, 38px);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.showcase .card .tile-title {
+  font-size: clamp(22px, 2.16vw, 30px);
+}
+.showcase .card .visual {
+  aspect-ratio: 1.4;
+}
+.fieldwork {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7%;
+  align-items: center;
+}
+.fieldwork h2 {
+  margin: 0.4em 0;
+}
+.fieldwork p {
+  font-size: clamp(19px, 1.7vw, 24px);
+  line-height: 1.5;
+}
+.inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65em;
+  color: var(--accent);
+  font-size: clamp(18px, 1.6vw, 22px);
+  font-weight: 645;
+  margin-top: 1.2em;
+  min-height: 44px;
+}
+.inline:hover,
+.chapterLinks a:hover,
+.worklist a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 0.21em;
+}
+.weigh {
+  margin: 0;
+}
+.weigh ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.weigh li {
+  border-top: 1px solid #bdcbe2;
+  display: flex;
+  gap: 1.2em;
+  align-items: center;
+  font-size: clamp(21px, 2.45vw, 36px);
+  font-weight: 625;
+  letter-spacing: -0.035em;
+  padding: 1.12em 0;
+}
+.weigh li:last-child {
+  border-bottom: 1px solid #bdcbe2;
+}
+.weigh li span,
+.chapterLinks span {
+  font-family: ui-monospace, monospace;
+  font-size: 0.7em;
+  letter-spacing: 0;
+  color: var(--accent);
+  font-weight: 500;
+}
+.home footer,
+.profile footer {
+  margin-top: 0;
+}
+.cvHead {
+  display: grid;
+  grid-template-columns: auto 30%;
+  align-items: center;
+  gap: 7%;
+  padding-block: clamp(46px, 6vw, 90px);
+  border-bottom: 1px solid var(--line);
+}
+.cvHead img {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  max-width: 320px;
+  justify-self: end;
+}
+.cvHead h1 {
+  font-size: clamp(68px, 8vw, 115px);
+}
+.byline span {
+  color: #758cb4;
+  margin: 0 0.25em;
+}
+.cvContent {
+  display: grid;
+  grid-template-columns: 26% 1fr;
+  gap: 7%;
+  padding: 0 0 35px;
+}
+.chapterLinks {
+  position: sticky;
+  top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-block: clamp(36px, 5vw, 65px);
+}
+.chapterLinks a {
+  display: flex;
+  align-items: center;
+  gap: 1.05em;
+  font-size: clamp(17px, 1.5vw, 21px);
+  color: var(--sub);
+  min-height: 48px;
+  font-weight: 540;
+}
+.chapterLinks a[aria-current] {
+  color: var(--accent);
+  font-weight: 700;
+}
+.chapters section {
+  padding: clamp(48px, 6vw, 85px) 0;
+}
+.chapters section + section {
+  border-top: 1px solid var(--line);
+}
+.chapters h2 {
+  margin-bottom: 0.64em;
+}
+.chapters h3,
+.worklist strong {
+  font-size: clamp(24px, 2.1vw, 31px);
+  margin: 1.28em 0 0.35em;
+  line-height: 1.22;
+  font-weight: 680;
+}
+.chapters p,
+.chapters ul,
+.chapters dl,
+.worklist {
+  font-size: clamp(18px, 1.63vw, 23px);
+  letter-spacing: -0.008em;
+  color: var(--sub);
+  line-height: 1.53;
+  max-width: 61ch;
+  text-wrap: pretty;
+}
+.chapters p.introtext {
+  font-size: clamp(21px, 2.04vw, 29px);
+  color: var(--ink);
+  line-height: 1.4;
+}
+.chapters ul {
+  padding-left: 1.15em;
+  margin-bottom: 0;
+}
+.chapters li + li {
+  margin-top: 0.6em;
+}
+.chapters li::marker {
+  color: var(--accent);
+}
+.when {
+  display: flex;
+  gap: 0.4em 1em;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 2.2em;
+}
+.when span {
+  color: var(--sub);
+  letter-spacing: 0;
+  font-weight: 480;
+}
+.when + h3 {
+  margin-top: 0.38em;
+}
+.chapters .distinction {
+  border-left: 4px solid var(--accent);
+  padding-left: 1em;
+  color: var(--ink);
+  font-weight: 600;
+  margin-top: 0.9em;
+}
+.chapters dl {
+  margin: 0;
+}
+.chapters dl > div {
+  padding: 1em 0;
+  display: grid;
+  grid-template-columns: 32% auto;
+  gap: 1em;
+}
+.chapters dt {
+  color: var(--ink);
+  font-weight: 630;
+}
+.chapters dd {
+  margin: 0;
+}
+.chapters dl > div + div,
+.worklist a + a {
+  border-top: 1px solid var(--line);
+}
+.chapters .courses > div {
+  grid-template-columns: 1fr auto;
+  gap: 1.2em;
+}
+.courses dd {
+  color: var(--accent);
+  font-weight: 645;
+  white-space: nowrap;
+}
+.worklist {
+  margin-top: 1.1em;
+}
+.worklist a {
+  display: grid;
+  align-items: center;
+  gap: 1.2em;
+  grid-template-columns: 19% auto 1.1em;
+  padding: 1em 0;
+}
+.worklist img {
+  width: 100%;
+  aspect-ratio: 1;
+  height: auto;
+  object-fit: cover;
+  border-radius: 14px;
+}
+.worklist strong {
+  display: block;
+  font-size: 1.27em;
+  margin: 0 0 0.15em;
+  color: var(--ink);
+  letter-spacing: -0.025em;
+}
+.worklist .ico {
+  color: var(--accent);
+}
+@media (max-width: 1000px) {
+  .cover {
+    min-height: 0;
+    gap: 0 3%;
+    padding-block: 65px;
+  }
+  .links .btn {
+    padding-inline: 1em;
+    gap: 0.48em;
+  }
+  .links {
+    gap: 12px;
+  }
+  .fieldwork {
+    gap: 4%;
+  }
+  .showcase .card .tile-title .ico {
+    display: none;
+  }
+  .chapterLinks a {
+    gap: 0.6em;
+  }
+  .cvContent {
+    gap: 4%;
+  }
+  .cvHead {
+    gap: 4%;
+  }
+}
+@media (max-width: 780px) {
+  .bar .nav-cta {
+    margin-left: 0;
+  }
+  .showcase .tiles,
+  .fieldwork,
+  .cvContent {
+    grid-template-columns: 1fr;
+  }
+  .showcase .tiles {
+    gap: 40px;
+  }
+  .showcase .section-head {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 26px;
+  }
+  .showcase .section-head h2 {
+    font-size: clamp(29px, 7.5vw, 43px);
+    max-width: 12ch;
+  }
+  .showcase .card .visual {
+    aspect-ratio: 1.63;
+  }
+  .showcase .card .tile-title {
+    font-size: 26px;
+  }
+  .showcase .card .tile-title .ico {
+    display: block;
+  }
+  .fieldwork {
+    gap: 32px;
+  }
+  .fieldwork .model {
+    max-width: 480px;
+    width: 100%;
+    margin: auto;
+  }
+  .cvContent {
+    gap: 0;
+  }
+  .chapterLinks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: static;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--line);
+    gap: 0 10px;
+  }
+  .chapterLinks a {
+    font-size: clamp(14px, 4vw, 18px);
+    min-height: 45px;
+    gap: 0.55em;
+  }
+  .cvHead {
+    gap: 2%;
+  }
+  .cvHead h1 {
+    font-size: 9vw;
+  }
+  .cvHead .byline {
+    font-size: 19px;
+  }
+  .cvHead .btn {
+    font-size: 16px;
+  }
+  .chapters .skills > div {
+    grid-template-columns: auto;
+    gap: 0.15em;
+  }
+  .worklist a {
+    gap: 12px;
+  }
+  .worklist {
+    font-size: 16px;
+  }
+}
+@media (max-width: 730px) {
+  .cover {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: calc(100svh - 70px);
+    padding: 36px 0 44px;
+    gap: 22px;
+  }
+  .cover .identity,
+  .cover .welcome {
+    align-self: stretch;
+  }
+  .portrait {
+    order: -1;
+    width: min(62vw, 31svh, 320px);
+  }
+  .cover .role {
+    justify-content: center;
+  }
+  .cover .role:before,
+  .cvHead .role:before {
+    display: none;
+  }
+  .cover h1 {
+    font-size: clamp(39px, 11.8vw, 73px);
+    line-height: 1.06;
+    letter-spacing: -0.055em;
+    margin: 0.19em 0 0;
+  }
+  .cover h1 br {
+    display: none;
+  }
+  .cover h1 em {
+    letter-spacing: 0;
+  }
+  .welcome p {
+    font-size: clamp(18px, 4.8vw, 23px);
+    margin: auto;
+  }
+  .links {
+    justify-content: center;
+  }
+  .links .btn {
+    font-size: clamp(15px, 4.4vw, 19px);
+    flex: 1 0 auto;
+    padding: 12px 0.6em;
+    min-height: 54px;
+  }
+  .cvHead {
+    grid-template-columns: 1fr 24%;
+    gap: 12px;
+    position: relative;
+    padding: 36px 0 112px;
+  }
+  .cvHead .links {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    right: 0;
+  }
+  .cvHead .role {
+    font-size: clamp(14px, 3.5vw, 18px);
+  }
+  .cvHead h1 {
+    font-size: clamp(42px, 11.4vw, 66px);
+  }
+  .cvHead .byline {
+    font-size: clamp(14px, 3.8vw, 19px);
+  }
+  .byline span {
+    margin: 0;
+  }
+}
+@media (max-width: 385px) {
+  .chapterLinks a {
+    font-size: 14px;
+    gap: 5px;
+  }
+  .worklist .ico {
+    display: none;
+  }
+  .worklist a {
+    grid-template-columns: 22% auto;
+  }
+  .links {
+    gap: 7px;
+  }
+  .byline {
+    max-width: 15ch;
+  }
+  .links .btn {
+    font-size: 15px;
+  }
+}
+@media (max-height: 680px) and (max-width: 730px) {
+  .cover {
+    gap: 16px;
+    padding: 24px 0 30px;
+  }
+  .portrait {
+    width: min(47vw, 27svh);
+  }
+  .links {
+    margin-top: 18px;
+  }
+}
+@media print {
+  .cvHead .links,
+  aside {
+    display: none;
+  }
+  .cvContent {
+    display: block;
+  }
+  .chapters section {
+    padding: 7mm 0;
+  }
+  .chapters h2,
+  .chapters h3,
+  .when {
+    break-after: avoid;
+  }
+  .worklist a {
+    break-inside: avoid;
+  }
+}
+.paper {
+  margin-top: 20px;
+  border: 1px solid var(--line);
+  padding: 18px 22px;
+  border-radius: 13px;
+}
+.paper summary {
+  color: var(--accent);
+  font-size: 1.07em;
+  font-weight: 640;
+}
+.paper p {
+  margin-top: 15px;
+}
+.paper .inline {
+  margin-top: 8px;
+}
+.bar .logo .dc {
+  height: 1.5em;
+}
+.profile .links .btn.secondary {
+  border: 1.5px solid #b6c6de;
+}

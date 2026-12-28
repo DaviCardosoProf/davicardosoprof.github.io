@@ -1,12 +1,16 @@
-[![Davi Cardoso · Matemática e Robótica](assets/img/perfil.png)](https://davicardosoprof.github.io/)
+[![Davi Cardoso · Professor de Matemática](assets/img/perfil.png)](https://davicardosoprof.github.io/)
 
 [Portfólio](https://davicardosoprof.github.io/) · [Currículo](https://davicardosoprof.github.io/sobre/#curriculo) · [Projetos](https://davicardosoprof.github.io/projetos/) · [Materiais para impressão](https://davicardosoprof.github.io/materiais/)
 
 Crio jogos e simulações para explorar problemas de matemática em sala de aula. O GitHub Pages reúne as apresentações, as orientações de aula e as folhas para impressão. Cada botão de acesso abre o aplicativo completo na Vercel em uma nova aba.
 
+## Identidade e currículo
+
+O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória docente, as pesquisas, a formação e os projetos. A versão [em PDF](curriculo.pdf) cabe em uma folha A4. A identidade inclui o [monograma DC](assets/monograma-dc.svg) e um [avatar ilustrado](assets/img/davi-cardoso.webp).
+
 ## Gire um nó matemático
 
-Na [página inicial](https://davicardosoprof.github.io/), arraste o nó de trevo ou use as setas com o modelo em foco. Selecione o nome para entender como o fio dá voltas em uma superfície em forma de boia. As setas ao lado do nome alternam entre três nós. A tecla `Home` restaura a vista inicial.
+Na [seção Experimente](https://davicardosoprof.github.io/#explorar), arraste o nó de trevo ou use as setas com o modelo em foco. Selecione o nome para entender como o fio dá voltas em uma superfície em forma de boia. As setas ao lado do nome alternam entre três nós. A tecla `Home` restaura a vista inicial.
 
 ## Oito investigações para a turma
 
