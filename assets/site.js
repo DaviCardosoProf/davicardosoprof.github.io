@@ -29,39 +29,6 @@ if (select('nav a[href="#inicio"]')) {
   window.addEventListener("scroll", highlight, { passive: true });
   highlight();
 }
-const search = select("input[type=search]");
-if (search) {
-  const clean = (s) =>
-    s
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .toLowerCase()
-      .trim();
-  let active = "";
-  function filter() {
-    const query = clean(search.value);
-    const cards = all(".card");
-    cards.forEach((a) => {
-      const content = clean(a.textContent + " " + a.dataset.key);
-      a.hidden = !a.dataset.key.includes(active) || !content.includes(query);
-    });
-    select(".empty").hidden = cards.some((a) => !a.hidden);
-  }
-  search.oninput = filter;
-  all("[data-filter]").forEach(
-    (btn) =>
-      (btn.onclick = () => {
-        active = btn.dataset.filter;
-        all("[data-filter]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-        filter();
-      }),
-  );
-  select(".clear").onclick = () => {
-    search.value = "";
-    select("[data-filter]").click();
-    search.focus();
-  };
-}
 all(".print").forEach(
   (btn) =>
     (btn.onclick = () => {
@@ -71,9 +38,10 @@ all(".print").forEach(
     }),
 );
 window.addEventListener("afterprint", () => document.body.classList.remove("chosen"));
-function pulsar(x,y) {
-  const a=Math.abs(x), b=Math.abs(y);
-  return ((a===1||a===6)&&b>=2&&b<=4) || ((b===1||b===6)&&a>=2&&a<=4);
+function pulsar(x, y) {
+  const a = Math.abs(x),
+    b = Math.abs(y);
+  return ((a === 1 || a === 6) && b >= 2 && b <= 4) || ((b === 1 || b === 6) && a >= 2 && a <= 4);
 }
 all(".life-preview").forEach((canvas) => {
   const ctx = canvas.getContext("2d");
@@ -94,3 +62,68 @@ all(".life-preview").forEach((canvas) => {
       );
     }
 });
+
+// O teclado e a roda avançam uma seção. Em telas pequenas, o conteúdo
+// que ultrapassa a área visível continua com a rolagem normal do navegador.
+if (document.documentElement.classList.contains("snap-page")) {
+  const panels = all(".cover, .showcase, .fieldwork, .cv-part, footer");
+  const root = document.documentElement;
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const stopAt = (section) => {
+    const rect = section.getBoundingClientRect();
+    const start = scrollY + rect.top - parseFloat(getComputedStyle(section).scrollMarginTop);
+    const end = scrollY + rect.bottom - innerHeight;
+    return [Math.max(0, Math.round(section.tagName === "FOOTER" ? end : start)), Math.round(end)];
+  };
+  // Aguarda as fontes locais para que a primeira âncora não desloque o cabeçalho.
+  document.fonts.ready.then(() => root.classList.add("snap-ready"));
+  let until = 0,
+    last = 0,
+    sum = 0;
+  function navigate(event) {
+    const wheel = event.type === "wheel";
+    if (
+      event.defaultPrevented ||
+      event.metaKey ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.shiftKey ||
+      event.target.closest?.("input, select, textarea, [contenteditable], dialog, [role=listbox]")
+    )
+      return;
+    if (!wheel && !["PageDown", "PageUp"].includes(event.key)) return;
+    if (wheel && Math.abs(event.deltaX) >= Math.abs(event.deltaY)) return;
+    const now = performance.now();
+    const direction = wheel ? Math.sign(event.deltaY) : event.key === "PageDown" ? 1 : -1;
+    const gap = now - last;
+    if (wheel) last = now;
+    if ((now < until && wheel) || (wheel && gap < 85 && Math.abs(event.deltaY) < 18 && until > 0)) {
+      event.preventDefault();
+      if (now >= until) until = now + 90;
+      return;
+    }
+    until = 0;
+    const bounds = panels.map(stopAt);
+    const y = Math.round(scrollY);
+    const i = bounds.findLastIndex(([top]) => top <= y + 2);
+    if (i < 0) return;
+    const [start, end] = bounds[i];
+    if (direction > 0 ? y < end - 3 : y > start + 3) return;
+    const target = bounds[i + direction];
+    if (!target) return;
+    event.preventDefault();
+    if (wheel) {
+      if (gap > 130 || Math.sign(sum) !== direction) sum = 0;
+      sum += event.deltaY * (event.deltaMode ? 32 : 1);
+      if (Math.abs(sum) < 15) return;
+      sum = 0;
+    }
+    until = now + (reduced.matches ? 150 : 540);
+    window.scrollTo({
+      top: direction > 0 ? target[0] : target[1],
+      behavior: reduced.matches ? "instant" : "smooth",
+    });
+  }
+  window.addEventListener("wheel", navigate, { passive: false });
+  window.addEventListener("keydown", navigate);
+}

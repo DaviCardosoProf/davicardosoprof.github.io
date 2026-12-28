@@ -5,6 +5,20 @@
   const bar = document.querySelector(".cv-index");
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   let active = null;
+  // Calcula a primeira tela e desconta apenas a altura da barra nas demais.
+  const header = document.querySelector("header");
+  const banner = document.querySelector(".cv-banner");
+  const menu = document.querySelector(".cv-menu");
+  function measure() {
+    const intro = header.offsetHeight + banner.offsetHeight + menu.offsetHeight;
+    document.body.style.setProperty("--intro", intro + "px");
+    document.body.style.setProperty("--menu-h", menu.offsetHeight + "px");
+  }
+  measure();
+  if ("ResizeObserver" in window) {
+    const observer = new ResizeObserver(measure);
+    for (const node of [header, banner, menu]) observer.observe(node);
+  } else window.addEventListener("resize", measure);
   function follow() {
     const limit = Math.max(innerHeight * 0.28, bar.offsetHeight + 24);
     const visible = parts.filter((part) => part.getBoundingClientRect().top <= limit).at(-1);
@@ -14,6 +28,7 @@
         : chapters[parts.indexOf(visible)] || chapters[0];
     if (active === current) return;
     active?.removeAttribute("aria-current");
+    parts.forEach((part, index) => part.classList.toggle("current", chapters[index] === current));
     current.setAttribute("aria-current", "location");
     active = current;
     if (bar.scrollWidth > bar.clientWidth) {
@@ -113,7 +128,7 @@
     page += step;
     render();
     list.querySelector("details:not([hidden]) summary").focus({ preventScroll: true });
-    list.scrollIntoView({ block: "start" });
+    if (list.getBoundingClientRect().top < menu.offsetHeight) list.scrollIntoView({ block: "start" });
   }
   prev.addEventListener("click", () => turn(-1));
   next.addEventListener("click", () => turn(1));

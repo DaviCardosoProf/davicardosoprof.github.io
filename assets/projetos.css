@@ -1,0 +1,611 @@
+/* Vitrine compartilhada entre início, currículo e catálogo. */
+@media screen {
+  .tiles .card {
+    --tone: #1948c8;
+    --halo: color-mix(in srgb, var(--tone) 13%, transparent);
+    --card-pad: clamp(17px, 1.45vw, 24px);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    isolation: isolate;
+    min-width: 0;
+    border: 1px solid #dbe3f2;
+    border-radius: 25px;
+    background: var(--paper);
+    box-shadow:
+      0 3px 6px #11295505,
+      0 13px 28px -11px #11295515;
+    padding: 9px 9px var(--card-pad);
+    overflow: hidden;
+    transition:
+      transform 0.3s cubic-bezier(0.18, 0.84, 0.29, 1),
+      box-shadow 0.3s,
+      border-color 0.3s;
+  }
+  .tiles .stop-tile {
+    --tone: #bd3b06;
+  }
+  .tiles .life-tile,
+  .tiles .chess-tile,
+  .tiles .river-tile {
+    --tone: #006a4e;
+  }
+  .tiles .show-tile,
+  .tiles .lights-tile,
+  .tiles .neon-tile {
+    --tone: #173de0;
+  }
+  .tiles .topo-tile,
+  .tiles .orbits-tile {
+    --tone: #145399;
+  }
+  .tiles .cocoa-tile,
+  .tiles .knights-tile {
+    --tone: #8a3e0c;
+  }
+  .tiles .math-tile,
+  .tiles .fractal-tile {
+    --tone: #7832ad;
+  }
+  .tiles .langton-tile {
+    --tone: #bc2540;
+  }
+  .tiles .chaos-tile {
+    --tone: #00695d;
+  }
+  :is(.home, .catalog, .profile) .tiles .card .visual {
+    flex: none;
+    aspect-ratio: 1.71;
+    border-radius: 17px;
+    transform: none;
+    box-shadow: none;
+    border: 0;
+    display: grid;
+    place-items: center;
+    position: relative;
+  }
+  .tiles .card .visual:after {
+    content: "";
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 0 1px #0616390d;
+    background: linear-gradient(114deg, transparent 25%, #fff3 49%, transparent 70%);
+    transform: translateX(-110%);
+    z-index: 1;
+  }
+  .tiles .visual :is(.art, canvas) {
+    transition:
+      scale 0.55s cubic-bezier(0.16, 0.88, 0.24, 1),
+      rotate 0.55s cubic-bezier(0.16, 0.88, 0.24, 1);
+  }
+  .tiles .card canvas {
+    position: absolute;
+    inset: 0;
+    object-fit: cover;
+  }
+  .tiles .card .kind,
+  .tiles .card p,
+  .tiles .card .tile-title {
+    margin-inline: calc(var(--card-pad) - 7px);
+  }
+  .tiles .card .kind {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    letter-spacing: 0.025em;
+    margin-block: var(--card-pad) 8px;
+    color: var(--tone);
+    font-weight: 660;
+    font-size: clamp(14px, 1.15vw, 16px);
+    line-height: 1.3;
+    text-transform: none;
+  }
+  .tiles .kind:before {
+    content: "";
+    display: block;
+    flex: none;
+    background: var(--tone);
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px var(--halo);
+    margin-inline: 3px;
+  }
+  :is(.home, .catalog, .profile) .tiles .card .tile-title {
+    color: var(--ink);
+    margin-block: 0 10px;
+    line-height: 1.1;
+    letter-spacing: -0.033em;
+    font-weight: 735;
+    font-size: clamp(22px, 2vw, 30px);
+    transition: color 0.25s;
+    text-wrap: balance;
+  }
+  :is(.home, .catalog, .profile) .tiles .card .tile-title .ico {
+    display: block;
+    position: absolute;
+    top: 19px;
+    right: 19px;
+    width: 36px;
+    height: 36px;
+    color: #102343;
+    background: #ffffffed;
+    box-shadow: 0 3px 14px #00164121;
+    padding: 8px;
+    border-radius: 50%;
+    transition:
+      background-color 0.26s,
+      color 0.26s,
+      transform 0.3s;
+  }
+  .tiles .card p {
+    font-size: clamp(16px, 1.3vw, 19px);
+    line-height: 1.42;
+    font-weight: 435;
+    color: #44546d;
+  }
+  .tiles .card:focus-visible {
+    outline: 3px solid var(--tone);
+    outline-offset: 3px;
+  }
+  .tiles .card:focus-visible .tile-title .ico {
+    color: white;
+    background: var(--tone);
+  }
+  @media (hover: hover) {
+    .tiles .card:hover {
+      transform: translateY(-6px);
+      border-color: color-mix(in srgb, var(--tone) 60%, white);
+      box-shadow:
+        0 18px 36px -10px var(--halo),
+        0 6px 16px #1225580c;
+    }
+    :is(.home, .catalog, .profile) .tiles .card:hover .tile-title {
+      color: var(--tone);
+    }
+    :is(.home, .catalog, .profile) .tiles .card:is(:hover, :focus-visible) .tile-title .ico {
+      color: white;
+      background: var(--tone);
+      transform: scale(1.08);
+    }
+    .tiles .card:hover .visual :is(.art, canvas) {
+      scale: 1.065;
+    }
+    .tiles :is(.stop-tile, .langton-tile, .orbits-tile):hover .art {
+      rotate: -3deg;
+    }
+    .tiles .card:hover .visual:after {
+      transform: translateX(110%);
+      transition: transform 0.7s ease;
+    }
+  }
+  .tiles .card:active {
+    transform: scale(0.983);
+    transition-duration: 0.12s;
+  }
+  .catalog {
+    background: linear-gradient(180deg, #fff 28%, #f1f5fe 81%, #f6f9ff);
+    --wide: 1280px;
+    --gap: clamp(15px, 1.55vw, 24px);
+  }
+  .catalog footer {
+    background: white;
+  }
+  .catalog main {
+    min-height: calc(100svh - 90px);
+  }
+  .catalog .catalog-head {
+    grid-template-columns: 1fr 34%;
+    gap: 26px;
+    padding-block: clamp(24px, 4.6vh, 62px);
+  }
+  .catalog-head .solids {
+    justify-self: end;
+    width: min(100%, 46vh, 430px);
+  }
+  .catalog .catalog-head h1 {
+    font-size: clamp(52px, min(6vw, 9vh), 86px);
+    letter-spacing: -0.056em;
+  }
+  .catalog .catalog-head p {
+    font-size: clamp(19px, 1.85vw, 25px);
+    margin-top: 10px;
+    max-width: none;
+    text-wrap: balance;
+  }
+  .catalog .filters {
+    gap: 18px;
+    margin: 0 0 clamp(20px, 3.2vh, 34px);
+  }
+  .catalog .pills {
+    background: #eff3fc;
+    padding: 5px;
+    gap: 2px;
+    border-radius: 18px;
+  }
+  .catalog .pills button {
+    border: 0;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px clamp(13px, 1.45vw, 23px);
+    font-size: clamp(16px, 1.31vw, 18px);
+    font-weight: 590;
+    border-radius: 14px;
+    color: #354869;
+    letter-spacing: -0.01em;
+    transition:
+      color 0.22s,
+      background-color 0.22s,
+      box-shadow 0.22s;
+  }
+  .catalog .pills button:hover {
+    transform: none;
+    color: var(--accent);
+    background: #fff;
+    box-shadow: 0 3px 12px #1528720e;
+  }
+  .catalog .pills button[aria-pressed="true"] {
+    background: #173ee0;
+    color: white;
+    box-shadow: 0 4px 12px #173ee034;
+  }
+  .catalog .search {
+    background: white;
+    min-height: 52px;
+    border: 1px solid #c9d5ea;
+    border-radius: 16px;
+    max-width: none;
+    width: clamp(234px, 23vw, 336px);
+    color: #536789;
+    transition:
+      box-shadow 0.24s,
+      border-color 0.24s;
+  }
+  .catalog .search input {
+    font-size: 17px;
+    color: var(--ink);
+    height: 46px;
+  }
+  .catalog .search input::placeholder {
+    color: #566684;
+  }
+  .catalog .search:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px #173ee018;
+    outline: 1px solid var(--accent);
+    outline-offset: 0;
+  }
+  .catalog-list {
+    margin: 0 auto;
+    padding-bottom: clamp(28px, 5vh, 65px);
+  }
+  .catalog .tiles {
+    touch-action: pan-y pinch-zoom;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--gap);
+    scroll-margin-top: 20px;
+  }
+  .catalog .tiles .card .visual {
+    aspect-ratio: 1.46;
+  }
+  .catalog .tiles .card .tile-title {
+    font-size: clamp(22px, 1.92vw, 28px);
+  }
+  .catalog .tiles .card p {
+    font-size: clamp(16px, 1.22vw, 18px);
+  }
+  .catalog .empty {
+    display: grid;
+    place-items: center;
+    align-content: center;
+    gap: 14px;
+    text-align: center;
+    margin: 18px 0 0;
+    background: white;
+    border-radius: 24px;
+    min-height: 260px;
+    border: 1px dashed #bccce9;
+  }
+  .catalog .empty .ico {
+    width: 36px;
+    height: 36px;
+    color: #677b9a;
+  }
+  .catalog .empty p {
+    font-weight: 650;
+    font-size: 23px;
+  }
+  .catalog .empty button {
+    min-height: 44px;
+    color: white;
+    background: var(--accent);
+    border-radius: 13px;
+    padding: 10px 22px;
+    text-decoration: none;
+  }
+  .page-strip,
+  .page-controls,
+  .numbers,
+  .page-controls button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .page-strip {
+    position: relative;
+    min-height: 46px;
+    margin-top: clamp(22px, 3.7vh, 40px);
+    font-size: 17px;
+    font-weight: 530;
+    color: var(--sub);
+    font-variant-numeric: tabular-nums;
+  }
+  .page-strip [role="status"] {
+    position: absolute;
+    left: 0;
+  }
+  .page-controls {
+    gap: 16px;
+  }
+  .numbers {
+    gap: 6px;
+  }
+  .page-controls button {
+    width: 46px;
+    aspect-ratio: 1;
+    border-radius: 15px;
+    font-weight: 640;
+    font-size: 19px;
+    color: var(--ink);
+    border: 1px solid transparent;
+    transition:
+      color 0.2s,
+      box-shadow 0.2s,
+      transform 0.2s,
+      background 0.2s;
+  }
+  .page-controls [data-step] {
+    background: white;
+    border-color: #cedaf0;
+    color: var(--accent);
+    font-size: 22px;
+  }
+  .page-controls button:enabled:hover {
+    color: var(--accent);
+    background: #e6edff;
+    transform: translateY(-2px);
+  }
+  .page-controls button[aria-current="page"],
+  .page-controls button[aria-current="page"]:hover {
+    color: white;
+    background: var(--accent);
+    box-shadow: 0 6px 16px #173ee02b;
+  }
+  .page-controls button:disabled {
+    opacity: 0.45;
+    box-shadow: none;
+    color: #546582;
+  }
+  .page-controls button:active {
+    transform: scale(0.94);
+  }
+  @media (min-width: 1001px) {
+    .catalog .tiles .card p {
+      min-height: 4.26em;
+    }
+    .catalog .tiles .card .kind {
+      margin-block: clamp(14px, 2.1vh, 22px) 8px;
+    }
+  }
+  @media (min-width: 1001px) and (max-height: 820px) {
+    .catalog .catalog-head {
+      padding-block: 20px;
+    }
+    .catalog .catalog-head .solids {
+      width: min(95%, 38vh);
+    }
+    .catalog .tiles .card .visual {
+      aspect-ratio: 1.8;
+    }
+    .catalog .catalog-list {
+      padding-bottom: 22px;
+    }
+    .page-strip {
+      margin-top: 20px;
+    }
+  }
+  @media (max-width: 1000px) {
+    .catalog .tiles {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .catalog .tiles .card .visual {
+      aspect-ratio: 1.94;
+    }
+    .catalog .catalog-head {
+      padding-block: 32px;
+      grid-template-columns: 1fr 31%;
+    }
+    .catalog .filters {
+      flex-direction: row;
+      gap: 14px;
+    }
+    .catalog .pills button {
+      padding-inline: 12px;
+    }
+    .catalog .search {
+      width: 26%;
+      min-width: 198px;
+    }
+  }
+  @media (max-width: 840px) {
+    .catalog .filters {
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+    .catalog .search {
+      width: 100%;
+      grid-row: 1;
+    }
+    .catalog .pills {
+      justify-content: space-between;
+    }
+    .catalog .pills button {
+      flex: auto;
+    }
+    .page-strip {
+      flex-direction: column-reverse;
+      gap: 10px;
+    }
+    .page-strip [role="status"] {
+      position: static;
+    }
+  }
+  @media (max-width: 720px) {
+    .catalog .catalog-head {
+      display: block;
+      padding: 25px 0 20px;
+    }
+    .catalog .catalog-head h1 {
+      font-size: clamp(44px, 11vw, 60px);
+    }
+    .catalog .catalog-head p {
+      font-size: 18px;
+      margin-top: 6px;
+    }
+    .catalog .pills {
+      border-radius: 15px;
+      padding: 4px;
+    }
+    .catalog .pills button {
+      padding: 8px 7px;
+      min-height: 42px;
+      border-radius: 12px;
+      font-size: clamp(14px, 3.4vw, 16px);
+    }
+    .catalog .tiles {
+      gap: 14px;
+    }
+    .catalog .filters {
+      gap: 11px;
+      margin-bottom: 18px;
+    }
+    .catalog .search {
+      min-height: 48px;
+    }
+    .catalog .catalog-list {
+      padding-bottom: 28px;
+    }
+    .page-controls {
+      gap: 10px;
+    }
+    .page-controls button {
+      width: 43px;
+      border-radius: 13px;
+    }
+    .numbers {
+      gap: 4px;
+    }
+  }
+  @media (max-width: 620px) {
+    :is(.home, .profile) .tiles {
+      gap: 15px;
+    }
+    :is(.catalog, .profile, .home) .tiles {
+      grid-template-columns: 1fr;
+    }
+    :is(.catalog, .profile, .home) .tiles .card {
+      display: grid;
+      grid-template-columns: 32% minmax(0, 1fr);
+      grid-template-rows: auto auto auto;
+      align-content: center;
+      column-gap: 15px;
+      padding: 9px 13px 9px 9px;
+      border-radius: 19px;
+    }
+    :is(.catalog, .profile, .home) .tiles .card .visual {
+      grid-column: 1;
+      grid-row: 1/-1;
+      border-radius: 12px;
+      aspect-ratio: auto;
+      height: 100%;
+      min-height: 106px;
+    }
+    :is(.catalog, .profile, .home) .tiles .card .kind,
+    :is(.catalog, .profile, .home) .tiles .card .tile-title,
+    :is(.catalog, .profile, .home) .tiles .card p {
+      margin: 0;
+    }
+    :is(.catalog, .profile, .home) .tiles .card .kind {
+      letter-spacing: 0;
+      font-size: 13px;
+      gap: 5px;
+      padding: 2px 0 4px;
+    }
+    :is(.catalog, .profile, .home) .tiles .kind:before {
+      width: 5px;
+      height: 5px;
+      box-shadow: none;
+      margin: 0;
+    }
+    :is(.catalog, .profile, .home) .tiles .card .tile-title {
+      font-size: clamp(19px, 4.9vw, 23px);
+      padding-bottom: 5px;
+    }
+    :is(.catalog, .profile, .home) .tiles .card .tile-title .ico {
+      display: none;
+    }
+    :is(.catalog, .profile, .home) .tiles .card p {
+      font-size: clamp(14px, 3.65vw, 16px);
+      line-height: 1.32;
+      padding-bottom: 3px;
+    }
+    :is(.catalog, .profile, .home) .tiles .card .visual .art:not(.show, .math) {
+      aspect-ratio: auto;
+    }
+    :is(.catalog, .profile, .home) .tiles :is(.show-tile, .math-tile) .visual .art {
+      inset: auto 0 0;
+      aspect-ratio: 1;
+      width: 100%;
+    }
+    :is(.catalog, .profile, .home) .tiles :is(.chess-art, .topo-art) {
+      mask-image: none;
+    }
+    :is(.catalog, .profile, .home) .tiles .card .visual canvas {
+      object-fit: cover;
+      scale: 0.91;
+    }
+    :is(.catalog, .profile, .home) .tiles .card.life-tile .visual {
+      background: #06100f;
+    }
+  }
+  @media (max-width: 430px) {
+    .catalog .pills {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr)) 1.42fr;
+      gap: 0;
+    }
+    .catalog .pills button {
+      font-size: clamp(12.5px, 3.65vw, 15px);
+      padding-inline: 2px;
+    }
+    :is(.catalog, .profile, .home) .tiles .card {
+      column-gap: 12px;
+    }
+    .page-controls button {
+      width: clamp(38px, 11vw, 43px);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .tiles .card,
+    .tiles .card .visual .art {
+      transform: none !important;
+      scale: 1 !important;
+      rotate: none !important;
+    }
+  }
+}
