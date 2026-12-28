@@ -90,10 +90,11 @@
   --halo: #c835fd;
 }
 .project .stop {
-  --paper: #fff;
-  --ink: #101936;
-  --accent: #203ff0;
-  --on: white;
+  --paper: #061339;
+  --ink: white;
+  --accent: #ffda45;
+  --on: #0b1939;
+  --flare: #164fbc;
 }
 .project .river {
   --paper: #e9ffe8;
@@ -289,7 +290,7 @@
   width: min(93cqw, 90cqh);
 }
 .stop h1 {
-  color: #ee4f15;
+  color: white;
   font-style: italic;
 }
 .stop h1 em {

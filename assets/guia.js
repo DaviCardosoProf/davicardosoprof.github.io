@@ -3,6 +3,7 @@ export function openGuide(guide, folder, onClose, action) {
   const { name, title, slides, accent, bg, glow } = guide;
   const panel = document.createElement("dialog");
   panel.className = "dc-guide";
+  if(name.startsWith("Show do Burrão")||name==="Stop Algébrico") panel.classList.add("dc-pips");
   panel.setAttribute("aria-label", title + " · " + name);
   panel.style.setProperty("--g-accent", accent);
   panel.style.setProperty("--g-bg", bg);
@@ -84,7 +85,7 @@ export function openGuide(guide, folder, onClose, action) {
     track.append(item);
     const dot = document.createElement("button");
     dot.type = "button";
-    dot.textContent = String(i + 1);
+    if (!panel.classList.contains("dc-pips")) dot.textContent = String(i + 1);
     dot.title = slide.heading;
     dot.setAttribute("aria-label", stepTitle(i) + ". " + slide.heading);
     dot.addEventListener("click", () => go(i));
