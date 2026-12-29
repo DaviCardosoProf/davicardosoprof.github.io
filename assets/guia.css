@@ -91,6 +91,7 @@ dialog.dc-guide [hidden] {
   letter-spacing: -0.04em;
   text-shadow: none;
   text-wrap: balance;
+  overflow-wrap: anywhere;
 }
 .dc-guide .dc-guide-mark,
 .dc-guide button {
@@ -157,6 +158,7 @@ dialog.dc-guide [hidden] {
   overflow: hidden auto;
   overscroll-behavior: contain;
   min-height: 0;
+  scroll-padding-block: 10px;
   touch-action: pan-y pinch-zoom;
   scrollbar-width: thin;
   scrollbar-color: var(--g-accent) transparent;
@@ -176,6 +178,7 @@ dialog.dc-guide [hidden] {
   padding: var(--g-space);
   margin: 0;
   text-align: left;
+  overflow-wrap: anywhere;
 }
 .dc-guide button.dc-guide-preview {
   position: relative;
@@ -295,6 +298,8 @@ dialog.dc-guide [hidden] {
 }
 .dc-guide .dc-guide-dots {
   display: flex;
+  min-width: 0;
+  justify-content: center;
 }
 .dc-guide .dc-guide-live {
   position: absolute;
@@ -539,6 +544,9 @@ dialog.dc-guide.dc-zoomed {
 }
 .dc-guide .dc-guide-dots button {
   position: relative;
+  padding: 0;
+  border: 0;
+  background: transparent;
   width: 42px;
   min-height: 44px;
   color: var(--g-copy);
@@ -549,6 +557,7 @@ dialog.dc-guide.dc-zoomed {
   border-radius: 50%;
 }
 .dc-guide .dc-guide-dots button::before {
+  content: "";
   position: absolute;
   z-index: -1;
   inset: auto;
@@ -706,4 +715,26 @@ dialog.dc-guide.dc-zoomed {
  .dc-guide.dc-pips button.dc-guide-next,.dc-guide.dc-pips button.dc-guide-prev{width:42px;min-width:42px;padding:0}
  .dc-guide.dc-pips .dc-guide-next span,.dc-guide.dc-pips .dc-guide-prev span{display:none}
  .dc-guide.dc-pips .dc-guide-dots button{width:clamp(19px,6.5vw,33px)}
+}
+@media (max-height: 400px) {
+  .dc-guide .dc-guide-head .dc-guide-name,
+  .dc-guide .dc-guide-head .dc-guide-mark {
+    display: none;
+  }
+  .dc-guide .dc-guide-head h2 {
+    font-size: 20px;
+  }
+  .dc-guide .dc-guide-head,
+  .dc-guide .dc-guide-bottom {
+    padding-block: 4px;
+  }
+}
+@media (max-width: 360px) {
+  .dc-guide .dc-guide-bottom {
+    padding-inline: 7px;
+    gap: 3px;
+  }
+  .dc-guide .dc-guide-dots button {
+    min-width: 0;
+  }
 }

@@ -9,6 +9,67 @@
   const header = document.querySelector("header");
   const banner = document.querySelector(".cv-banner");
   const menu = document.querySelector(".cv-menu");
+  const picker = menu.querySelector(".chapter-toggle");
+  const controls = menu.querySelector(".chapter-controls");
+  const label = controls.querySelector(".chapter-current");
+  const previous = controls.querySelector(".chapter-prev");
+  const following = controls.querySelector(".chapter-next");
+  const compact = matchMedia("(max-width: 1000px)");
+  const mainProfile = document.querySelector('#nav a[href="/sobre/"]');
+  const mainInterests = document.querySelector('#nav a[href="/sobre/#interesses"]');
+  function markCurrent(current) {
+    const i = chapters.indexOf(current);
+    label.textContent = current.textContent.trim();
+    picker.setAttribute("aria-label", "Seções do currículo, seção atual " + label.textContent);
+    for (const [button, target, fallback, title] of [
+      [previous, chapters[i - 1], "#inicio", "Identificação"],
+      [following, chapters[i + 1], "#contato", "Contato"],
+    ]) {
+      button.href = target?.hash || fallback;
+      button.setAttribute("aria-label", "Ir para " + (target?.textContent.trim() || title));
+    }
+    const interests = current.hash === "#interesses";
+    (interests ? mainProfile : mainInterests).removeAttribute("aria-current");
+    (interests ? mainInterests : mainProfile).setAttribute("aria-current", interests ? "location" : "page");
+  }
+  function openIndex(open) {
+    picker.setAttribute("aria-expanded", String(open));
+    menu.classList.toggle("is-open", open);
+    if (open) {
+      if (innerHeight - controls.getBoundingClientRect().bottom < bar.offsetHeight) {
+        menu.scrollIntoView({ block: "start", behavior: "instant" });
+      }
+      bar.scrollTop = Math.max(0, active.offsetTop - bar.clientHeight / 2);
+    }
+  }
+  picker.addEventListener("click", () => openIndex(!menu.classList.contains("is-open")));
+  picker.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      openIndex(true);
+      active.focus({ preventScroll: true });
+    }
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && menu.classList.contains("is-open")) {
+      openIndex(false);
+      picker.focus({ preventScroll: true });
+    }
+  });
+  document.addEventListener("click", (e) => {
+    if (menu.classList.contains("is-open") && !picker.contains(e.target)) {
+      const selected = e.target.closest("#chapters a");
+      openIndex(false);
+      if (selected) picker.focus({ preventScroll: true });
+    }
+  });
+  document.addEventListener("focusin", (e) => {
+    if (menu.classList.contains("is-open") && !menu.contains(e.target)) openIndex(false);
+  });
+  compact.addEventListener("change", () => openIndex(false));
+  window.addEventListener("hashchange", () => openIndex(false));
+  window.addEventListener("pagehide", () => openIndex(false));
+  menu.classList.add("enhanced");
   function measure() {
     const intro = header.offsetHeight + banner.offsetHeight + menu.offsetHeight;
     document.body.style.setProperty("--intro", intro + "px");
@@ -20,7 +81,7 @@
     for (const node of [header, banner, menu]) observer.observe(node);
   } else window.addEventListener("resize", measure);
   function follow() {
-    const limit = Math.max(innerHeight * 0.28, bar.offsetHeight + 24);
+    const limit = Math.max(innerHeight * 0.28, menu.offsetHeight + 24);
     const visible = parts.filter((part) => part.getBoundingClientRect().top <= limit).at(-1);
     const current =
       scrollY + innerHeight >= document.documentElement.scrollHeight - 2
@@ -31,17 +92,10 @@
     parts.forEach((part, index) => part.classList.toggle("current", chapters[index] === current));
     current.setAttribute("aria-current", "location");
     active = current;
-    if (bar.scrollWidth > bar.clientWidth) {
-      const left = active.offsetLeft + (active.offsetWidth - bar.clientWidth) / 2;
-      bar.scrollTo({ left, behavior: motion.matches ? "auto" : "smooth" });
-    }
+    markCurrent(current);
   }
   window.addEventListener("scroll", follow, { passive: true });
-  window.addEventListener("resize", () => {
-    active?.removeAttribute("aria-current");
-    active = null;
-    follow();
-  });
+  window.addEventListener("resize", follow);
   if (!motion.matches && "IntersectionObserver" in window) {
     const observer = new IntersectionObserver((entries) => {
       for (const { target, isIntersecting } of entries)
@@ -135,4 +189,10 @@
   form.hidden = status.hidden = false;
   render();
   follow();
+  document.fonts.ready.then(() => {
+    measure();
+    const part = parts.find((section) => "#" + section.id === location.hash);
+    if (part) part.scrollIntoView({ block: "start", behavior: "instant" });
+    follow();
+  });
 })();

@@ -10,6 +10,8 @@
   --gutter: clamp(12px, 4.9vw, 104px);
   height: 100vh;
   height: 100dvh;
+  min-height: 320px;
+  grid-template-columns: minmax(0, 1fr);
   display: grid;
   grid-template-rows: clamp(46px, 10dvh, 90px) minmax(0, 1fr);
   background: radial-gradient(ellipse 65% 80% at 76% 52%, var(--flare), transparent), var(--paper);
@@ -167,9 +169,10 @@
   min-height: 0;
   display: grid;
   place-items: center;
+  grid-template-columns: minmax(0, 1fr);
 }
 .scene {
-  width: min(calc(100vw - 2 * var(--gutter)), 1520px);
+  width: min(calc(100% - 2 * var(--gutter)), 1520px);
   height: 100%;
   min-height: 0;
   display: grid;
@@ -226,11 +229,14 @@
   gap: clamp(8px, 1.1vw, 20px);
   margin: 0;
   display: flex;
-  flex-flow: row nowrap;
+  flex-flow: row wrap;
   justify-content: flex-start;
 }
 .scene .actions a {
   border: 2px solid var(--accent);
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
   min-height: clamp(44px, 9.5dvh, 91px);
   padding: 0.55em 0.88em;
   font-size: clamp(15px, min(1.8vw, 3.45dvh), 30px);
@@ -390,6 +396,7 @@
 }
 @media (max-aspect-ratio: 1/1) {
   .project body {
+    min-height: 390px;
     grid-template-rows: clamp(50px, 8dvh, 84px) minmax(0, 1fr);
     background: radial-gradient(ellipse 84% 45% at center, var(--flare), transparent), var(--paper);
   }
@@ -443,6 +450,7 @@
 @media (max-aspect-ratio: 2/3) and (min-height: 680px) {
   .scene .actions {
     flex-direction: column;
+    align-items: center;
     gap: 1.3dvh;
   }
   .scene .actions a {
@@ -477,6 +485,35 @@
   }
   .scene .actions svg {
     display: none;
+  }
+}
+/* Janelas estreitas em paisagem, inclusive com zoom do navegador. */
+@media (max-width: 415px) and (orientation: landscape) {
+  .project body {
+    min-height: 370px;
+  }
+  .scene {
+    grid-template-columns: minmax(0, 56%) minmax(0, 44%);
+  }
+  .scene .actions {
+    flex-direction: column;
+    gap: 6px;
+    max-width: 94%;
+  }
+}
+@media (max-width: 319px) and (orientation: portrait) {
+  .scene .actions svg {
+    display: none;
+  }
+}
+@media (max-width: 270px) {
+  .project body {
+    grid-template-rows: auto minmax(0, 1fr);
+    min-height: 490px;
+  }
+  .project nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-height: 490px) and (orientation: portrait) {

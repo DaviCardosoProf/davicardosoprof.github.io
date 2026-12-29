@@ -15,6 +15,10 @@ document.addEventListener("keydown", (e) => {
 document.addEventListener("click", (e) => {
   if (!toggle.contains(e.target)) menu(false);
 });
+document.addEventListener("focusin", (e) => {
+  if (!e.target.closest(".bar")) menu(false);
+});
+matchMedia("(max-width: 840px)").addEventListener("change", () => menu(false));
 if (select('nav a[href="#inicio"]')) {
   function highlight() {
     const links = all('nav a[href^="#"]');
@@ -66,9 +70,11 @@ all(".life-preview").forEach((canvas) => {
 // O teclado e a roda avançam uma seção. Em telas pequenas, o conteúdo
 // que ultrapassa a área visível continua com a rolagem normal do navegador.
 if (document.documentElement.classList.contains("snap-page")) {
+  const paging = matchMedia(
+    "(min-width: 1001px) and (min-height: 700px) and (orientation: landscape) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)",
+  );
   const panels = all(".cover, .showcase, .fieldwork, .cv-part, footer");
   const root = document.documentElement;
-  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const stopAt = (section) => {
     const rect = section.getBoundingClientRect();
     const start = scrollY + rect.top - parseFloat(getComputedStyle(section).scrollMarginTop);
@@ -76,11 +82,16 @@ if (document.documentElement.classList.contains("snap-page")) {
     return [Math.max(0, Math.round(section.tagName === "FOOTER" ? end : start)), Math.round(end)];
   };
   // Aguarda as fontes locais para que a primeira âncora não desloque o cabeçalho.
-  document.fonts.ready.then(() => root.classList.add("snap-ready"));
+  const updatePaging = () => root.classList.toggle("snap-ready", paging.matches);
+  document.fonts.ready.then(() => {
+    updatePaging();
+    paging.addEventListener("change", updatePaging);
+  });
   let until = 0,
     last = 0,
     sum = 0;
   function navigate(event) {
+    if (!paging.matches) return;
     const wheel = event.type === "wheel";
     if (
       document.querySelector("dialog[open]") ||
@@ -119,10 +130,10 @@ if (document.documentElement.classList.contains("snap-page")) {
       if (Math.abs(sum) < 15) return;
       sum = 0;
     }
-    until = now + (reduced.matches ? 150 : 540);
+    until = now + 540;
     window.scrollTo({
       top: direction > 0 ? target[0] : target[1],
-      behavior: reduced.matches ? "instant" : "smooth",
+      behavior: "smooth",
     });
   }
   window.addEventListener("wheel", navigate, { passive: false });
