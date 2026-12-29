@@ -7,6 +7,7 @@
 body.home,
 body.profile,
 body.catalog,
+body.interests,
 body.materials {
   --ink: var(--dc-deep);
   --accent: var(--dc-blue);
@@ -385,8 +386,7 @@ body.materials {
 .ac-status,
 .pager,
 .pager button,
-.diploma,
-.cv-part h2 {
+.diploma {
   display: flex;
   align-items: center;
 }
@@ -495,22 +495,7 @@ body.materials {
   line-height: 1.08;
   letter-spacing: -0.046em;
   font-weight: 740;
-  gap: 0.4em;
   text-wrap: balance;
-}
-.cv-part h2 span {
-  font:
-    710 0.35em/1 Montserrat,
-    sans-serif;
-  letter-spacing: -0.01em;
-  color: var(--accent);
-  display: grid;
-  place-items: center;
-  width: 2.55em;
-  aspect-ratio: 1;
-  border-radius: 32%;
-  background: var(--soft);
-  flex: none;
 }
 .cv-part h3 {
   font-size: clamp(24px, 2.35vw, 31px);
@@ -1281,12 +1266,6 @@ body.materials {
   .cv-part {
     padding: 42px 0;
   }
-  .cv-part h2 {
-    gap: 12px;
-  }
-  .cv-part h2 span {
-    font-size: 14px;
-  }
   .cv-part h3 {
     font-size: 23px;
   }
@@ -1559,17 +1538,6 @@ body.materials {
   }
   .cv-menu {
     box-shadow: 0 6px 25px #13254208;
-  }
-  .cv-part h2 span {
-    transition:
-      color 0.33s,
-      background-color 0.33s,
-      box-shadow 0.33s;
-  }
-  .cv-part.current h2 span {
-    background: var(--accent);
-    color: white;
-    box-shadow: 0 6px 18px #173ee028;
   }
   .cv-part .wrap > h2 {
     line-height: 1.11;

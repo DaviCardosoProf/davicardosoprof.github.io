@@ -1,5 +1,14 @@
 "use strict";
 (() => {
+  // Mantém os links compartilhados quando Interesses fazia parte do currículo.
+  function redirectInterests() {
+    if (location.hash !== "#interesses") return false;
+    location.replace("/interesses/" + location.search);
+    return true;
+  }
+  if (redirectInterests()) return;
+  window.addEventListener("hashchange", redirectInterests);
+
   const chapters = [...document.querySelectorAll(".cv-index a")];
   const parts = chapters.map((link) => document.querySelector(link.hash));
   const bar = document.querySelector(".cv-index");
@@ -15,8 +24,6 @@
   const previous = controls.querySelector(".chapter-prev");
   const following = controls.querySelector(".chapter-next");
   const compact = matchMedia("(max-width: 1000px)");
-  const mainProfile = document.querySelector('#nav a[href="/sobre/"]');
-  const mainInterests = document.querySelector('#nav a[href="/sobre/#interesses"]');
   function markCurrent(current) {
     const i = chapters.indexOf(current);
     label.textContent = current.textContent.trim();
@@ -28,9 +35,6 @@
       button.href = target?.hash || fallback;
       button.setAttribute("aria-label", "Ir para " + (target?.textContent.trim() || title));
     }
-    const interests = current.hash === "#interesses";
-    (interests ? mainProfile : mainInterests).removeAttribute("aria-current");
-    (interests ? mainInterests : mainProfile).setAttribute("aria-current", interests ? "location" : "page");
   }
   function openIndex(open) {
     picker.setAttribute("aria-expanded", String(open));

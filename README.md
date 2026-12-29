@@ -1,6 +1,6 @@
 [![Davi Cardoso · Professor de Matemática](assets/img/perfil.png)](https://davicardosoprof.github.io/)
 
-[Portfólio](https://davicardosoprof.github.io/) · [Currículo](https://davicardosoprof.github.io/sobre/#curriculo) · [Projetos](https://davicardosoprof.github.io/projetos/) · [Interesses](https://davicardosoprof.github.io/sobre/#interesses)
+[Portfólio](https://davicardosoprof.github.io/) · [Currículo](https://davicardosoprof.github.io/sobre/#curriculo) · [Projetos](https://davicardosoprof.github.io/projetos/) · [Interesses](https://davicardosoprof.github.io/interesses/)
 
 Crio jogos e simulações para explorar problemas de matemática em sala de aula. O GitHub Pages reúne as apresentações e os guias visuais. Cada botão de acesso abre o aplicativo completo na Vercel em uma nova aba.
 

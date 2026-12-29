@@ -2,6 +2,44 @@
 .chapter-controls {
   display: none;
 }
+.interests {
+  --wide: 1160px;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+.interests main {
+  flex: 1;
+  padding-block: clamp(28px, 5vh, 68px) clamp(42px, 7vh, 90px);
+}
+.interests-intro {
+  margin-bottom: clamp(24px, 4vh, 46px);
+}
+.interests h1 {
+  font-size: clamp(32px, min(10vw, 9vh), 86px);
+  font-weight: 815;
+  letter-spacing: -0.056em;
+}
+.interests-intro p {
+  margin-top: 10px;
+  font-size: clamp(18px, 1.7vw, 25px);
+  color: var(--sub);
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+@media screen {
+  .interests {
+    background: linear-gradient(180deg, #fff 12%, var(--dc-fog) 80%);
+  }
+  .interests footer {
+    background: white;
+  }
+}
+@media screen and (max-width: 620px) {
+  .interests h1 {
+    font-size: clamp(32px, 11.6vw, 58px);
+  }
+}
 .hobbies {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -40,8 +78,10 @@
   border-radius: 16px;
   color: var(--hue);
 }
-.hobbies .hobby h3 {
+.hobbies .hobby h2 {
   margin: 18px 0 9px;
+  line-height: 1.16;
+  font-weight: 700;
   font-size: clamp(23px, 2vw, 29px);
 }
 .hobbies .hobby p {
@@ -62,7 +102,7 @@
   .hobbies .hobby p {
     font-size: 10pt;
   }
-  .hobbies .hobby h3 {
+  .hobbies .hobby h2 {
     font-size: 13pt;
   }
 }
@@ -94,7 +134,7 @@
     > * {
     min-width: 0;
   }
-  :is(.home, .profile, .catalog, .materials)
+  :is(.home, .profile, .catalog, .interests, .materials)
     :is(p, h1, h2, h3, h4, li, a, summary, strong, small, .tile-title, .tag, .ac-title, button) {
     overflow-wrap: anywhere;
   }
@@ -194,6 +234,7 @@
 @media screen and (min-width: 1600px) {
   .home,
   .profile,
+  .interests,
   .materials {
     --wide: clamp(1160px, 67.5vw, 1480px);
   }
@@ -229,7 +270,7 @@
     width: 70px;
     padding: 6px;
   }
-  .hobbies .hobby h3 {
+  .hobbies .hobby h2 {
     margin: 12px 0 7px;
     font-size: 24px;
   }
@@ -584,7 +625,7 @@
     border-radius: 12px;
     padding: 6px;
   }
-  .hobbies .hobby h3 {
+  .hobbies .hobby h2 {
     margin: 0;
     font-size: 23px;
   }
@@ -699,13 +740,13 @@
   }
   .hobbies .hobby {
     padding: 16px;
-    grid-template-columns: 47px 1fr;
+    grid-template-columns: 47px minmax(0, 1fr);
     gap: 10px;
   }
   .hobbies .hobby > svg {
     width: 47px;
   }
-  .hobbies .hobby h3 {
+  .hobbies .hobby h2 {
     font-size: 21px;
   }
   .hobbies .hobby p {
@@ -713,6 +754,18 @@
   }
 }
 @media screen and (max-width: 319px) {
+  .hobbies .hobby {
+    grid-template-columns: 36px minmax(0, 1fr);
+    padding: 12px;
+    gap: 8px;
+  }
+  .hobbies .hobby > svg {
+    width: 36px;
+    padding: 3px;
+  }
+  .hobbies .hobby h2 {
+    font-size: 19px;
+  }
   .catalog .page-controls button {
     width: min(13.5vw, 35px);
   }
@@ -724,9 +777,6 @@
   }
   .cv-menu .chapter-toggle .ico:first-child {
     display: none;
-  }
-  .profile .cv-part h2 span {
-    font-size: 11px;
   }
 }
 @media screen and (max-height: 520px) and (orientation: landscape) {
