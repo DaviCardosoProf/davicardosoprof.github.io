@@ -41,7 +41,9 @@ Cada guia apresenta uma ação por vez, com capturas reais. Use as setas, desliz
 
 ## Jogo da Velha Topológico
 
-[![Vitória no cilindro](assets/img/v-win.png)](https://jogo-da-velha-topologico.vercel.app/#1/L/O-XXO--X-)
+| Vitória no cilindro | Comparação das quatro superfícies |
+| --- | --- |
+| [![Diagonal com emenda](assets/img/v-win.png)](https://jogo-da-velha-topologico.vercel.app/#1/X/31458) | [![Mesma posição no plano, no cilindro, na fita e no toro](assets/img/v-compare.png)](assets/img/v-compare-m.png) |
 
 [Comparar superfícies](https://davicardosoprof.github.io/jogo-da-velha-topologico/) · [Guia visual](https://davicardosoprof.github.io/jogo-da-velha-topologico/#como-usar)
 

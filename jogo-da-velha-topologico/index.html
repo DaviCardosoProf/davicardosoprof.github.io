@@ -6,13 +6,13 @@
     <title>Jogo da Velha Topológico | Davi Cardoso</title>
     <meta
       name="description"
-      content="E se a linha continuasse do outro lado do tabuleiro? Jogue em quatro superfícies e gire cada uma em 3D."
+      content="Jogue em dupla ou contra o computador e compare as linhas vencedoras no plano, no cilindro, na fita de Möbius e no toro."
     />
     <link rel="canonical" href="https://davicardosoprof.github.io/jogo-da-velha-topologico/" />
     <meta property="og:title" content="Jogo da Velha Topológico | Davi Cardoso" />
     <meta
       property="og:description"
-      content="E se a linha continuasse do outro lado do tabuleiro? Jogue em quatro superfícies e gire cada uma em 3D."
+      content="Jogue em dupla ou contra o computador e compare as linhas vencedoras no plano, no cilindro, na fita de Möbius e no toro."
     />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
@@ -33,9 +33,9 @@
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="stylesheet" href="/assets/apresentacao.css?v=4" />
-    <link rel="stylesheet" href="/assets/guia.css?v=4" />
+    <link rel="stylesheet" href="/assets/guia.css?v=10" />
 
-    <script type="module" src="/assets/apresentacao.js?v=5"></script>
+    <script type="module" src="/assets/apresentacao.js?v=10"></script>
   </head>
   <body class="topo">
     <header>
@@ -70,7 +70,7 @@
           >Como usar</a
         ><a
           class="source"
-          href="https://github.com/DaviCardosoProf/jogo-da-velha-topologico"
+          href="https://github.com/DaviCardosoProf"
           target="_blank"
           rel="noopener noreferrer"
           >GitHub<svg
@@ -115,7 +115,7 @@
         <div class="illustration" aria-hidden="true">
           <img fetchpriority="high" src="/assets/img/fita.webp" alt="" />
         </div>
-        <p>E se a linha continuasse do outro lado do tabuleiro? Jogue em quatro superfícies.</p>
+        <p>Jogue em dupla ou contra o computador e compare as linhas nas quatro superfícies.</p>
         <div class="actions">
           <a
             class="primary"
@@ -163,31 +163,52 @@
         "slides": [
           {
             "heading": "Escolha a superfície",
-            "text": "Jogue em dupla no mesmo aparelho. No plano, a linha termina na borda. Em outras superfícies ela pode continuar do outro lado.",
-            "note": "Experimente o cilindro antes de passar ao toro.",
-            "alt": "Plano, cilindro, fita de Möbius e toro.",
+            "text": "Em Nova partida, selecione o plano, o cilindro, a fita de Möbius ou o toro. Jogue em dupla no mesmo aparelho ou escolha um dos três níveis do computador.",
+            "note": "Contra o computador, você joga com X. Em Primeiro lance, escolha quem começa.",
+            "alt": "Configuração de partida com as quatro superfícies e seleção do cilindro.",
             "image": "v-setup.webp"
           },
           {
-            "heading": "Faça três em linha",
-            "text": "X começa. Toque em uma casa vazia e passe a vez. Vence quem alinha três marcas próprias em casas distintas.",
-            "note": "Valem linhas horizontais, verticais e diagonais. Use também as setas e Enter.",
-            "alt": "Tabuleiro com círculos laranja e cruzes azuis.",
+            "heading": "Alinhe três símbolos",
+            "text": "Marque uma casa vazia por vez. Vence quem ocupa três casas distintas em uma linha horizontal, vertical ou diagonal. Se a grade ficar cheia sem vencedor, há empate.",
+            "note": "Use as teclas de 1 a 9 para jogar. A opção Dica destaca uma casa e explica a escolha.",
+            "alt": "Partida no cilindro com X nas casas 3 e 4 e O nas casas 1 e 5.",
             "image": "v-board.webp"
           },
           {
-            "heading": "Atravesse a borda",
-            "text": "No toro, as laterais se encontram e o alto se liga à parte de baixo. Siga uma linha até ela reaparecer na borda oposta.",
-            "note": "Na fita de Möbius, una letras iguais e inverta a inclinação ao cruzar a emenda.",
-            "alt": "Representação do tabuleiro na superfície de um toro.",
-            "image": "v-toro.webp"
+            "heading": "Siga a linha pela borda",
+            "text": "No cilindro, as laterais se unem. A diagonal que sai da casa 3 pela direita continua na casa 4, à esquerda, e termina na casa 8.",
+            "note": "As setas indicam a orientação das bordas. Em Explorar linhas, percorra as combinações possíveis.",
+            "alt": "Vitória de X com a diagonal 3 → 4 → 8 destacada nos dois lados do tabuleiro.",
+            "image": "v-win.webp"
           },
           {
-            "heading": "Gire para conferir",
-            "text": "Abra Ver em 3D e arraste a superfície. Procure uma sequência que parecia separada no tabuleiro plano.",
-            "note": "No cilindro, apenas as laterais se unem.",
-            "alt": "Cilindro com as marcas distribuídas ao redor da superfície.",
+            "heading": "Gire a superfície",
+            "text": "Selecione Ver em 3D e arraste o modelo para acompanhar o trajeto da linha. Durante a partida, toque em uma casa visível para marcar o seu símbolo.",
+            "note": "Mova o controle Abrir a malha para desfazer a união das bordas. Enquadrar restaura a vista inicial.",
+            "alt": "Modelo do cilindro com o alinhamento de X e os controles de rotação, inclinação e abertura.",
             "image": "v-surface.webp"
+          },
+          {
+            "heading": "Reveja os lances",
+            "text": "Em Análise, use as setas para avançar e recuar ou selecione Reproduzir. Jogar deste ponto substitui os lances seguintes por uma nova continuação.",
+            "note": "Para testar uma posição sem alterar a partida, use Editar posição.",
+            "alt": "Histórico da partida no lance anterior à vitória, com os controles de reprodução.",
+            "image": "v-review.webp"
+          },
+          {
+            "heading": "Compare os resultados",
+            "text": "Comparar mantém os símbolos nas mesmas casas. A diagonal 3 → 4 → 8 vence no cilindro e no toro. Na fita de Möbius, a meia-volta muda a casa de chegada.",
+            "note": "Selecione Meia-volta na fita para ver o alinhamento 2 → 3 → 7.",
+            "alt": "A mesma posição em quatro tabuleiros. A diagonal aparece apenas no cilindro e no toro.",
+            "image": "v-compare.webp"
+          },
+          {
+            "heading": "Crie outra posição",
+            "text": "Abra um tabuleiro da comparação ou selecione Editor livre no início. Escolha X, O ou Apagar e toque nas casas. Troque de superfície sem mover os símbolos.",
+            "note": "No toro, use Alternar percurso para ver a mesma linha atravessar outra borda. Copiar link compartilha a posição.",
+            "alt": "Editor no toro em 3D com seleção de superfície e ferramentas para marcar as casas.",
+            "image": "v-toro.webp"
           }
         ]
       }

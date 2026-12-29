@@ -1,4 +1,4 @@
-import { openGuide } from "./guia.js?v=9";
+import { openGuide } from "./guia.js?v=10";
 
 const info = JSON.parse(document.querySelector("#roteiro").textContent);
 const launch = document.querySelector("main .actions a.primary");
