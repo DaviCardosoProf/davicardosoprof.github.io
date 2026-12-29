@@ -2,7 +2,7 @@
 
 [Portfólio](https://davicardosoprof.github.io/) · [Currículo](https://davicardosoprof.github.io/sobre/#curriculo) · [Projetos](https://davicardosoprof.github.io/projetos/) · [Interesses](https://davicardosoprof.github.io/interesses/)
 
-Desenvolvo [jogos](https://davicardosoprof.github.io/projetos/?tema=jogos), [simulações](https://davicardosoprof.github.io/projetos/?tema=simulacoes) e [aplicações](https://davicardosoprof.github.io/projetos/?tema=aplicacoes) para o ensino de matemática e a gestão escolar. O catálogo reúne os guias das atividades e as apresentações dos sistemas.
+Desenvolvo [jogos](https://davicardosoprof.github.io/projetos/?tema=jogos), [simulações](https://davicardosoprof.github.io/projetos/?tema=simulacoes) e [aplicações](https://davicardosoprof.github.io/projetos/?tema=aplicacoes) para o ensino de matemática, o estudo de japonês e a gestão escolar. O catálogo reúne os guias das atividades e as apresentações dos sistemas.
 
 ## Identidade e currículo
 
@@ -47,6 +47,10 @@ Cada guia apresenta uma ação por vez, com capturas reais. Use as setas, desliz
 
 [Comparar superfícies](https://davicardosoprof.github.io/jogo-da-velha-topologico/) · [Guia visual](https://davicardosoprof.github.io/jogo-da-velha-topologico/#como-usar)
 
+## Nagi Desktop
+
+O [Nagi Desktop](https://davicardosoprof.github.io/Nagi-Desktop/) reúne leitura, reprodução de mídias, consulta a dicionários e revisão espaçada para o estudo de japonês. A página inclui capturas do aplicativo, instruções de uso e acesso ao instalador para Windows. O [repositório do Nagi](https://github.com/DaviCardosoProf/Nagi-Desktop) publica a apresentação pela branch `gh-pages`.
+
 ## Executar localmente
 
 O site usa HTML, CSS e JavaScript. Com Python 3 instalado, execute na raiz do repositório
@@ -59,6 +63,6 @@ Abra [localhost na porta 8000](http://127.0.0.1:8000/). Os caminhos partem da ra
 
 ## Manutenção
 
-Cada apresentação cabe em uma tela. A capa e os links do cabeçalho usam os estilos de apresentação em assets/apresentacao.css. O botão Como usar abre o guia visual em assets/guia.js. O botão principal abre o aplicativo correspondente na Vercel.
+As apresentações dos jogos e das simulações cabem em uma tela. A capa e os links do cabeçalho usam os estilos de apresentação em assets/apresentacao.css. O botão Como usar abre o guia visual em assets/guia.js. O botão principal abre o aplicativo correspondente na Vercel.
 
 As fontes Outfit e Montserrat são distribuídas com suas licenças na pasta `assets/fonts`.

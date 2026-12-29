@@ -22,6 +22,44 @@
       box-shadow 0.3s,
       border-color 0.3s;
   }
+  .tiles .nagi-tile {
+    --tone: #5634c7;
+  }
+  :is(.catalog, .profile) .tiles .card.nagi-tile .visual {
+    background:
+      radial-gradient(ellipse at 85% 10%, #ffffff80, transparent 49%),
+      repeating-radial-gradient(circle at 50% 115%, #fff6 0 1px, transparent 2px 14px),
+      linear-gradient(135deg, #d8ccff, #aecfff 96%);
+  }
+  :is(.catalog, .profile) .tiles .card.nagi-tile .visual img {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: auto;
+    height: 63%;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 13px #42239848);
+  }
+  @media (min-width: 781px) {
+    .profile #projetos .tiles {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      max-width: 920px;
+      margin-inline: auto;
+    }
+  }
+  @media (min-width: 1200px) {
+    .profile #projetos .tiles {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      max-width: none;
+      gap: 18px;
+    }
+    .profile #projetos .tiles .card .tile-title {
+      font-size: clamp(20px, 1.65vw, 24px);
+    }
+    .profile #projetos .tiles .card p {
+      font-size: 17px;
+    }
+  }
   .tiles .stop-tile {
     --tone: #bd3b06;
   }
