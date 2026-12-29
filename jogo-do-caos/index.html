@@ -6,13 +6,13 @@
     <title>Jogo do Caos | Davi Cardoso</title>
     <meta
       name="description"
-      content="O sorteio sucessivo de vértices gera padrões fractais a partir de uma regra de deslocamento."
+      content="Construa fractais ponto a ponto, mova os vértices e compare regras de sorteio no Jogo do Caos."
     />
     <link rel="canonical" href="https://davicardosoprof.github.io/jogo-do-caos/" />
     <meta property="og:title" content="Jogo do Caos | Davi Cardoso" />
     <meta
       property="og:description"
-      content="O sorteio sucessivo de vértices gera padrões fractais a partir de uma regra de deslocamento."
+      content="Construa fractais ponto a ponto, mova os vértices e compare regras de sorteio no Jogo do Caos."
     />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
@@ -33,9 +33,9 @@
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="stylesheet" href="/assets/apresentacao.css?v=4" />
-    <link rel="stylesheet" href="/assets/guia.css?v=4" />
+    <link rel="stylesheet" href="/assets/guia.css?v=9" />
 
-    <script type="module" src="/assets/apresentacao.js?v=5"></script>
+    <script type="module" src="/assets/apresentacao.js?v=9"></script>
   </head>
   <body class="chaos">
     <header>
@@ -70,7 +70,7 @@
           >Como usar</a
         ><a
           class="source"
-          href="https://github.com/DaviCardosoProf/jogo-do-caos"
+          href="https://github.com/DaviCardosoProf"
           target="_blank"
           rel="noopener noreferrer"
           >GitHub<svg
@@ -115,7 +115,7 @@
         <div class="illustration" aria-hidden="true">
           <img fetchpriority="high" src="/assets/img/sierpinski.webp" alt="" />
         </div>
-        <p>Simule a formação de fractais por sorteios sucessivos de vértices.</p>
+        <p>Mova os vértices e compare como cada regra de sorteio transforma o fractal.</p>
         <div class="actions">
           <a
             class="primary"
@@ -134,7 +134,7 @@
               stroke-linejoin="round"
             >
               <path d="M6 4v16l14-8Z" /></svg
-            >Jogar agora</a
+            >Explorar</a
           ><a class="secondary" id="como-usar" href="#como-usar" aria-haspopup="dialog"
             ><svg
               viewBox="0 0 24 24"
@@ -162,32 +162,53 @@
         "glow": "#13556a",
         "slides": [
           {
-            "heading": "Ponto médio",
-            "text": "Comece em P e siga até a metade do caminho para o vértice sorteado. Use o ponto onde parou como nova partida.",
-            "note": "Em Próxima jogada, observe qual vértice foi sorteado.",
-            "alt": "Segmento entre o ponto de partida e o vértice escolhido.",
-            "image": "ca-step.webp"
-          },
-          {
-            "heading": "Acelere os sorteios",
-            "text": "Toque em Simular. A cada sorteio, a mesma regra cria outro ponto. As regiões vazias também fazem parte do padrão.",
-            "note": "Mesmo com sorteios diferentes, o desenho geral se repete.",
-            "alt": "Nuvem de pontos com vazios triangulares.",
-            "image": "ca-play.webp"
-          },
-          {
-            "heading": "Compare as regras",
-            "text": "Na galeria, compare Moldura e Ramos. Ambos usam um quadrado e o mesmo avanço. Observe o efeito de proibir repetições.",
-            "note": "As restrições definem quais vértices podem participar do próximo sorteio.",
-            "alt": "Galeria de padrões geométricos.",
+            "heading": "Escolha um padrão",
+            "text": "Use as setas da tela inicial para mudar a prévia. Em Padrões, selecione uma das doze construções para abrir a simulação em pausa.",
+            "note": "Para acompanhar a construção desde o primeiro sorteio, escolha Passo a passo na tela inicial.",
+            "alt": "Seletor com as doze prévias de fractais.",
             "image": "ca-list.webp"
           },
           {
-            "heading": "Crie um padrão",
-            "text": "Escolha os vértices, ajuste a fração de avanço e simule outra vez. Depois experimente uma restrição de sorteio.",
-            "note": "Nas configurações, copie o link para compartilhar as regras e as cores.",
-            "alt": "Editor com prévia de uma estrela.",
+            "heading": "Do ponto P ao ponto P′",
+            "text": "O sorteio determina o vértice de destino. Com avanço de 50%, P′ fica na metade do segmento entre P e esse vértice.",
+            "note": "Marcar ponto registra P′ e usa essa posição como partida para o próximo sorteio.",
+            "alt": "Sorteio do vértice B com o ponto médio em destaque.",
+            "image": "ca-step.webp"
+          },
+          {
+            "heading": "Observe a formação",
+            "text": "Em Explorar, ajuste a quantidade de vértices, o avanço e a regra de sorteio. Use Iniciar para ver os pontos se acumularem.",
+            "note": "Arraste a barra inferior para voltar a uma etapa. A velocidade altera apenas o ritmo da simulação.",
+            "alt": "Fractal com os ajustes de avanço, sorteio e número de pontos.",
+            "image": "ca-play.webp"
+          },
+          {
+            "heading": "Mova os vértices",
+            "text": "Abra Vértices e arraste uma letra no desenho. Use P₀ para mover o ponto inicial. As barras de coordenadas permitem ajustes finos.",
+            "note": "O peso controla a chance de sorteio entre os vértices permitidos. A ordem das letras define a vizinhança.",
+            "alt": "Edição de um vértice com cor, posição e peso ajustáveis.",
             "image": "ca-edit.webp"
+          },
+          {
+            "heading": "Compare três construções",
+            "text": "Em Comparar, varie a regra ou o avanço. As três amostras usam a mesma sequência de números aleatórios. Regras diferentes podem levar a destinos diferentes.",
+            "note": "Selecione uma figura para abrir seus parâmetros em Explorar.",
+            "alt": "Três fractais com a mesma geometria e regras de sorteio diferentes.",
+            "image": "ca-compare.webp"
+          },
+          {
+            "heading": "Analise os sorteios",
+            "text": "Dados mostra quantas vezes cada vértice foi sorteado e sua frequência relativa. A semente identifica a sequência de números usada na simulação.",
+            "note": "Nova amostra troca a semente e preserva os demais parâmetros.",
+            "alt": "Frequências de sorteio em barras coloridas e campo de semente.",
+            "image": "ca-data.webp"
+          },
+          {
+            "heading": "Guarde a construção",
+            "text": "Salvar registra o padrão em Minha galeria neste navegador. Copiar link permite reabrir a mesma construção em outro dispositivo.",
+            "note": "Use Exportar para baixar uma imagem em PNG ou uma tabela com os pontos em CSV.",
+            "alt": "Janela de exportação da imagem e das coordenadas.",
+            "image": "ca-save.webp"
           }
         ]
       }

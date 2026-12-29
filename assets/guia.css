@@ -740,4 +740,4 @@ dialog.dc-guide.dc-zoomed {
 }
 
 /* Mantém a ampliação longe dos controles no canto superior direito. */
-:is(.life, .fractal, .langton, .orbits, .arctic) .dc-guide .dc-guide-preview span { top: auto; bottom: 9px; }
+:is(.life, .fractal, .langton, .orbits, .arctic, .chaos) .dc-guide .dc-guide-preview span { top: auto; bottom: 9px; }
