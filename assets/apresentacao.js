@@ -1,8 +1,9 @@
-import { openGuide } from "./guia.js?v=4";
+import { openGuide } from "./guia.js?v=5";
 
 const info = JSON.parse(document.querySelector("#roteiro").textContent);
 const launch = document.querySelector("main .actions a.primary");
-const trigger = document.querySelector("#como-jogar");
+const trigger = document.querySelector("#como-usar, #como-jogar");
+const isGuide = () => ["#como-usar", "#como-jogar"].includes(location.hash);
 function show(event) {
   if (event?.metaKey || event?.ctrlKey || event?.shiftKey || event?.altKey) return;
   event?.preventDefault();
@@ -12,7 +13,7 @@ function show(event) {
     info,
     "/assets/guias/",
     () => {
-      if (location.hash === "#como-jogar")
+      if (isGuide())
         history.replaceState(null, "", location.pathname + location.search);
       if (!event || navigation || document.activeElement === document.body)
         trigger.focus({ preventScroll: true });
@@ -24,11 +25,11 @@ function show(event) {
   );
 }
 document
-  .querySelectorAll('[href="#como-jogar"]')
+  .querySelectorAll('[href="#como-usar"], [href="#como-jogar"]')
   .forEach((link) => link.addEventListener("click", show));
-if (location.hash === "#como-jogar") show();
+if (isGuide()) show();
 window.addEventListener("hashchange", () => {
-  if (location.hash === "#como-jogar") show();
+  if (isGuide()) show();
 });
 
 // O pulsar do Jogo da Vida completa um ciclo a cada três gerações.

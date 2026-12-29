@@ -739,5 +739,5 @@ dialog.dc-guide.dc-zoomed {
   }
 }
 
-/* A ficha da célula aparece no canto superior direito da simulação. */
-.life .dc-guide .dc-guide-preview span { top: auto; bottom: 9px; }
+/* Mantém a ampliação longe dos controles no canto superior direito. */
+:is(.life, .fractal) .dc-guide .dc-guide-preview span { top: auto; bottom: 9px; }

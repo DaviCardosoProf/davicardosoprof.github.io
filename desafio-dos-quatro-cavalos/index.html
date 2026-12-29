@@ -35,7 +35,7 @@
     <link rel="stylesheet" href="/assets/apresentacao.css?v=4" />
     <link rel="stylesheet" href="/assets/guia.css?v=4" />
 
-    <script type="module" src="/assets/apresentacao.js?v=2"></script>
+    <script type="module" src="/assets/apresentacao.js?v=5"></script>
   </head>
   <body class="knights">
     <header>
@@ -54,7 +54,7 @@
           >
             <path d="M20 12H4m7-7-7 7 7 7" /></svg
           >Projetos</a
-        ><a href="#como-jogar" aria-haspopup="dialog"
+        ><a href="#como-usar" aria-haspopup="dialog"
           ><svg
             viewBox="0 0 24 24"
             width="24"
@@ -67,7 +67,7 @@
             stroke-linejoin="round"
           >
             <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
-          >Como jogar</a
+          >Como usar</a
         ><a
           class="source"
           href="https://github.com/DaviCardosoProf/desafio-dos-quatro-cavalos"
@@ -135,7 +135,7 @@
             >
               <path d="M6 4v16l14-8Z" /></svg
             >Jogar agora</a
-          ><a class="secondary" id="como-jogar" href="#como-jogar" aria-haspopup="dialog"
+          ><a class="secondary" id="como-usar" href="#como-usar" aria-haspopup="dialog"
             ><svg
               viewBox="0 0 24 24"
               width="24"
@@ -148,7 +148,7 @@
               stroke-linejoin="round"
             >
               <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
-            >Como jogar</a
+            >Como usar</a
           >
         </div>
       </div>
@@ -156,14 +156,21 @@
     <script type="application/json" id="roteiro">
       {
         "name": "Desafio dos Quatro Cavalos",
-        "title": "Como jogar",
+        "title": "Como usar",
         "accent": "#ffd17f",
         "bg": "#30180d",
         "glow": "#68402a",
         "slides": [
           {
+            "heading": "Comece com dois saltos",
+            "text": "Abra Treinos e escolha uma das cinco posições. Em cada uma, leve as peças até a posição indicada na miniatura.",
+            "note": "O número de saltos indica a distância mínima até a solução. Compare com o seu percurso.",
+            "alt": "Cinco treinos com distâncias mínimas de dois a dezesseis saltos.",
+            "image": "ho-train.webp"
+          },
+          {
             "heading": "Troque os lados",
-            "text": "Leve os cavalos claros para o lado dos escuros e vice-versa. Escolha uma peça e procure um destino vazio em L.",
+            "text": "Em Jogar agora, escolha um cavalo. As linhas pontilhadas formam um L até os destinos livres. Troque os dois pares de lado sem capturas.",
             "note": "Salte duas casas em uma direção e uma na perpendicular. Não há capturas.",
             "alt": "Dois cavalos de cada cor nos cantos do tabuleiro.",
             "image": "ho-board.webp"
@@ -171,13 +178,13 @@
           {
             "heading": "Veja os caminhos",
             "text": "Abra o grafo. Cada ponto é uma casa e cada linha representa um salto possível. Siga uma cor ao redor do ciclo.",
-            "note": "Você pode mover a mesma peça mais de uma vez.",
+            "note": "Toque em Ver distância para descobrir o menor número de saltos que faltam.",
             "alt": "Casas ligadas pelos saltos válidos dos cavalos.",
             "image": "ho-graph.webp"
           },
           {
             "heading": "Reveja os saltos",
-            "text": "Na revisão, avance e volte pelas jogadas. Procure o momento em que uma peça precisou liberar o caminho para outra.",
+            "text": "Reproduza a solução ou percorra os lances com as setas. Em qual jogada um cavalo precisou liberar a passagem de outro?",
             "note": "Use a lâmpada quando precisar de uma pista.",
             "alt": "Tabuleiro e controles de revisão da sequência.",
             "image": "ho-review.webp"

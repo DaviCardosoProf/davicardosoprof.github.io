@@ -6,13 +6,13 @@
     <title>Explorador de Fractais | Davi Cardoso</title>
     <meta
       name="description"
-      content="Uma figura, uma regra, infinitos detalhes. Descubra o que muda cada vez que você repete o mesmo passo."
+      content="Explore oito fractais, selecione pontos no conjunto de Mandelbrot, compare etapas e crie seus próprios mosaicos."
     />
     <link rel="canonical" href="https://davicardosoprof.github.io/explorador-de-fractais/" />
     <meta property="og:title" content="Explorador de Fractais | Davi Cardoso" />
     <meta
       property="og:description"
-      content="Uma figura, uma regra, infinitos detalhes. Descubra o que muda cada vez que você repete o mesmo passo."
+      content="Explore oito fractais, selecione pontos no conjunto de Mandelbrot, compare etapas e crie seus próprios mosaicos."
     />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
@@ -33,9 +33,9 @@
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="stylesheet" href="/assets/apresentacao.css?v=4" />
-    <link rel="stylesheet" href="/assets/guia.css?v=4" />
+    <link rel="stylesheet" href="/assets/guia.css?v=5" />
 
-    <script type="module" src="/assets/apresentacao.js?v=2"></script>
+    <script type="module" src="/assets/apresentacao.js?v=5"></script>
   </head>
   <body class="fractal">
     <header>
@@ -54,7 +54,7 @@
           >
             <path d="M20 12H4m7-7-7 7 7 7" /></svg
           >Projetos</a
-        ><a href="#como-jogar" aria-haspopup="dialog"
+        ><a href="#como-usar" aria-haspopup="dialog"
           ><svg
             viewBox="0 0 24 24"
             width="24"
@@ -67,7 +67,7 @@
             stroke-linejoin="round"
           >
             <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
-          >Como jogar</a
+          >Como usar</a
         ><a
           class="source"
           href="https://github.com/DaviCardosoProf/explorador-de-fractais"
@@ -115,7 +115,7 @@
         <div class="illustration" aria-hidden="true">
           <img fetchpriority="high" src="/assets/img/espiral.webp" alt="" />
         </div>
-        <p>Repita uma regra, amplie a figura e descubra os detalhes que surgem a cada etapa.</p>
+        <p>Explore oito fractais, compare etapas e crie padrões com suas próprias regras.</p>
         <div class="actions">
           <a
             class="primary"
@@ -135,7 +135,7 @@
             >
               <path d="M6 4v16l14-8Z" /></svg
             >Explorar</a
-          ><a class="secondary" id="como-jogar" href="#como-jogar" aria-haspopup="dialog"
+          ><a class="secondary" id="como-usar" href="#como-usar" aria-haspopup="dialog"
             ><svg
               viewBox="0 0 24 24"
               width="24"
@@ -148,7 +148,7 @@
               stroke-linejoin="round"
             >
               <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
-            >Como jogar</a
+            >Como usar</a
           >
         </div>
       </div>
@@ -156,38 +156,59 @@
     <script type="application/json" id="roteiro">
       {
         "name": "Explorador de Fractais",
-        "title": "Como jogar",
-        "accent": "#d4b3ff",
-        "bg": "#110d31",
-        "glow": "#392063",
+        "title": "Como usar",
+        "accent": "#c9a8ff",
+        "bg": "#110e28",
+        "glow": "#512b83",
         "slides": [
           {
-            "heading": "Comece pelo triângulo",
-            "text": "Escolha o Triângulo de Sierpinski. Volte à etapa zero e tente prever a próxima figura antes de avançar.",
-            "note": "O que acontece com a área quando o triângulo central sai?",
-            "alt": "Galeria com seis famílias de fractais.",
-            "image": "f-pick.webp"
+            "heading": "Escolha um fractal",
+            "text": "Abra Explorar fractais e escolha uma das oito figuras. Use os filtros para encontrar construções geométricas ou explorar o plano complexo.",
+            "note": "Na capa, as setas trocam a prévia. Toque na imagem para abrir a vista em destaque.",
+            "image": "f-pick.webp",
+            "alt": "Catálogo com oito fractais e filtros por tipo de construção."
           },
           {
-            "heading": "Repita a regra",
-            "text": "Avance uma etapa por vez. Cada triângulo preenchido dá lugar a três triângulos menores.",
-            "note": "Use as setas do teclado para voltar e conferir sua previsão.",
-            "alt": "Triângulos de vários tamanhos dentro de um triângulo maior.",
-            "image": "f-tri.webp"
+            "heading": "Navegue pela figura",
+            "text": "Arraste para deslocar a imagem. Amplie com dois dedos, a roda do mouse ou os botões de zoom. Toque no valor da ampliação para reenquadrar.",
+            "note": "Em Mandelbrot, abra Regiões e escolha o Vale dos cavalos-marinhos para examinar a fronteira a 20.000×.",
+            "image": "f-zoom.webp",
+            "alt": "Detalhe da fronteira do conjunto de Mandelbrot ampliado 20.000 vezes."
           },
           {
-            "heading": "Aproxime a borda",
-            "text": "Em Mandelbrot, arraste para explorar. Dê dois toques, use a roda do mouse ou as teclas + e − para aproximar e afastar.",
-            "note": "Procure uma pequena cópia da figura inicial.",
-            "alt": "Espirais na fronteira do conjunto de Mandelbrot.",
-            "image": "f-zoom.webp"
+            "heading": "De Mandelbrot a Julia",
+            "text": "Toque em um ponto de Mandelbrot. Suas coordenadas definem a constante c e atualizam a prévia de Julia. Selecione Explorar Julia para abrir o resultado.",
+            "note": "Ative Órbita para acompanhar a sequência de valores gerada pela regra z² + c.",
+            "image": "f-point.webp",
+            "alt": "Ponto selecionado em Mandelbrot, com o conjunto de Julia correspondente no painel."
           },
           {
-            "heading": "Mude um parâmetro",
-            "text": "No conjunto de Julia, toque em c e altere um valor de cada vez. Compare as formas que surgem.",
-            "note": "Guarde sua descoberta, salve um PNG ou copie o link da figura.",
-            "alt": "Conjunto de Julia com controles de cor e parâmetro.",
-            "image": "f-julia.webp"
+            "heading": "Ajuste a constante",
+            "text": "No conjunto de Julia, arraste o marcador sobre o mapa de Mandelbrot ou altere as partes real e imaginária de c nos controles.",
+            "note": "Use Exemplos para comparar diferentes valores de c. A opção Círculo corresponde a c = 0.",
+            "image": "f-julia.webp",
+            "alt": "Conjunto de Julia com o mapa de parâmetros e os dois controles numéricos."
+          },
+          {
+            "heading": "Compare as etapas",
+            "text": "No Triângulo de Sierpinski, escolha Comparar etapas. Arraste a divisória para revelar cada construção. Ajuste a etapa da esquerda no painel e a da direita na barra da figura.",
+            "note": "Em Tabela, acompanhe como a quantidade de triângulos e a área restante variam a cada etapa.",
+            "image": "f-tri.webp",
+            "alt": "Divisória entre as etapas quatro e cinco do Triângulo de Sierpinski."
+          },
+          {
+            "heading": "Crie uma regra",
+            "text": "No Mosaico fractal, marque as posições que devem se repetir em cada quadrado. Toque em Animar para acompanhar a construção.",
+            "note": "Na Árvore fractal, ajuste o ângulo e a proporção dos ramos para controlar a forma das bifurcações.",
+            "image": "f-matrix.webp",
+            "alt": "Construção personalizada com a malha de nove posições no painel."
+          },
+          {
+            "heading": "Guarde suas vistas",
+            "text": "Salvar vista guarda a figura e seus parâmetros neste navegador. Abra Minha galeria para retomar uma construção ou excluir uma cópia.",
+            "note": "Use Copiar link para compartilhar os ajustes ou Baixar PNG para exportar a figura. Na comparação, essas ações usam a vista da direita.",
+            "image": "f-gallery.webp",
+            "alt": "Galeria com miniaturas de vistas salvas no dispositivo."
           }
         ]
       }

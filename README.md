@@ -12,12 +12,12 @@ O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória do
 
 | Projeto | Pergunta para explorar | Guia |
 | --- | --- | --- |
-| [Triângulo Proibido](https://davicardosoprof.github.io/triangulo-proibido/) | Com seis pontos, dá para terminar sem triângulos? | [Guia visual](https://davicardosoprof.github.io/triangulo-proibido/#como-jogar) |
-| [Círculos de Fourier](https://davicardosoprof.github.io/circulos-de-fourier/) | Velocidade e detalhe têm o mesmo efeito? | [Guia visual](https://davicardosoprof.github.io/circulos-de-fourier/#como-jogar) |
-| [Círculo Ártico](https://davicardosoprof.github.io/circulo-artico/) | Se cada sorteio muda, por que o círculo reaparece? | [Guia visual](https://davicardosoprof.github.io/circulo-artico/#como-jogar) |
-| [Jogo do Caos](https://davicardosoprof.github.io/jogo-do-caos/) | O acaso pode desenhar a mesma figura? | [Guia visual](https://davicardosoprof.github.io/jogo-do-caos/#como-jogar) |
-| [Problema das Luzes](https://davicardosoprof.github.io/problema-das-luzes/) | Acender mais luzes pode ajudar? | [Guia visual](https://davicardosoprof.github.io/problema-das-luzes/#como-jogar) |
-| [Desafio dos Quatro Cavalos](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/) | Por que a troca exige 16 saltos? | [Guia visual](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/#como-jogar) |
+| [Triângulo Proibido](https://davicardosoprof.github.io/triangulo-proibido/) | Com seis pontos, dá para terminar sem triângulos? | [Guia visual](https://davicardosoprof.github.io/triangulo-proibido/#como-usar) |
+| [Círculos de Fourier](https://davicardosoprof.github.io/circulos-de-fourier/) | Velocidade e detalhe têm o mesmo efeito? | [Guia visual](https://davicardosoprof.github.io/circulos-de-fourier/#como-usar) |
+| [Círculo Ártico](https://davicardosoprof.github.io/circulo-artico/) | Se cada sorteio muda, por que o círculo reaparece? | [Guia visual](https://davicardosoprof.github.io/circulo-artico/#como-usar) |
+| [Jogo do Caos](https://davicardosoprof.github.io/jogo-do-caos/) | O acaso pode desenhar a mesma figura? | [Guia visual](https://davicardosoprof.github.io/jogo-do-caos/#como-usar) |
+| [Problema das Luzes](https://davicardosoprof.github.io/problema-das-luzes/) | Acender mais luzes pode ajudar? | [Guia visual](https://davicardosoprof.github.io/problema-das-luzes/#como-usar) |
+| [Desafio dos Quatro Cavalos](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/) | Por que a troca exige 16 saltos? | [Guia visual](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/#como-usar) |
 
 ## Duas experiências para abrir a aula
 
@@ -33,21 +33,21 @@ Cada guia apresenta uma ação por vez, com capturas reais. Use as setas, desliz
 | [Show do Burrão](https://davicardosoprof.github.io/show-do-burrao/) | [Edição Matemática](https://davicardosoprof.github.io/show-do-burrao/matematica/) |
 | --- | --- |
 | [![Rodada sobre a palavra ovo](assets/img/show-play.png)](https://show-do-burrao.vercel.app/) | [![Rodada sobre números romanos](assets/img/mate-play.png)](https://show-do-burrao-matematica.vercel.app/) |
-| A turma encontrou dois sentidos para a mesma palavra? [Guia visual](https://davicardosoprof.github.io/show-do-burrao/#como-jogar) | Apagar uma letra pode aumentar o valor? [Guia visual](https://davicardosoprof.github.io/show-do-burrao/matematica/#como-jogar) |
+| A turma encontrou dois sentidos para a mesma palavra? [Guia visual](https://davicardosoprof.github.io/show-do-burrao/#como-usar) | Apagar uma letra pode aumentar o valor? [Guia visual](https://davicardosoprof.github.io/show-do-burrao/matematica/#como-usar) |
 
 ## Laboratórios de matemática
 
 | [Explorador de Fractais](https://davicardosoprof.github.io/explorador-de-fractais/) | [Formiga de Langton](https://davicardosoprof.github.io/formiga-de-langton/) |
 | --- | --- |
 | [![Mais triângulos, menos área](assets/img/f-tri.png)](https://explorador-de-fractais.vercel.app/) | [![A estrada diagonal da formiga](assets/img/a-road.png)](https://formiga-de-langton.vercel.app/) |
-| Quando resta menos da metade da área? [Guia visual](https://davicardosoprof.github.io/explorador-de-fractais/#como-jogar) | O que muda no quinto passo? [Guia visual](https://davicardosoprof.github.io/formiga-de-langton/#como-jogar) |
+| Quando resta menos da metade da área? [Guia visual](https://davicardosoprof.github.io/explorador-de-fractais/#como-usar) | O que muda no quinto passo? [Guia visual](https://davicardosoprof.github.io/formiga-de-langton/#como-usar) |
 
 ## Jogos de tabuleiro
 
 | [Desafio das Oito Damas](https://davicardosoprof.github.io/desafio-das-oito-damas/) | [Jogo da Velha Topológico](https://davicardosoprof.github.io/jogo-da-velha-topologico/) |
 | --- | --- |
 | [![Conflito entre duas damas](assets/img/q-conflict.png)](https://desafio-das-oito-damas.vercel.app/#4/c/0/8) | [![Vitória no cilindro](assets/img/v-win.png)](https://jogo-da-velha-topologico.vercel.app/#1/L/O-XXO--X-) |
-| [Guia visual](https://davicardosoprof.github.io/desafio-das-oito-damas/#como-jogar) | [Guia visual](https://davicardosoprof.github.io/jogo-da-velha-topologico/#como-jogar) |
+| [Guia visual](https://davicardosoprof.github.io/desafio-das-oito-damas/#como-usar) | [Guia visual](https://davicardosoprof.github.io/jogo-da-velha-topologico/#como-usar) |
 
 ## Executar localmente
 
@@ -61,6 +61,6 @@ Abra [localhost na porta 8000](http://127.0.0.1:8000/). Os caminhos partem da ra
 
 ## Manutenção
 
-Cada apresentação cabe em uma tela. A capa e os quatro links do cabeçalho usam os estilos de apresentação em assets/apresentacao.css. O botão Como jogar abre o guia visual em assets/guia.js. O botão principal abre o aplicativo correspondente na Vercel.
+Cada apresentação cabe em uma tela. A capa e os links do cabeçalho usam os estilos de apresentação em assets/apresentacao.css. O botão Como usar abre o guia visual em assets/guia.js. O botão principal abre o aplicativo correspondente na Vercel.
 
 As fontes Outfit e Montserrat são distribuídas com suas licenças na pasta `assets/fonts`.

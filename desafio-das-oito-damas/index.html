@@ -35,7 +35,7 @@
     <link rel="stylesheet" href="/assets/apresentacao.css?v=4" />
     <link rel="stylesheet" href="/assets/guia.css?v=4" />
 
-    <script type="module" src="/assets/apresentacao.js?v=2"></script>
+    <script type="module" src="/assets/apresentacao.js?v=5"></script>
   </head>
   <body class="chess">
     <header>
@@ -54,7 +54,7 @@
           >
             <path d="M20 12H4m7-7-7 7 7 7" /></svg
           >Projetos</a
-        ><a href="#como-jogar" aria-haspopup="dialog"
+        ><a href="#como-usar" aria-haspopup="dialog"
           ><svg
             viewBox="0 0 24 24"
             width="24"
@@ -67,7 +67,7 @@
             stroke-linejoin="round"
           >
             <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
-          >Como jogar</a
+          >Como usar</a
         ><a
           class="source"
           href="https://github.com/DaviCardosoProf/desafio-das-oito-damas"
@@ -135,7 +135,7 @@
             >
               <path d="M6 4v16l14-8Z" /></svg
             >Jogar agora</a
-          ><a class="secondary" id="como-jogar" href="#como-jogar" aria-haspopup="dialog"
+          ><a class="secondary" id="como-usar" href="#como-usar" aria-haspopup="dialog"
             ><svg
               viewBox="0 0 24 24"
               width="24"
@@ -148,7 +148,7 @@
               stroke-linejoin="round"
             >
               <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
-            >Como jogar</a
+            >Como usar</a
           >
         </div>
       </div>
@@ -156,15 +156,15 @@
     <script type="application/json" id="roteiro">
       {
         "name": "Desafio das Oito Damas",
-        "title": "Como jogar",
+        "title": "Como usar",
         "accent": "#ffdb7c",
         "bg": "#0c2e23",
         "glow": "#265241",
         "slides": [
           {
             "heading": "Prepare o tabuleiro",
-            "text": "Comece com 4 × 4 para aprender a regra. Seu objetivo é colocar uma dama por linha sem que duas se ataquem.",
-            "note": "No tabuleiro clássico, você precisa posicionar oito damas.",
+            "text": "Jogar agora abre o 8 × 8. Em Personalizar, escolha 4 × 4 para praticar. Coloque uma dama por linha e por coluna.",
+            "note": "Evite também as diagonais. No modo livre, experimente outras peças.",
             "alt": "Configuração de tamanho e modo do desafio.",
             "image": "q-setup.webp"
           },
@@ -183,11 +183,25 @@
             "image": "q-conflict.webp"
           },
           {
+            "heading": "Ainda há uma solução?",
+            "text": "Toque em Analisar para contar quantas soluções preservam todas as damas que já estão no tabuleiro. Peça uma dica se precisar.",
+            "note": "No 4 × 4, coloque uma dama em a1. Há conflito? É possível completar o tabuleiro?",
+            "alt": "O painel indica quantas soluções restam e destaca uma casa sugerida.",
+            "image": "q-analyze.webp"
+          },
+          {
             "heading": "Descubra simetrias",
             "text": "Compare as soluções da sua coleção. Gire e reflita uma posição para reconhecer o mesmo arranjo em outra orientação.",
             "note": "As 92 soluções do tabuleiro clássico formam 12 famílias de simetria.",
             "alt": "Visualização das simetrias de uma solução.",
             "image": "q-view.webp"
+          },
+          {
+            "heading": "Acompanhe a busca",
+            "text": "Passo a passo mostra uma tentativa por vez. Observe quando a busca recua, escolha a velocidade ou volte uma etapa para rever uma decisão.",
+            "note": "As demonstrações ficam fora da coleção. Tente encontrar sua própria solução.",
+            "alt": "Demonstração com controles de reprodução e velocidade.",
+            "image": "q-solver.webp"
           }
         ]
       }
