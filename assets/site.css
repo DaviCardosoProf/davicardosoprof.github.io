@@ -1289,13 +1289,10 @@ footer {
 .card.fractal-tile .kind{color:#722bc2}
 .card.langton-tile .kind{color:#cf0022}
 .card .fractal-art:before,.card .langton-art:before{display:none}
-.card.chess-tile .visual{background:#001b0d}
 .card.topo-tile .visual{background:#020d2c}
-.card.chess-tile .chess-art,.card.topo-tile .topo-art{inset:0;width:100%;height:100%;background:url(img/rainha.webp) center/contain no-repeat;mask-image:linear-gradient(90deg,transparent 22%,black 34%,black 66%,transparent 78%)}
-.card.topo-tile .topo-art{background:url(img/fita.webp) center/contain no-repeat;mask-image:linear-gradient(90deg,transparent 22%,black 31%,black 69%,transparent 78%)}
-.card.chess-tile .kind{color:#006649}
+.card.topo-tile .topo-art{inset:0;width:100%;height:100%;background:url(img/fita.webp) center/contain no-repeat;mask-image:linear-gradient(90deg,transparent 22%,black 31%,black 69%,transparent 78%)}
 .card.topo-tile .kind{color:#045aba}
-.card .chess-art:before,.card .topo-art:before{display:none}
+.card .topo-art:before{display:none}
 @media print {
   .board-sheet .sketch{display:flex;gap:8mm;justify-content:center;margin:5mm auto 0;text-align:center}
   .board-sheet .sketch svg{display:block;width:46mm;height:46mm}
@@ -1309,22 +1306,10 @@ footer {
 .card.chaos-tile .chaos-art{inset:0;width:100%;height:100%;background:url(img/sierpinski.webp) center 50%/contain no-repeat}
 .card.chaos-tile .kind{color:#007367}
 .card .chaos-art:before{display:none}
-.card.lights-tile .visual{background:#020d29}
-.card.lights-tile .lights-art{inset:0;width:100%;height:100%;background:url(img/lampada.webp) center 40%/cover no-repeat}
-.card.lights-tile .kind{color:#1341a4}
-.card .lights-art:before{display:none}
-.card.knights-tile .visual{background:#301308}
-.card.knights-tile .knights-art{inset:0;width:100%;height:100%;background:url(img/cavalos.webp) center 55%/cover no-repeat}
-.card.knights-tile .kind{color:#944518}
-.card .knights-art:before{display:none}
 @media screen {
-:is(#jogo-do-caos,#problema-das-luzes,#desafio-dos-quatro-cavalos) .sketch{display:flex;justify-content:center;margin:20px 0;gap:12px}
+#jogo-do-caos .sketch{display:flex;justify-content:center;margin:20px 0;gap:12px}
 .sketch svg{width:min(46%,190px)}
 }
-.card.neon-tile .visual{background:#020615}
-.card.neon-tile .neon-art{inset:0;width:100%;height:100%;background:url(img/triangulos.webp) center 50%/contain no-repeat}
-.card.neon-tile .kind{color:#093dca}
-.card .neon-art:before{display:none}
 .card.orbits-tile .visual{background:#04102b}
 .card.orbits-tile .orbits-art{inset:0;width:100%;height:100%;background:url(img/epiciclos.webp) center 50%/contain no-repeat}
 .card.orbits-tile .kind{color:#174486}

@@ -27,16 +27,6 @@
   --paper: #04102b;
   --flare: #0b366d;
 }
-.project .chess {
-  --paper: #001911;
-  --accent: #ffda89;
-  --flare: #0b4b34;
-}
-.project .knights {
-  --paper: #231008;
-  --accent: #ffd579;
-  --scale: 0.82;
-}
 .project .fractal {
   --paper: #0a0724;
   --accent: #d2aeff;
@@ -64,12 +54,6 @@
   --accent: #0cf1d6;
   --scale: 1.2;
 }
-.project .lights {
-  --paper: #03102c;
-  --accent: #ffda00;
-  --flare: #0d3079;
-  --scale: 0.87;
-}
 .project .show {
   --paper: #04123d;
   --accent: #ffdc22;
@@ -88,12 +72,6 @@
   --accent: #ffda45;
   --on: #0b1939;
   --flare: #164fbc;
-}
-.project .neon {
-  --paper: #030719;
-  --accent: #49c9ff;
-  --heading: #ff4767;
-  --flare: #111a4c;
 }
 
 .project header {
@@ -285,10 +263,6 @@
 }
 .stop h1 em {
   font-style: inherit;
-}
-:is(.chess, .knights) h1 {
-  font-family: Georgia, serif;
-  letter-spacing: -0.05em;
 }
 :is(.math, .show) h1 {
   font-style: italic;

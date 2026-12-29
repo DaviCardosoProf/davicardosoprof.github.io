@@ -12,12 +12,9 @@ O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória do
 
 | Projeto | Tema | Guia |
 | --- | --- | --- |
-| [Triângulo Proibido](https://davicardosoprof.github.io/triangulo-proibido/) | Com seis pontos, dá para terminar sem triângulos? | [Guia visual](https://davicardosoprof.github.io/triangulo-proibido/#como-usar) |
 | [Círculos de Fourier](https://davicardosoprof.github.io/circulos-de-fourier/) | Composição de curvas e análise do espectro de Fourier. | [Guia visual](https://davicardosoprof.github.io/circulos-de-fourier/#como-usar) |
 | [Círculo Ártico](https://davicardosoprof.github.io/circulo-artico/) | Embaralhamento de dominós, mapa de direções e comparação de ordens. | [Guia visual](https://davicardosoprof.github.io/circulo-artico/#como-usar) |
 | [Jogo do Caos](https://davicardosoprof.github.io/jogo-do-caos/) | Construção de fractais, edição de vértices e comparação de regras. | [Guia visual](https://davicardosoprof.github.io/jogo-do-caos/#como-usar) |
-| [Problema das Luzes](https://davicardosoprof.github.io/problema-das-luzes/) | Acender mais luzes pode ajudar? | [Guia visual](https://davicardosoprof.github.io/problema-das-luzes/#como-usar) |
-| [Desafio dos Quatro Cavalos](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/) | Por que a troca exige 16 saltos? | [Guia visual](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/#como-usar) |
 
 ## Duas experiências para abrir a aula
 
@@ -42,12 +39,11 @@ Cada guia apresenta uma ação por vez, com capturas reais. Use as setas, desliz
 | [![Mais triângulos, menos área](assets/img/f-tri.png)](https://explorador-de-fractais.vercel.app/) | [![A estrada diagonal da formiga](assets/img/a-road.png)](https://formiga-de-langton.vercel.app/) |
 | Área e número de triângulos por etapa. [Guia visual](https://davicardosoprof.github.io/explorador-de-fractais/#como-usar) | Evolução da trajetória e comparação de regras. [Guia visual](https://davicardosoprof.github.io/formiga-de-langton/#como-usar) |
 
-## Jogos de tabuleiro
+## Jogo da Velha Topológico
 
-| [Desafio das Oito Damas](https://davicardosoprof.github.io/desafio-das-oito-damas/) | [Jogo da Velha Topológico](https://davicardosoprof.github.io/jogo-da-velha-topologico/) |
-| --- | --- |
-| [![Conflito entre duas damas](assets/img/q-conflict.png)](https://desafio-das-oito-damas.vercel.app/#4/c/0/8) | [![Vitória no cilindro](assets/img/v-win.png)](https://jogo-da-velha-topologico.vercel.app/#1/L/O-XXO--X-) |
-| [Guia visual](https://davicardosoprof.github.io/desafio-das-oito-damas/#como-usar) | [Guia visual](https://davicardosoprof.github.io/jogo-da-velha-topologico/#como-usar) |
+[![Vitória no cilindro](assets/img/v-win.png)](https://jogo-da-velha-topologico.vercel.app/#1/L/O-XXO--X-)
+
+[Comparar superfícies](https://davicardosoprof.github.io/jogo-da-velha-topologico/) · [Guia visual](https://davicardosoprof.github.io/jogo-da-velha-topologico/#como-usar)
 
 ## Executar localmente
 
