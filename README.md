@@ -8,14 +8,14 @@ Desenvolvo [jogos](https://davicardosoprof.github.io/projetos/?tema=jogos), [sim
 
 O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória docente, as pesquisas, a formação, os projetos, as olimpíadas e as distinções individuais. A versão [em PDF](curriculo.pdf) tem três páginas A4. O [acervo](https://davicardosoprof.github.io/sobre/#acervo) permite consultar cursos, palestras, projetos, eventos e olimpíadas por tema, categoria e ano. A identidade inclui o [monograma DC](assets/monograma-dc.svg) e um [avatar ilustrado](assets/img/davi-cardoso.webp).
 
-## Seis investigações para a turma
+## Jogos e simulações
 
-| Projeto | Pergunta para explorar | Guia |
+| Projeto | Tema | Guia |
 | --- | --- | --- |
 | [Triângulo Proibido](https://davicardosoprof.github.io/triangulo-proibido/) | Com seis pontos, dá para terminar sem triângulos? | [Guia visual](https://davicardosoprof.github.io/triangulo-proibido/#como-usar) |
-| [Círculos de Fourier](https://davicardosoprof.github.io/circulos-de-fourier/) | Velocidade e detalhe têm o mesmo efeito? | [Guia visual](https://davicardosoprof.github.io/circulos-de-fourier/#como-usar) |
-| [Círculo Ártico](https://davicardosoprof.github.io/circulo-artico/) | Se cada sorteio muda, por que o círculo reaparece? | [Guia visual](https://davicardosoprof.github.io/circulo-artico/#como-usar) |
-| [Jogo do Caos](https://davicardosoprof.github.io/jogo-do-caos/) | O acaso pode desenhar a mesma figura? | [Guia visual](https://davicardosoprof.github.io/jogo-do-caos/#como-usar) |
+| [Círculos de Fourier](https://davicardosoprof.github.io/circulos-de-fourier/) | Reconstrução de contornos por vetores em rotação. | [Guia visual](https://davicardosoprof.github.io/circulos-de-fourier/#como-usar) |
+| [Círculo Ártico](https://davicardosoprof.github.io/circulo-artico/) | Regiões do diamante asteca em três ordens. | [Guia visual](https://davicardosoprof.github.io/circulo-artico/#como-usar) |
+| [Jogo do Caos](https://davicardosoprof.github.io/jogo-do-caos/) | Formação de fractais por sorteios sucessivos. | [Guia visual](https://davicardosoprof.github.io/jogo-do-caos/#como-usar) |
 | [Problema das Luzes](https://davicardosoprof.github.io/problema-das-luzes/) | Acender mais luzes pode ajudar? | [Guia visual](https://davicardosoprof.github.io/problema-das-luzes/#como-usar) |
 | [Desafio dos Quatro Cavalos](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/) | Por que a troca exige 16 saltos? | [Guia visual](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/#como-usar) |
 
@@ -40,7 +40,7 @@ Cada guia apresenta uma ação por vez, com capturas reais. Use as setas, desliz
 | [Explorador de Fractais](https://davicardosoprof.github.io/explorador-de-fractais/) | [Formiga de Langton](https://davicardosoprof.github.io/formiga-de-langton/) |
 | --- | --- |
 | [![Mais triângulos, menos área](assets/img/f-tri.png)](https://explorador-de-fractais.vercel.app/) | [![A estrada diagonal da formiga](assets/img/a-road.png)](https://formiga-de-langton.vercel.app/) |
-| Quando resta menos da metade da área? [Guia visual](https://davicardosoprof.github.io/explorador-de-fractais/#como-usar) | O que muda no quinto passo? [Guia visual](https://davicardosoprof.github.io/formiga-de-langton/#como-usar) |
+| Área e número de triângulos por etapa. [Guia visual](https://davicardosoprof.github.io/explorador-de-fractais/#como-usar) | Evolução da trajetória e comparação de regras. [Guia visual](https://davicardosoprof.github.io/formiga-de-langton/#como-usar) |
 
 ## Jogos de tabuleiro
 

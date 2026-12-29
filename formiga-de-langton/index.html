@@ -6,13 +6,13 @@
     <title>Formiga de Langton | Davi Cardoso</title>
     <meta
       name="description"
-      content="Uma formiga vira, pinta e anda. Descubra como esses três movimentos abrem uma estrada no meio do caos."
+      content="Simule até quatro formigas em 2D ou 3D. Crie regras, edite a malha inicial e compare dois percursos no mesmo passo."
     />
     <link rel="canonical" href="https://davicardosoprof.github.io/formiga-de-langton/" />
     <meta property="og:title" content="Formiga de Langton | Davi Cardoso" />
     <meta
       property="og:description"
-      content="Uma formiga vira, pinta e anda. Descubra como esses três movimentos abrem uma estrada no meio do caos."
+      content="Simule até quatro formigas em 2D ou 3D. Crie regras, edite a malha inicial e compare dois percursos no mesmo passo."
     />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
@@ -33,9 +33,9 @@
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="stylesheet" href="/assets/apresentacao.css?v=4" />
-    <link rel="stylesheet" href="/assets/guia.css?v=4" />
+    <link rel="stylesheet" href="/assets/guia.css?v=6" />
 
-    <script type="module" src="/assets/apresentacao.js?v=5"></script>
+    <script type="module" src="/assets/apresentacao.js?v=6"></script>
   </head>
   <body class="langton">
     <header>
@@ -115,7 +115,7 @@
         <div class="illustration" aria-hidden="true">
           <img fetchpriority="high" src="/assets/img/formiga.webp" alt="" />
         </div>
-        <p>A formiga vira, pinta e anda. Quando o caminho começa a se repetir?</p>
+        <p>Altere as regras de movimento e compare duas trajetórias no mesmo passo.</p>
         <div class="actions">
           <a
             class="primary"
@@ -157,44 +157,58 @@
       {
         "name": "Formiga de Langton",
         "title": "Como usar",
-        "accent": "#c31935",
+        "accent": "#d00730",
         "bg": "#fff9f7",
         "glow": "#ffc0c8",
         "slides": [
           {
-            "heading": "Observe o primeiro passo",
-            "text": "Toque em Começar agora. Avance um passo de cada vez e acompanhe a formiga girar, mudar a cor da casa e caminhar.",
-            "note": "Use o alfinete para seguir a formiga. O botão na grade alterna entre 3D e 2D.",
-            "alt": "Página inicial com a formiga vermelha em três dimensões.",
+            "heading": "Início da simulação",
+            "text": "Simular agora abre a regra clássica com uma formiga no centro da malha. Personalizar permite definir as condições iniciais.",
+            "note": "Continuar retoma o último passo registrado neste navegador.",
+            "alt": "Tela inicial com a formiga em 3D e os controles de acesso.",
             "image": "a-home.webp"
           },
           {
-            "heading": "Escolha uma regra",
-            "text": "Em Personalizar, escolha a regra, o número de formigas e as cores iniciais da malha.",
-            "note": "Na casa branca, ela gira à direita. Na preta, à esquerda.",
-            "alt": "Tela de configuração com regra, formigas e malha.",
-            "image": "a-set.webp"
-          },
-          {
-            "heading": "Preveja a virada",
-            "text": "A formiga gira 90°, troca a cor da casa e avança uma posição. Use as setas para conferir cada passo.",
-            "note": "Desative as pistas nas configurações e toque na cor da casa para prever a virada.",
-            "alt": "Formiga sobre a trilha e indicação da próxima virada.",
+            "heading": "Movimento da formiga",
+            "text": "Na regra clássica, a formiga vira 90° à direita no branco e à esquerda no preto. Em seguida, inverte a cor da casa e avança uma posição.",
+            "note": "As setas do teclado avançam e recuam um passo. Toque em uma casa para consultar sua posição e sua cor.",
+            "alt": "Malha com a formiga em 3D e painel de movimento.",
             "image": "a-step.webp"
           },
           {
-            "heading": "Encontre a estrada",
-            "text": "Acelere a simulação clássica. Observe o caminho que sai do emaranhado após milhares de passos.",
-            "note": "Procure um trecho que se repete, deslocado na diagonal.",
-            "alt": "Estrada diagonal formada pela formiga.",
+            "heading": "Estrada diagonal",
+            "text": "Em Movimento, use Ir à estrada para abrir o passo 12.000. A cada 104 passos, a ponta da trilha se desloca duas casas para oeste e duas para sul.",
+            "note": "Use Seguir formiga para ampliar o percurso local ou Enquadrar percurso para ver toda a malha ocupada.",
+            "alt": "Percurso clássico no passo 12.000, com 952 casas pretas.",
             "image": "a-road.webp"
           },
           {
-            "heading": "Invente outra regra",
-            "text": "Na galeria, compare trajetórias com o mesmo número de passos. Depois teste DDEE, com duas curvas à direita e duas à esquerda na lista de cores.",
-            "note": "Cada letra indica a curva de uma cor. A casa passa à próxima cor após o giro.",
-            "alt": "Quatro desenhos com regras diferentes.",
+            "heading": "Padrões",
+            "text": "O menu Padrões exibe quatro trajetórias calculadas a partir de uma malha branca. Selecione o número de passos e abra uma das simulações.",
+            "note": "Cada cor corresponde a uma letra. D indica uma virada à direita e E, à esquerda.",
+            "alt": "Estrada, Espelho, Labirinto e Mosaico no mesmo passo.",
             "image": "a-gallery.webp"
+          },
+          {
+            "heading": "Condições iniciais",
+            "text": "Em Personalizar, toque nas letras para alterar as viradas. Use Pintar para colorir a malha e Posicionar para ajustar o ponto de partida e a direção de cada formiga.",
+            "note": "A prévia mostra o resultado após 500 passos. Com várias formigas, a ordem de movimento segue a numeração.",
+            "alt": "Editor com regra, prévia do percurso e malha inicial.",
+            "image": "a-set.webp"
+          },
+          {
+            "heading": "Comparação de regras",
+            "text": "Em Comparar regras, escolha uma segunda sequência de viradas. Os painéis A e B partem da mesma configuração e avançam juntos.",
+            "note": "O relógio permite ir diretamente a um passo. Reiniciar restaura as posições e as cores iniciais dos dois painéis.",
+            "alt": "Percursos das regras DE e DDEE após 12.000 passos.",
+            "image": "a-compare.webp"
+          },
+          {
+            "heading": "Evolução da malha",
+            "text": "A aba Dados mostra a evolução do número de casas coloridas e a contagem atual por cor. Deslize sobre o gráfico para consultar o total em cada passo.",
+            "note": "Use Salvar para manter uma cópia na galeria, Copiar link para compartilhar ou Baixar PNG para exportar a imagem.",
+            "alt": "Gráfico de casas coloridas e contagens por cor.",
+            "image": "a-data.webp"
           }
         ]
       }

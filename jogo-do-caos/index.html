@@ -6,13 +6,13 @@
     <title>Jogo do Caos | Davi Cardoso</title>
     <meta
       name="description"
-      content="Sorteie um vértice e avance metade do caminho. Que figura aparece depois de milhares de sorteios?"
+      content="O sorteio sucessivo de vértices gera padrões fractais a partir de uma regra de deslocamento."
     />
     <link rel="canonical" href="https://davicardosoprof.github.io/jogo-do-caos/" />
     <meta property="og:title" content="Jogo do Caos | Davi Cardoso" />
     <meta
       property="og:description"
-      content="Sorteie um vértice e avance metade do caminho. Que figura aparece depois de milhares de sorteios?"
+      content="O sorteio sucessivo de vértices gera padrões fractais a partir de uma regra de deslocamento."
     />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
@@ -115,7 +115,7 @@
         <div class="illustration" aria-hidden="true">
           <img fetchpriority="high" src="/assets/img/sierpinski.webp" alt="" />
         </div>
-        <p>Escolha um vértice ao acaso e avance metade do caminho. Que figura vai aparecer?</p>
+        <p>Simule a formação de fractais por sorteios sucessivos de vértices.</p>
         <div class="actions">
           <a
             class="primary"
@@ -162,7 +162,7 @@
         "glow": "#13556a",
         "slides": [
           {
-            "heading": "Ache o ponto médio",
+            "heading": "Ponto médio",
             "text": "Comece em P e siga até a metade do caminho para o vértice sorteado. Use o ponto onde parou como nova partida.",
             "note": "Em Próxima jogada, observe qual vértice foi sorteado.",
             "alt": "Segmento entre o ponto de partida e o vértice escolhido.",
@@ -170,7 +170,7 @@
           },
           {
             "heading": "Acelere os sorteios",
-            "text": "Toque em Simular. A cada sorteio, a mesma regra cria outro ponto. Procure as regiões que permanecem vazias.",
+            "text": "Toque em Simular. A cada sorteio, a mesma regra cria outro ponto. As regiões vazias também fazem parte do padrão.",
             "note": "Mesmo com sorteios diferentes, o desenho geral se repete.",
             "alt": "Nuvem de pontos com vazios triangulares.",
             "image": "ca-play.webp"
@@ -178,7 +178,7 @@
           {
             "heading": "Compare as regras",
             "text": "Na galeria, compare Moldura e Ramos. Ambos usam um quadrado e o mesmo avanço. Observe o efeito de proibir repetições.",
-            "note": "Mude uma regra de cada vez para identificar o efeito.",
+            "note": "As restrições definem quais vértices podem participar do próximo sorteio.",
             "alt": "Galeria de padrões geométricos.",
             "image": "ca-list.webp"
           },
