@@ -35,9 +35,9 @@
     <link rel="stylesheet" href="/assets/site.css" />
 
     <link rel="stylesheet" href="/assets/apresentacao.css?v=4" />
-    <link rel="stylesheet" href="/assets/guia.css?v=4" />
+    <link rel="stylesheet" href="/assets/guia.css?v=5" />
 
-    <script type="module" src="/assets/apresentacao.js?v=2"></script>
+    <script type="module" src="/assets/apresentacao.js?v=3"></script>
   </head>
   <body class="life">
     <header>
@@ -56,37 +56,6 @@
           >
             <path d="M20 12H4m7-7-7 7 7 7" /></svg
           >Projetos</a
-        ><a href="#como-jogar" aria-haspopup="dialog"
-          ><svg
-            viewBox="0 0 24 24"
-            width="24"
-            height="24"
-            aria-hidden="true"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.25"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14" /></svg
-          >Como jogar</a
-        ><a
-          class="source"
-          href="https://github.com/DaviCardosoProf/jogo-da-vida"
-          target="_blank"
-          rel="noopener noreferrer"
-          >GitHub<svg
-            viewBox="0 0 24 24"
-            width="24"
-            height="24"
-            aria-hidden="true"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.25"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M5 19 19 5M5 5h14v14" /></svg></a
         ><a class="portfolio" href="/"
           ><svg
             xmlns="http://www.w3.org/2000/svg"
@@ -159,37 +128,58 @@
       {
         "name": "Jogo da Vida",
         "title": "Como jogar",
-        "accent": "#60f5ab",
-        "bg": "#071913",
-        "glow": "#12472e",
+        "accent": "#60f5b1",
+        "bg": "#062429",
+        "glow": "#137c67",
         "slides": [
           {
-            "heading": "Escolha um padrão",
-            "text": "Abra Padrões e selecione o pisca-pisca. Você também pode desenhar três células vivas lado a lado em uma grade vazia.",
-            "note": "Pause a simulação para observar a posição inicial.",
-            "alt": "Biblioteca de padrões do Jogo da Vida.",
-            "image": "vida-patterns.webp"
+            "heading": "Escolha como começar",
+            "text": "Use as setas da prévia para trocar de figura. Toque em Explorar para abrir o padrão na geração zero ou em Desenhar para criar o seu.",
+            "note": "Se já houver uma simulação neste navegador, use Continuar para retomá-la.",
+            "alt": "Tela inicial com a prévia animada do Pulsar e os botões para começar.",
+            "image": "vida-inicio.webp"
           },
           {
-            "heading": "Conte as vizinhas",
-            "text": "Observe as oito casas ao redor de cada célula. Uma célula viva sobrevive com duas ou três vizinhas vivas. Uma casa vazia ganha vida com três.",
-            "note": "Todas as células mudam ao mesmo tempo.",
-            "alt": "Três células vivas em linha horizontal na geração zero.",
-            "image": "vida-g0.webp"
+            "heading": "Abra o Pisca-pisca",
+            "text": "Em Padrões, selecione Osciladores e abra o Pisca-pisca. Ele começa com três células vivas em uma linha horizontal.",
+            "note": "Um oscilador repete a mesma figura após um número fixo de gerações.",
+            "alt": "Biblioteca filtrada por osciladores com o Pisca-pisca, o Sapo, o Farol e o Pulsar.",
+            "image": "vida-osciladores.webp"
+          },
+          {
+            "heading": "Observe uma célula",
+            "text": "Com Investigar, selecione a célula central. O contorno destaca as oito posições vizinhas, incluindo as diagonais. Duas delas estão vivas.",
+            "note": "Uma célula viva sobrevive com duas ou três vizinhas vivas. Nos demais casos, morre.",
+            "alt": "Célula central do Pisca-pisca na geração zero com duas vizinhas vivas.",
+            "image": "vida-celula.webp"
           },
           {
             "heading": "Avance uma geração",
-            "text": "Dê um passo. As pontas da linha desaparecem e nascem duas células, uma acima e outra abaixo do centro.",
-            "note": "Avance outra vez. A figura volta à posição inicial?",
-            "alt": "Três células vivas em linha vertical.",
-            "image": "vida-g1.webp"
+            "text": "Toque na seta à direita de Iniciar. As pontas da linha desaparecem. Duas células nascem, uma acima e outra abaixo do centro.",
+            "note": "Uma posição vazia ganha vida com exatamente três vizinhas vivas. Todas as mudanças são simultâneas.",
+            "alt": "Na primeira geração, as três células formam uma coluna vertical.",
+            "image": "vida-passo.webp"
           },
           {
-            "heading": "Teste sua previsão",
-            "text": "Com a ferramenta de inspeção, toque numa casa para ver o que acontecerá. Em Desafios, responda antes de revelar a próxima geração.",
-            "note": "Use Shift e as setas para investigar. Com a grade em foco, Enter alterna a célula.",
-            "alt": "Desafio de prever o estado de uma célula.",
-            "image": "vida-task.webp"
+            "heading": "Controle o tempo",
+            "text": "Avance mais uma vez para recuperar a linha horizontal. Use Iniciar para acompanhar o ciclo e ajuste a velocidade em gerações por segundo.",
+            "note": "Espaço inicia ou pausa. As setas do teclado permitem voltar ou avançar uma geração.",
+            "alt": "O Pisca-pisca na segunda geração com os controles de tempo e velocidade.",
+            "image": "vida-tempo.webp"
+          },
+          {
+            "heading": "Edite a grade",
+            "text": "Arraste com Desenhar ou Apagar para alterar o padrão. Use Mover para deslocar a grade e o botão de enquadramento para ver o conjunto.",
+            "note": "A barreira é opcional. Ela bloqueia nascimentos e não conta como vizinha viva.",
+            "alt": "Padrão desenhado na grade com células verdes e uma barreira hachurada.",
+            "image": "vida-editar.webp"
+          },
+          {
+            "heading": "Guarde uma cópia",
+            "text": "Em Arquivo, dê um nome à simulação e toque em Salvar cópia. Para usá-la em outro dispositivo, exporte o arquivo JSON.",
+            "note": "Reiniciar permite restaurar o início da simulação ou encerrar a sessão. As cópias salvas são mantidas.",
+            "alt": "Janela Minhas simulações com o desenho e as opções para salvar, exportar e importar.",
+            "image": "vida-arquivo.webp"
           }
         ]
       }

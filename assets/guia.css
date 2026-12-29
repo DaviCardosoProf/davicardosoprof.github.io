@@ -738,3 +738,6 @@ dialog.dc-guide.dc-zoomed {
     min-width: 0;
   }
 }
+
+/* A ficha da célula aparece no canto superior direito da simulação. */
+.life .dc-guide .dc-guide-preview span { top: auto; bottom: 9px; }
