@@ -6,13 +6,13 @@
     <title>Círculo Ártico | Davi Cardoso</title>
     <meta
       name="description"
-      content="A cobertura do diamante asteca por dominós forma regiões uniformes nos cantos e uma região central com orientações variadas."
+      content="Explore o diamante asteca em 2D e 3D, acompanhe o embaralhamento de dominós e compare o mapa de direções com o círculo ártico."
     />
     <link rel="canonical" href="https://davicardosoprof.github.io/circulo-artico/" />
     <meta property="og:title" content="Círculo Ártico | Davi Cardoso" />
     <meta
       property="og:description"
-      content="A cobertura do diamante asteca por dominós forma regiões uniformes nos cantos e uma região central com orientações variadas."
+      content="Explore o diamante asteca em 2D e 3D, acompanhe o embaralhamento de dominós e compare o mapa de direções com o círculo ártico."
     />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
@@ -33,9 +33,9 @@
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="stylesheet" href="/assets/apresentacao.css?v=4" />
-    <link rel="stylesheet" href="/assets/guia.css?v=4" />
+    <link rel="stylesheet" href="/assets/guia.css?v=8" />
 
-    <script type="module" src="/assets/apresentacao.js?v=5"></script>
+    <script type="module" src="/assets/apresentacao.js?v=8"></script>
   </head>
   <body class="arctic">
     <header>
@@ -115,7 +115,7 @@
         <div class="illustration" aria-hidden="true">
           <img fetchpriority="high" src="/assets/img/dominos.webp" alt="" />
         </div>
-        <p>Sorteie os dominós e observe o círculo que surge no centro do diamante.</p>
+        <p>Explore o diamante asteca e acompanhe a formação do círculo ártico.</p>
         <div class="actions">
           <a
             class="primary"
@@ -134,7 +134,7 @@
               stroke-linejoin="round"
             >
               <path d="M6 4v16l14-8Z" /></svg
-            >Construir</a
+            >Explorar</a
           ><a class="secondary" id="como-usar" href="#como-usar" aria-haspopup="dialog"
             ><svg
               viewBox="0 0 24 24"
@@ -157,36 +157,57 @@
       {
         "name": "Círculo Ártico",
         "title": "Como usar",
-        "accent": "#153fe2",
+        "accent": "#1648e5",
         "bg": "#f7faff",
         "glow": "#84adff",
         "slides": [
           {
-            "heading": "Monte um diamante",
-            "text": "Escolha a ordem e toque em Construir. Cada dominó cobre duas casas. Alterne entre 2D e 3D para observar a composição.",
-            "note": "Na ordem 8 são 8 × 9 = 72 dominós.",
-            "alt": "Controle de ordem, visualização e círculo teórico.",
+            "heading": "Explore o diamante",
+            "text": "Use as setas da tela inicial para escolher a ordem. Selecione Explorar diamante para abrir o mosaico.",
+            "note": "A ordem define o tamanho da malha. Cada dominó ocupa duas casas.",
+            "alt": "Tela inicial com o diamante asteca de ordem 12 em perspectiva.",
             "image": "ar-setup.webp"
           },
           {
-            "heading": "Siga as setas",
-            "text": "Em Passo a passo, retire os pares que se chocariam e mova os outros uma casa. Os espaços vazios medem 2 × 2.",
-            "note": "Em cada espaço cabe um par horizontal ou vertical, com a mesma chance.",
-            "alt": "Peças coloridas e lacunas após o deslocamento.",
-            "image": "ar-steps.webp"
-          },
-          {
-            "heading": "Regiões do diamante",
-            "text": "Observe os cantos de cor uniforme e o centro misturado. Ative o círculo teórico para comparar as duas regiões.",
-            "note": "Na vista 2D, o azul sobe, o amarelo desce, o verde vai à esquerda e o vermelho à direita.",
-            "alt": "Diamante sorteado com um círculo sobre o mosaico.",
+            "heading": "Acompanhe o crescimento",
+            "text": "Use Reproduzir ou arraste a barra inferior para percorrer as ordens. Cada cor indica uma direção.",
+            "note": "Toque em uma peça para consultar sua direção. Amplie com dois dedos ou com a roda do mouse.",
+            "alt": "Diamante de ordem 12 com os dominós coloridos e as setas de direção.",
             "image": "ar-play.webp"
           },
           {
-            "heading": "Compare as ordens",
-            "text": "A comparação mostra as ordens 8, 32 e 96. Gere novas amostras para atualizar os três diamantes.",
-            "note": "Para ordens grandes, o raio se aproxima de n/√2, em unidades de uma casa.",
-            "alt": "Diamantes de ordens 8, 32 e 96.",
+            "heading": "Construa por etapas",
+            "text": "Os pares em colisão saem e as peças avançam uma casa. Selecione uma lacuna de 2 × 2 e insira um par.",
+            "note": "Preencher ao acaso sorteia a orientação dos pares restantes.",
+            "alt": "Lacunas na passagem da ordem 3 para a ordem 4, com uma delas selecionada.",
+            "image": "ar-steps.webp"
+          },
+          {
+            "heading": "Gire o mosaico",
+            "text": "Escolha 3D e arraste o diamante. Ajuste a inclinação ou ative a rotação automática.",
+            "note": "Enquadrar restaura a vista inicial. A posição das peças no mosaico é preservada.",
+            "alt": "Diamante asteca em 3D, com controles de rotação e inclinação.",
+            "image": "ar-depth.webp"
+          },
+          {
+            "heading": "Leia o mapa de direções",
+            "text": "O mapa mede a mistura de direções em janelas de 5 × 5 casas. Os cantos uniformes aparecem em azul.",
+            "note": "O círculo branco indica o limite teórico. Toque em uma casa para ver a medida local.",
+            "alt": "Mapa de direções na ordem 96, com o círculo teórico sobreposto.",
+            "image": "ar-map.webp"
+          },
+          {
+            "heading": "Consulte os dados",
+            "text": "Dados mostra a quantidade e a proporção de peças em cada direção. Na ordem n, há n × (n + 1) dominós.",
+            "note": "O raio teórico é n dividido por √2. A unidade é o lado de uma casa.",
+            "alt": "Painel de dados com as quatro direções e o raio do círculo de referência.",
+            "image": "ar-data.webp"
+          },
+          {
+            "heading": "Compare três ordens",
+            "text": "Ajuste as ordens separadamente. Os três diamantes usam a mesma semente. Toque em um para abri-lo.",
+            "note": "Salvar guarda a construção no navegador. Copiar link permite compartilhá-la.",
+            "alt": "Comparação das ordens 8, 32 e 96 com controles independentes.",
             "image": "ar-compare.webp"
           }
         ]

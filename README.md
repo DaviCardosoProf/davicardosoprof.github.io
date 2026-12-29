@@ -14,7 +14,7 @@ O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória do
 | --- | --- | --- |
 | [Triângulo Proibido](https://davicardosoprof.github.io/triangulo-proibido/) | Com seis pontos, dá para terminar sem triângulos? | [Guia visual](https://davicardosoprof.github.io/triangulo-proibido/#como-usar) |
 | [Círculos de Fourier](https://davicardosoprof.github.io/circulos-de-fourier/) | Composição de curvas e análise do espectro de Fourier. | [Guia visual](https://davicardosoprof.github.io/circulos-de-fourier/#como-usar) |
-| [Círculo Ártico](https://davicardosoprof.github.io/circulo-artico/) | Regiões do diamante asteca em três ordens. | [Guia visual](https://davicardosoprof.github.io/circulo-artico/#como-usar) |
+| [Círculo Ártico](https://davicardosoprof.github.io/circulo-artico/) | Embaralhamento de dominós, mapa de direções e comparação de ordens. | [Guia visual](https://davicardosoprof.github.io/circulo-artico/#como-usar) |
 | [Jogo do Caos](https://davicardosoprof.github.io/jogo-do-caos/) | Formação de fractais por sorteios sucessivos. | [Guia visual](https://davicardosoprof.github.io/jogo-do-caos/#como-usar) |
 | [Problema das Luzes](https://davicardosoprof.github.io/problema-das-luzes/) | Acender mais luzes pode ajudar? | [Guia visual](https://davicardosoprof.github.io/problema-das-luzes/#como-usar) |
 | [Desafio dos Quatro Cavalos](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/) | Por que a troca exige 16 saltos? | [Guia visual](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/#como-usar) |
