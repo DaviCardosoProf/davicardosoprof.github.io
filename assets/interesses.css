@@ -2,106 +2,391 @@
 .interests {
   --wide: 1160px;
 }
+.interests main {
+  background: linear-gradient(180deg, #fff 10%, #f4f7ff 55%, #fff);
+}
 .interests-intro {
-  padding-block: clamp(28px, 3.5vw, 50px);
-  background: linear-gradient(110deg, #edf3ff, #f8faff);
-  border-bottom: 1px solid var(--line);
+  background: linear-gradient(113deg, #f1f5ff, #f7faff 55%, #ecf6ff);
+  border-bottom: 1px solid #dce7fd;
+}
+.interests-intro .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  min-height: clamp(126px, 13vw, 192px);
 }
 .interests h1 {
-  font-size: clamp(32px, min(11vw, 5.2vw + 1rem), 76px);
+  font-size: clamp(39px, 6vw, 84px);
   font-weight: 815;
-  letter-spacing: -0.058em;
+  letter-spacing: -0.065em;
 }
-.interest-group {
-  padding-block: clamp(36px, 3.65vw, 64px);
+.interest-wave {
+  position: absolute;
+  right: 0;
+  width: 54%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  pointer-events: none;
+}
+.interest-wave::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(#314fc614 1px, transparent 1px), linear-gradient(90deg, #314fc614 1px, transparent 1px);
+  background-size: clamp(17px, 1.5vw, 25px) clamp(17px, 1.5vw, 25px);
+  background-position: center;
+  mask-image: radial-gradient(ellipse, #000 20%, transparent 74%);
+  z-index: -1;
+}
+.interest-wave svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+.interests main > .wrap {
+  padding-block: clamp(36px, 3.35vw, 60px) clamp(56px, 6vw, 90px);
 }
 .interest-group + .interest-group {
-  border-top: 1px solid var(--line);
+  margin-top: clamp(46px, 4.3vw, 72px);
 }
 .interest-group h2 {
-  font-size: clamp(27px, 2.7vw, 40px);
-  font-weight: 740;
-  letter-spacing: -0.042em;
-  line-height: 1.14;
+  font-size: clamp(30px, 3vw, 44px);
+  font-weight: 745;
+  letter-spacing: -0.045em;
+  line-height: 1.1;
+  text-wrap: balance;
 }
 .interest-list {
   display: grid;
+  gap: clamp(16px, 1.75vw, 26px);
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin-top: clamp(22px, 2.1vw, 36px);
-  gap: clamp(26px, 2.35vw, 40px) 6%;
+  margin-top: clamp(20px, 1.85vw, 30px);
 }
 .interest-list article {
+  --tint: #e2ecff;
+  --shade: #1544c5;
+  --pad: clamp(23px, 2.16vw, 34px);
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-content: start;
+  position: relative;
+  grid-template-columns: minmax(0, 1fr) clamp(94px, 9vw, 140px);
+  align-content: center;
   align-items: center;
-  gap: 6px 16px;
+  gap: 9px 16px;
+  padding: var(--pad);
+  border: 1px solid #d9e2f2;
+  border-color: color-mix(in srgb, var(--shade) 12%, #f3f6fc);
+  border-radius: clamp(20px, 1.9vw, 28px);
+  background: linear-gradient(115deg, #fff 26%, var(--tint) 118%);
+  box-shadow:
+    0 12px 24px -16px #14346c22,
+    0 3px 7px #14346c04;
   scroll-margin-top: 1.5rem;
 }
-.interest-list svg {
-  width: 44px;
-  height: 44px;
-  padding: 10px;
-  background: #edf3ff;
-  color: var(--accent);
-  border-radius: 13px;
-  grid-row: 1 / 3;
-  align-self: start;
+#pesquisa {
+  --tint: #d5f9f2;
+  --shade: #05776d;
+}
+#olimpiadas {
+  --tint: #ffebc6;
+  --shade: #ae5505;
+}
+#programacao {
+  --tint: #ebe4ff;
+  --shade: #593db8;
+}
+#robotica {
+  --tint: #d0f5ff;
+  --shade: #04648c;
+}
+#cubo-magico {
+  --tint: #ffead2;
+  --shade: #bf570b;
+}
+#japones {
+  --tint: #ffe1e8;
+  --shade: #b12245;
+}
+#cultura-geek {
+  --tint: #eee2ff;
+  --shade: #7440bd;
+}
+#musica {
+  --tint: #d0f7f2;
+  --shade: #067265;
+}
+#esportes {
+  --tint: #ffe4d2;
+  --shade: #bd450e;
+}
+.interest-icon {
+  grid-area: 1/2;
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  align-self: center;
+  isolation: isolate;
+}
+.interest-icon::before {
+  content: "";
+  position: absolute;
+  width: 72%;
+  height: 9%;
+  bottom: -2%;
+  border-radius: 50%;
+  background: var(--shade);
+  opacity: 0.22;
+  filter: blur(5px);
+  z-index: -1;
+}
+.interest-icon svg {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  filter: drop-shadow(0 5px 4px #10183c18);
 }
 .interest-list h3 {
-  font-size: clamp(21px, 1.7vw, 24px);
-  font-weight: 670;
-  line-height: 1.2;
-  letter-spacing: -0.022em;
+  font-size: clamp(22px, 1.95vw, 30px);
+  font-weight: 710;
+  letter-spacing: -0.032em;
+  line-height: 1.12;
+  text-wrap: balance;
 }
 .interest-list p {
-  grid-column: 2;
-  color: var(--sub);
-  font-size: clamp(17px, 1.35vw, 20px);
-  line-height: 1.48;
+  margin-top: 9px;
+  font-size: clamp(17px, 1.34vw, 20px);
+  line-height: 1.45;
+  letter-spacing: -0.008em;
   text-wrap: pretty;
+  color: #33435f;
+}
+.interest-group:first-child .interest-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.interest-group:first-child article {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  background: linear-gradient(200deg, var(--tint), #fff 70%);
+}
+.interest-group:first-child .interest-icon {
+  grid-area: 1/1;
+  width: clamp(85px, 7.65vw, 114px);
+  margin: -7px 0 11px -5px;
 }
 @media (min-width: 1060px) {
   .interest-group:first-child .interest-list {
-    grid-template-columns: 1fr 1.06fr 1.1fr;
-    column-gap: 3%;
+    grid-template-columns: 0.965fr 1fr 1.035fr;
+  }
+  #olimpiadas h3 {
+    font-size: clamp(21px, 1.66vw, 24px);
+    letter-spacing: -0.036em;
   }
 }
-@media (min-width: 761px) and (max-width: 1059px) {
-  .interest-group:first-child article:last-child {
-    grid-column: 1 / -1;
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .interest-icon svg,
+  .interest-icon::before {
+    transition: transform 0.38s cubic-bezier(0.2, 0.7, 0.3, 1);
   }
+  article:hover .interest-icon svg {
+    transform: translateY(-5px) rotate(-5deg) scale(1.055);
+  }
+  article:hover .interest-icon::before {
+    transform: scaleX(0.82);
+  }
+}
+@media (max-width: 1059px) {
   .interest-list article {
+    --pad: 22px;
+    grid-template-columns: minmax(0, 1fr) 86px;
     column-gap: 12px;
+  }
+  .interest-list p {
+    font-size: 16.5px;
+  }
+  .interest-group:first-child .interest-icon {
+    width: 78px;
+  }
+}
+@media (max-width: 900px) {
+  .interest-list article {
+    --pad: 19px;
+    grid-template-columns: minmax(0, 1fr) 74px;
+  }
+  .interest-list {
+    gap: 14px;
+  }
+  .interest-list h3 {
+    font-size: 21px;
   }
 }
 @media (max-width: 760px) {
+  .interests-intro .wrap {
+    min-height: clamp(106px, 20vw, 125px);
+  }
+  .interests h1 {
+    font-size: clamp(36px, 8vw, 60px);
+  }
+  .interest-wave {
+    width: 46%;
+  }
+  .interests main > .wrap {
+    padding-block: 32px 50px;
+  }
+  .interest-group + .interest-group {
+    margin-top: 36px;
+  }
+  .interest-group h2 {
+    font-size: clamp(26px, 5.6vw, 32px);
+  }
+  .interest-group:first-child .interest-list,
   .interest-list {
     grid-template-columns: minmax(0, 1fr);
-    row-gap: 24px;
+    margin-top: 18px;
   }
-  .interest-group {
-    padding-block: 30px;
-  }
+  .interest-group:first-child article,
   .interest-list article {
-    column-gap: 12px;
+    --pad: clamp(19px, 4.8vw, 27px);
+    grid-template-columns: minmax(0, 1fr) clamp(78px, 19vw, 108px);
+    gap: 7px 14px;
+    background: linear-gradient(112deg, white 21%, var(--tint) 120%);
   }
-  .interest-list svg {
-    width: 38px;
-    height: 38px;
-    padding: 8px;
-    border-radius: 11px;
+  .interest-group:first-child .interest-icon,
+  .interest-icon {
+    grid-area: 1/2;
+    width: 100%;
+    margin: 0;
+  }
+  .interest-list h3 {
+    font-size: clamp(22px, 4.7vw, 25px);
+  }
+  .interest-list p {
+    font-size: 17px;
   }
 }
 @media (max-width: 480px) {
-  .interest-list svg {
-    grid-row: 1;
+  .interest-wave {
+    width: 43%;
+  }
+  .interests h1 {
+    font-size: 9.4vw;
+  }
+  .interests-intro .wrap {
+    min-height: clamp(83px, 23vw, 103px);
+  }
+  .interest-group:first-child article,
+  .interest-list article {
+    grid-template-columns: minmax(0, 1fr) 64px;
+    gap: 9px 10px;
+  }
+  .interest-group:first-child .interest-icon,
+  .interest-icon {
+    grid-area: 1/2;
+    margin: -4px 0 0;
+  }
+  .interest-copy {
+    display: contents;
   }
   .interest-list p {
-    grid-column: 1 / -1;
+    grid-column: 1/-1;
+    font-size: 16.5px;
+    margin-top: 0;
+  }
+}
+@media (max-width: 339px) {
+  .interests h1 {
+    font-size: 30px;
+  }
+  .interest-wave {
+    width: 35%;
+  }
+  .interest-group:first-child article,
+  .interest-list article {
+    --pad: 16px;
+    grid-template-columns: minmax(0, 1fr) 48px;
+  }
+  .interest-list h3 {
+    font-size: 19px;
+  }
+}
+@media (max-width: 300px) {
+  .interest-wave {
+    display: none;
+  }
+  .interest-group:first-child .interest-icon,
+  .interest-icon {
+    grid-area: 1/1;
+    width: 56px;
+  }
+  .interest-list h3 {
+    grid-column: 1/-1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .interest-wave g[mask] {
+    stroke-dasharray: 980;
+    animation: trace-wave 1.25s cubic-bezier(0.25, 0.55, 0.22, 1) both;
+  }
+  .interest-wave circle {
+    animation: wave-point 0.42s 0.6s ease-out backwards;
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  .interest-wave circle:nth-child(2) {
+    animation-delay: 0.78s;
+  }
+  .interest-wave circle:last-child {
+    animation-delay: 0.4s;
+  }
+  @keyframes trace-wave {
+    from {
+      stroke-dashoffset: 980;
+    }
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes wave-point {
+    from {
+      opacity: 0;
+      transform: scale(0.4);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
   }
 }
 @media print {
+  .interests .interests-intro .wrap {
+    min-height: auto;
+  }
+  .interests .interest-wave,
+  .interests .interest-icon {
+    display: none;
+  }
+  .interests main > .wrap {
+    padding: 0;
+  }
+  .interests .interest-group + .interest-group {
+    margin-top: 0;
+  }
+  .interests .interest-group .interest-list {
+    grid-template-columns: 1fr 1fr;
+  }
+  .interests .interest-list article {
+    background: white;
+    box-shadow: none;
+    border: none;
+    padding: 0;
+  }
+  .interests #olimpiadas h3 {
+    font-size: 12pt;
+  }
   .interests-intro,
   .interest-group {
     padding-block: 12pt;
@@ -121,9 +406,6 @@
   .interest-list article {
     break-inside: avoid;
     display: block;
-  }
-  .interest-list svg {
-    display: none;
   }
   .interest-list h3 {
     font-size: 12pt;
