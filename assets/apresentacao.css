@@ -16,15 +16,6 @@
   grid-template-rows: clamp(46px, 10dvh, 90px) minmax(0, 1fr);
   background: radial-gradient(ellipse 65% 80% at 76% 52%, var(--flare), transparent), var(--paper);
 }
-.project .cocoa {
-  --paper: #ffce49;
-  --flare: #fff7c1;
-  --ink: #481607;
-  --accent: #006b62;
-  --heading: #800153;
-  --on: white;
-  --scale: 0.94;
-}
 .project .arctic {
   --paper: #f5f8ff;
   --ink: #051037;
@@ -97,13 +88,6 @@
   --accent: #ffda45;
   --on: #0b1939;
   --flare: #164fbc;
-}
-.project .river {
-  --paper: #e9ffe8;
-  --ink: #013a21;
-  --accent: #006e38;
-  --on: white;
-  --flare: #fffdec;
 }
 .project .neon {
   --paper: #030719;
@@ -301,26 +285,6 @@
 }
 .stop h1 em {
   font-style: inherit;
-}
-.cocoa h1,
-.river h1 {
-  font-family: Outfit, Arial, sans-serif;
-  font-weight: 885;
-  letter-spacing: -0.044em;
-}
-.cocoa h1 {
-  paint-order: stroke fill;
-  -webkit-text-stroke: 0.085em #fff6d9;
-  filter: drop-shadow(0 0.046em 0.025em #a4571c6b);
-  line-height: 1.06;
-}
-.cocoa .actions a,
-.river .actions a {
-  border-radius: 4em;
-}
-.cocoa .secondary {
-  background: #fff6d9;
-  border-color: var(--ink);
 }
 :is(.chess, .knights) h1 {
   font-family: Georgia, serif;

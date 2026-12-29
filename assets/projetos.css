@@ -26,8 +26,7 @@
     --tone: #bd3b06;
   }
   .tiles .life-tile,
-  .tiles .chess-tile,
-  .tiles .river-tile {
+  .tiles .chess-tile {
     --tone: #006a4e;
   }
   .tiles .show-tile,
@@ -39,7 +38,6 @@
   .tiles .orbits-tile {
     --tone: #145399;
   }
-  .tiles .cocoa-tile,
   .tiles .knights-tile {
     --tone: #8a3e0c;
   }
@@ -599,9 +597,6 @@
     object-fit: cover;
     object-position: 50% 48%;
     transition: scale 0.45s ease-out;
-  }
-  .catalog .tiles .pond-tile .visual img {
-    object-position: 50% 36%;
   }
 
   .catalog [data-info="conselho"],

@@ -2,24 +2,22 @@
 
 [Portfólio](https://davicardosoprof.github.io/) · [Currículo](https://davicardosoprof.github.io/sobre/#curriculo) · [Projetos](https://davicardosoprof.github.io/projetos/) · [Interesses](https://davicardosoprof.github.io/interesses/)
 
-Crio jogos e simulações para explorar problemas de matemática em sala de aula. O GitHub Pages reúne as apresentações e os guias visuais. Cada botão de acesso abre o aplicativo completo na Vercel em uma nova aba.
+Desenvolvo [jogos](https://davicardosoprof.github.io/projetos/?tema=jogos), [simulações](https://davicardosoprof.github.io/projetos/?tema=simulacoes) e [aplicações](https://davicardosoprof.github.io/projetos/?tema=aplicacoes) para o ensino de matemática e a gestão escolar. O catálogo reúne os guias das atividades e as apresentações dos sistemas.
 
 ## Identidade e currículo
 
 O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória docente, as pesquisas, a formação, os projetos, as olimpíadas e as distinções individuais. A versão [em PDF](curriculo.pdf) tem três páginas A4. O [acervo](https://davicardosoprof.github.io/sobre/#acervo) permite consultar cursos, palestras, projetos, eventos e olimpíadas por tema, categoria e ano. A identidade inclui o [monograma DC](assets/monograma-dc.svg) e um [avatar ilustrado](assets/img/davi-cardoso.webp).
 
-## Oito investigações para a turma
+## Seis investigações para a turma
 
 | Projeto | Pergunta para explorar | Guia |
 | --- | --- | --- |
-| [Chocolate Envenenado](https://davicardosoprof.github.io/chocolate-envenenado/) | O que uma resposta em espelho garante? | [Guia visual](https://davicardosoprof.github.io/chocolate-envenenado/#como-jogar) |
 | [Triângulo Proibido](https://davicardosoprof.github.io/triangulo-proibido/) | Com seis pontos, dá para terminar sem triângulos? | [Guia visual](https://davicardosoprof.github.io/triangulo-proibido/#como-jogar) |
 | [Círculos de Fourier](https://davicardosoprof.github.io/circulos-de-fourier/) | Velocidade e detalhe têm o mesmo efeito? | [Guia visual](https://davicardosoprof.github.io/circulos-de-fourier/#como-jogar) |
 | [Círculo Ártico](https://davicardosoprof.github.io/circulo-artico/) | Se cada sorteio muda, por que o círculo reaparece? | [Guia visual](https://davicardosoprof.github.io/circulo-artico/#como-jogar) |
 | [Jogo do Caos](https://davicardosoprof.github.io/jogo-do-caos/) | O acaso pode desenhar a mesma figura? | [Guia visual](https://davicardosoprof.github.io/jogo-do-caos/#como-jogar) |
 | [Problema das Luzes](https://davicardosoprof.github.io/problema-das-luzes/) | Acender mais luzes pode ajudar? | [Guia visual](https://davicardosoprof.github.io/problema-das-luzes/#como-jogar) |
 | [Desafio dos Quatro Cavalos](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/) | Por que a troca exige 16 saltos? | [Guia visual](https://davicardosoprof.github.io/desafio-dos-quatro-cavalos/#como-jogar) |
-| [Travessia do Rio](https://davicardosoprof.github.io/travessia-do-rio/) | Por que a cabra precisa voltar? | [Guia visual](https://davicardosoprof.github.io/travessia-do-rio/#como-jogar) |
 
 ## Duas experiências para abrir a aula
 

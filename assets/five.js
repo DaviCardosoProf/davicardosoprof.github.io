@@ -214,29 +214,7 @@
       c.stroke();
     }
     const mode = document.body.className;
-    if (mode === "cocoa") {
-      const w = 106;
-      for (let j = 0; j < 5; j++) {
-        text("ABCDE"[j], 195 + w * j, 36, "#592413");
-        if (j < 4) text(String(4 - j), 100, 145 + w * j, "#592413");
-        for (let k = 0; k < 4; k++) {
-          const x = 144 + j * w,
-            y = 92 + k * w,
-            poison = j === 0 && k === 3;
-          const eaten = (turn > 0 && j > 0 && k < 3) || (turn > 1 && j === 4 && k === 3);
-          rect(x, y, 101, 101, eaten ? "#f4dfad" : poison ? "#781450" : "#65260e");
-          if (eaten) continue;
-          rect(x + 7, y + 6, 87, 80, poison ? "#ae156f" : "#9b421d");
-          line(x + 15, y + 12, x + 82, y + 12, poison ? "#ffc0d8" : "#ffbf7b");
-          if (poison) text("×", x + 50, y + 49, "#c6ff8e", 80);
-        }
-      }
-      caption.textContent = [
-        "A1 é o veneno. Quantos pedaços uma mordida em B2 retira?",
-        "B2 retira 12 pedaços. Como igualar os dois braços?",
-        "E1 deixa três pedaços em cada braço, além de A1.",
-      ][turn];
-    } else if (mode === "neon") {
+    if (mode === "neon") {
       const pts = Array.from({ length: 6 }, (_, i) => [
         405 + 218 * Math.sin((i * Math.PI) / 3),
         270 - 218 * Math.cos((i * Math.PI) / 3),
@@ -322,7 +300,7 @@
     }
   }
   step.onclick = () => {
-    let max = { cocoa: 2, neon: 2, orbits: 4, arctic: 5 }[document.body.className];
+    let max = { neon: 2, orbits: 4, arctic: 5 }[document.body.className];
     turn = (turn + 1) % (max + 1);
     render();
     step.disabled = turn === max;

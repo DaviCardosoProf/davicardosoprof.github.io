@@ -29,20 +29,8 @@
   --tint: #331a0e;
   color-scheme: dark;
 }
-.river {
-  --paper: #fffdf3;
-  --ink: #013a21;
-  --sub: #134e32;
-  --accent: #006e38;
-  --on: #fff;
-  --line: #afcbb6;
-  --tint: #e0f5eb;
-}
 .lab-intro {
   background: var(--paper);
-}
-.river .lab-intro {
-  background: linear-gradient(160deg, #ccf2ff, #fcffe9);
 }
 .knights .lab-intro {
   background: radial-gradient(ellipse at 63% 22%, #663519, transparent 70%), #1e0d06;

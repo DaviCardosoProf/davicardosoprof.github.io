@@ -96,44 +96,11 @@
             ? "Salto " + turn + " · " + names[path[turn - 1]] + " → " + names[path[turn]]
             : "Comece em a1 e salte para c2.";
       step.disabled = turn === 8;
-    } else {
-      const passenger = [-1, 0, 2, 1][turn],
-        people = ["Lobo", "Cabra", "Repolho"];
-      rect(0, 0, 810, 540, "#97e2e7", 0);
-      for (let i = 0; i < 8; i++)
-        line(300 + 60 * (i % 2), 45 + 65 * i, 432 + 60 * (i % 2), 45 + 65 * i, "#dbffff");
-      for (let i = 0; i < 2; i++) rect(i ? 555 : -60, -50, 315, 655, "#acd972", 95);
-      people.forEach((a, i) => {
-        const x = passenger === i ? 679 : 131,
-          y = 145 + i * 116;
-        rect(x - 107, y - 40, 214, 80, "#fff4d8", 29);
-        text(a, x, y, "#16422f", 37);
-      });
-      const x = turn ? 552 : 258;
-      rect(x - 125, 452, 250, 65, "#954721", 35);
-      text("Barqueira", x, 483, "white", 33);
-      text(
-        ["Teste", "Perigo", "Perigo", "Seguro"][turn],
-        405,
-        40,
-        turn === 1 || turn === 2 ? "#86250c" : "#03492e",
-        39,
-      );
-      caption.textContent = [
-        "Quem pode fazer a primeira viagem?",
-        "Foi o lobo. A cabra ficou com o repolho.",
-        "Foi o repolho. O lobo ficou com a cabra.",
-        "Foi a cabra. Lobo e repolho estão seguros.",
-      ][turn];
     }
   }
   step.onclick = () => {
     turn++;
-    if (
-      (document.body.classList.contains("lights") && turn > 2) ||
-      (document.body.classList.contains("river") && turn > 3)
-    )
-      turn = 1;
+    if (document.body.classList.contains("lights") && turn > 2) turn = 1;
     render();
   };
   reset.onclick = () => {

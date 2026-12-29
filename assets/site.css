@@ -1317,20 +1317,10 @@ footer {
 .card.knights-tile .knights-art{inset:0;width:100%;height:100%;background:url(img/cavalos.webp) center 55%/cover no-repeat}
 .card.knights-tile .kind{color:#944518}
 .card .knights-art:before{display:none}
-.card.river-tile .visual{background:#bcebed}
-.card.river-tile .river-art{inset:0;width:100%;height:100%;background:url(img/barqueira.webp) center 43%/cover no-repeat}
-.card.river-tile .kind{color:#137432}
-.card .river-art:before{display:none}
-@media print{#travessia-do-rio .sketch svg{width:116mm;height:46mm}}
 @media screen {
-:is(#jogo-do-caos,#problema-das-luzes,#desafio-dos-quatro-cavalos,#travessia-do-rio) .sketch{display:flex;justify-content:center;margin:20px 0;gap:12px}
+:is(#jogo-do-caos,#problema-das-luzes,#desafio-dos-quatro-cavalos) .sketch{display:flex;justify-content:center;margin:20px 0;gap:12px}
 .sketch svg{width:min(46%,190px)}
-#travessia-do-rio .sketch svg{width:min(100%,475px)}
 }
-.card.cocoa-tile .visual{background:#ffbd22}
-.card.cocoa-tile .cocoa-art{inset:0;width:100%;height:100%;background:url(img/chocolate.webp) center 60%/cover no-repeat}
-.card.cocoa-tile .kind{color:#84300c}
-.card .cocoa-art:before{display:none}
 .card.neon-tile .visual{background:#020615}
 .card.neon-tile .neon-art{inset:0;width:100%;height:100%;background:url(img/triangulos.webp) center 50%/contain no-repeat}
 .card.neon-tile .kind{color:#093dca}

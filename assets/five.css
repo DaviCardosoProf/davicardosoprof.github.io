@@ -1,13 +1,4 @@
 @import "./lab.css";
-.cocoa {
-  --paper: #fff6d9;
-  --ink: #481607;
-  --sub: #61270b;
-  --accent: #006b62;
-  --on: #fff;
-  --line: #ce945a;
-  --tint: #ffe5a0;
-}
 .neon {
   --paper: #030719;
   --ink: #fff;
@@ -40,9 +31,6 @@
 .lab-intro {
   background: var(--paper);
 }
-.cocoa .lab-intro {
-  background: linear-gradient(124deg, #fff2b9, #ffc02a);
-}
 .neon .lab-intro {
   background: radial-gradient(ellipse at 70% 60%, #121434, #01040e 70%);
 }
@@ -59,13 +47,6 @@
 .neon .lab-pitch em {
   color: #ff374a;
   font-size: 1.1em;
-}
-.cocoa .lab-pitch em {
-  color: #73034e;
-  font-size: 0.92em;
-}
-.cocoa .lab-pitch h1 {
-  font-weight: 900;
 }
 .lab-art {
   width: 56%;
