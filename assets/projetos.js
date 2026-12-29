@@ -1,5 +1,6 @@
 "use strict";
 (() => {
+  const reset = document.querySelector(".catalog-status .reset");
   const grid = document.querySelector("#grade");
   const input = document.querySelector('.catalog-list input[type="search"]');
   const filters = [...document.querySelectorAll("[data-filter]")];
@@ -19,8 +20,15 @@
       .trim();
   const projects = [...grid.querySelectorAll(".card")].map((card) => ({
     card,
-    topics: card.dataset.key.split(" "),
-    text: normalize(card.textContent + " " + card.dataset.key),
+    type: card.dataset.type,
+    text: normalize(
+      [
+        card.querySelector(".kind").textContent,
+        card.querySelector(".tile-title").textContent,
+        card.querySelector("p").textContent,
+        card.dataset.key,
+      ].join(" "),
+    ),
   }));
   let page = 1,
     active = "",
@@ -37,16 +45,23 @@
   }
   function show(direction = 0) {
     const words = normalize(input.value).split(/\s+/);
-    const filtered = projects.filter(
-      ({ topics, text }) => (!active || topics.includes(active)) && words.every((w) => text.includes(w)),
-    );
+    const matching = projects.filter(({ text }) => words.every((w) => text.includes(w)));
+    const filtered = matching.filter(({ type }) => !active || type === active);
     pages = Math.max(1, Math.ceil(filtered.length / perPage));
     page = Math.min(pages, Math.max(1, page));
     const start = (page - 1) * perPage;
     const batch = filtered.slice(start, start + perPage);
-    filters.forEach((button) =>
-      button.setAttribute("aria-pressed", String(button.dataset.filter === active)),
-    );
+    for (const button of filters) {
+      const type = button.dataset.filter;
+      button.setAttribute("aria-pressed", String(type === active));
+      const count = matching.filter((p) => p.type === type).length;
+      button.querySelector("b").textContent = count;
+      button.setAttribute(
+        "aria-label",
+        button.querySelector("span").textContent + ", " + count + (count === 1 ? " projeto" : " projetos"),
+      );
+    }
+    reset.hidden = !(active || input.value) || !batch.length;
     for (const project of projects) {
       const i = batch.indexOf(project);
       const card = project.card;
@@ -85,7 +100,10 @@
     const count = filtered.length;
     status.textContent =
       pages > 1
-        ? start + 1 + "–" + (start + batch.length) + " de " + count + " projetos"
+        ? (batch.length === 1 ? String(start + 1) : start + 1 + "–" + (start + batch.length)) +
+          " de " +
+          count +
+          " projetos"
         : count === 1
           ? "1 projeto"
           : count + " projetos";
@@ -101,20 +119,24 @@
       else url.searchParams.delete(key);
     }
     url.hash = "";
-    history[push ? "pushState" : "replaceState"](null, "", url);
+    if (url.href !== location.href) history[push ? "pushState" : "replaceState"](null, "", url);
   }
   function restore() {
     const q = new URLSearchParams(location.search);
     active = filters.find((b) => b.dataset.filter === q.get("tema"))?.dataset.filter || "";
-    input.value = q.get("busca") || "";
+    const legacy = { algebra: "álgebra", logica: "lógica" };
+    const topic = q.get("tema");
+    input.value = [Object.hasOwn(legacy, topic) ? legacy[topic] : "", q.get("busca")]
+      .filter(Boolean)
+      .join(" ");
     page = Math.trunc(Number(q.get("pagina"))) || 1;
     show();
   }
-  function change(topic) {
+  function change(topic, push = false) {
     active = topic;
     page = 1;
     show();
-    persist(false);
+    persist(push);
   }
   function turn(target) {
     if (target < 1 || target > pages || target === page) return;
@@ -125,9 +147,6 @@
     persist(true);
     if (clicked?.matches("[data-step]:disabled")) {
       numbers.children[page - 1].focus({ preventScroll: true });
-    }
-    if (grid.getBoundingClientRect().top < -4) {
-      grid.scrollIntoView({ block: "start", behavior: motion.matches ? "instant" : "smooth" });
     }
   }
 
@@ -168,13 +187,41 @@
     turn(target);
     numbers.children[page - 1].focus({ preventScroll: true });
   });
-  filters.forEach((b) => b.addEventListener("click", () => change(b.dataset.filter)));
+  filters.forEach((b) =>
+    b.addEventListener("click", () => change(active === b.dataset.filter ? "" : b.dataset.filter, true)),
+  );
   input.addEventListener("input", () => change(active));
-  empty.querySelector("button").addEventListener("click", () => {
+  function clear() {
     input.value = "";
-    change("");
-    input.focus();
-  });
+    change("", true);
+    input.focus({ preventScroll: true });
+  }
+  reset.addEventListener("click", clear);
+  empty.querySelector("button").addEventListener("click", clear);
+  document.querySelector(".catalog-list .filters").hidden = false;
+  // Sem suporte ao diálogo, o link leva ao registro público no currículo.
+  for (const card of grid.querySelectorAll("[data-info]")) {
+    const info = document.getElementById(card.dataset.info);
+    if (!info?.showModal) continue;
+    card.setAttribute("aria-haspopup", "dialog");
+    card.setAttribute("aria-controls", info.id);
+    card.addEventListener("click", (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      info.showModal();
+    });
+    info.addEventListener("click", (event) => {
+      if (event.target !== info) return;
+      const box = info.getBoundingClientRect();
+      if (
+        event.clientX < box.left ||
+        event.clientX > box.right ||
+        event.clientY < box.top ||
+        event.clientY > box.bottom
+      )
+        info.close();
+    });
+  }
   window.addEventListener("popstate", restore);
   window.addEventListener("pageshow", (event) => {
     if (event.persisted) restore();

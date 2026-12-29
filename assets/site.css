@@ -27,7 +27,6 @@
   --tint: #f0f5ff;
   --radius: 12px;
   --wide: 1200px;
-  scroll-behavior: smooth;
   scroll-padding-top: 1rem;
 }
 * {
