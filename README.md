@@ -13,7 +13,7 @@ O [currículo](https://davicardosoprof.github.io/sobre/) reúne a trajetória do
 | Projeto | Tema | Guia |
 | --- | --- | --- |
 | [Triângulo Proibido](https://davicardosoprof.github.io/triangulo-proibido/) | Com seis pontos, dá para terminar sem triângulos? | [Guia visual](https://davicardosoprof.github.io/triangulo-proibido/#como-usar) |
-| [Círculos de Fourier](https://davicardosoprof.github.io/circulos-de-fourier/) | Reconstrução de contornos por vetores em rotação. | [Guia visual](https://davicardosoprof.github.io/circulos-de-fourier/#como-usar) |
+| [Círculos de Fourier](https://davicardosoprof.github.io/circulos-de-fourier/) | Composição de curvas e análise do espectro de Fourier. | [Guia visual](https://davicardosoprof.github.io/circulos-de-fourier/#como-usar) |
 | [Círculo Ártico](https://davicardosoprof.github.io/circulo-artico/) | Regiões do diamante asteca em três ordens. | [Guia visual](https://davicardosoprof.github.io/circulo-artico/#como-usar) |
 | [Jogo do Caos](https://davicardosoprof.github.io/jogo-do-caos/) | Formação de fractais por sorteios sucessivos. | [Guia visual](https://davicardosoprof.github.io/jogo-do-caos/#como-usar) |
 | [Problema das Luzes](https://davicardosoprof.github.io/problema-das-luzes/) | Acender mais luzes pode ajudar? | [Guia visual](https://davicardosoprof.github.io/problema-das-luzes/#como-usar) |

@@ -6,13 +6,13 @@
     <title>Círculos de Fourier | Davi Cardoso</title>
     <meta
       name="description"
-      content="Vetores em rotação traçam o contorno de uma figura da galeria ou de um desenho à mão livre."
+      content="Crie curvas com vetores em rotação, reconstrua desenhos com até 128 círculos e explore o espectro de Fourier."
     />
     <link rel="canonical" href="https://davicardosoprof.github.io/circulos-de-fourier/" />
     <meta property="og:title" content="Círculos de Fourier | Davi Cardoso" />
     <meta
       property="og:description"
-      content="Vetores em rotação traçam o contorno de uma figura da galeria ou de um desenho à mão livre."
+      content="Crie curvas com vetores em rotação, reconstrua desenhos com até 128 círculos e explore o espectro de Fourier."
     />
     <meta property="og:locale" content="pt_BR" />
     <meta property="og:type" content="website" />
@@ -33,9 +33,9 @@
     <meta name="twitter:card" content="summary_large_image" />
 
     <link rel="stylesheet" href="/assets/apresentacao.css?v=4" />
-    <link rel="stylesheet" href="/assets/guia.css?v=4" />
+    <link rel="stylesheet" href="/assets/guia.css?v=7" />
 
-    <script type="module" src="/assets/apresentacao.js?v=5"></script>
+    <script type="module" src="/assets/apresentacao.js?v=7"></script>
   </head>
   <body class="orbits">
     <header>
@@ -115,7 +115,7 @@
         <div class="illustration" aria-hidden="true">
           <img fetchpriority="high" src="/assets/img/epiciclos.webp" alt="" />
         </div>
-        <p>Escolha uma figura e veja como círculos em movimento desenham seu contorno.</p>
+        <p>Reconstrua desenhos com até 128 círculos ou componha curvas próprias.</p>
         <div class="actions">
           <a
             class="primary"
@@ -134,7 +134,7 @@
               stroke-linejoin="round"
             >
               <path d="M6 4v16l14-8Z" /></svg
-            >Desenhar</a
+            >Explorar</a
           ><a class="secondary" id="como-usar" href="#como-usar" aria-haspopup="dialog"
             ><svg
               viewBox="0 0 24 24"
@@ -162,32 +162,53 @@
         "glow": "#18386b",
         "slides": [
           {
-            "heading": "Escolha um contorno",
-            "text": "Abra a Galeria, escolha o cavalo e toque em Iniciar. Veja onde a ponta amarela começa a desenhar.",
-            "note": "Você também pode importar uma imagem ou criar seu próprio traço.",
-            "alt": "Galeria com cavalo, borboleta, foguete e símbolo de pi.",
+            "heading": "Escolha uma figura",
+            "text": "Use as setas da tela inicial para percorrer os contornos. Selecione Explorar figura para acompanhar o desenho desde o início.",
+            "note": "Em Figuras, você pode ver os 12 contornos e abrir qualquer um deles.",
+            "alt": "Galeria de 12 figuras, com opções para importar ou desenhar.",
             "image": "fo-list.webp"
           },
           {
-            "heading": "Siga a ponta da caneta",
-            "text": "Cada seta gira a partir da ponta da anterior. A última deixa o rastro amarelo. Pause e avance um passo para acompanhar o movimento.",
-            "note": "A velocidade altera o tempo de reprodução. O número de círculos determina o nível de detalhe.",
-            "alt": "Setas encadeadas e contorno do cavalo.",
+            "heading": "Acompanhe o traço",
+            "text": "Cada vetor gira a partir da ponta do anterior. A ponta do último desenha a curva. O pontilhado mostra o contorno original.",
+            "note": "Pause e mova a barra de progresso. Os botões de passo percorrem 1/384 do ciclo por vez.",
+            "alt": "Reconstrução do cavalo com 36 círculos e a barra de progresso em 77,1%.",
             "image": "fo-play.webp"
           },
           {
-            "heading": "Compare os detalhes",
-            "text": "Toque em Comparar e observe os traços feitos com 4, 16 e 64 círculos.",
-            "note": "Sobreponha o original para encontrar as diferenças.",
-            "alt": "O mesmo contorno em três níveis de detalhe.",
+            "heading": "Inspecione um vetor",
+            "text": "Abra Espectro e selecione uma barra. O vetor em destaque aparece em rosa. O painel indica o raio, o sentido, as voltas por ciclo e o ângulo atual.",
+            "note": "Na reconstrução, as barras representam os 24 maiores raios. Use o controle abaixo delas para acessar os demais vetores.",
+            "alt": "Terceiro vetor do cavalo destacado em rosa no desenho e no espectro.",
+            "image": "fo-spectrum.webp"
+          },
+          {
+            "heading": "Compare três curvas",
+            "text": "Em Comparar curvas, ajuste a quantidade de círculos de cada versão. Use Reproduzir para acompanhar as três ao mesmo tempo.",
+            "note": "O erro RMS mede o desvio em relação ao original nas 384 posições do ciclo. Quanto menor o valor, mais próximas as curvas ficam em média.",
+            "alt": "Cavalo reconstruído com 4, 16 e 64 círculos, com o erro de cada versão.",
             "image": "fo-compare.webp"
           },
           {
-            "heading": "Desenhe sua versão",
-            "text": "Em Desenho livre, faça uma linha contínua e una as pontas com Fechar traço. Comece com poucos círculos e vá aumentando.",
-            "note": "O programa decompõe 384 pontos do contorno em rotações e usa os círculos maiores primeiro.",
-            "alt": "Coração desenhado à mão, com os extremos próximos.",
+            "heading": "Desenhe ou importe",
+            "text": "Em Desenhar, trace uma linha com o mouse, o dedo ou as setas do teclado. A aplicação une as extremidades e mostra uma prévia da reconstrução.",
+            "note": "Para usar uma imagem, selecione Importar. Ajuste o limiar de brilho e ative Silhueta clara se o fundo for escuro.",
+            "alt": "Coração desenhado à mão livre e prévia com 36 círculos.",
             "image": "fo-draw.webp"
+          },
+          {
+            "heading": "Componha uma curva",
+            "text": "Em Compor com círculos, escolha um modelo ou combine até oito vetores. Selecione um deles e ajuste o raio relativo, as voltas por ciclo e o ângulo inicial.",
+            "note": "Alterne entre Horário e Anti-horário para inverter apenas a rotação do vetor selecionado.",
+            "alt": "Composição de uma rosácea com três vetores e seus controles de rotação.",
+            "image": "fo-compose.webp"
+          },
+          {
+            "heading": "Guarde o resultado",
+            "text": "Salvar registra a simulação em Minha galeria neste navegador. Copiar link permite abrir o desenho no mesmo ponto em outro dispositivo.",
+            "note": "Em Exportar, escolha PNG para registrar a vista atual ou SVG para obter a curva completa em formato vetorial.",
+            "alt": "Opções de exportação da curva em PNG e SVG.",
+            "image": "fo-save.webp"
           }
         ]
       }
