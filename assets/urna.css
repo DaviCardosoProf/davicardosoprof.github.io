@@ -1,0 +1,25 @@
+.project .urna {
+  --paper: #f8faff;
+  --ink: #121d42;
+  --accent: #504bd5;
+  --on: #fff;
+  --flare: #e2e7ff;
+  --scale: 1.1;
+  background: radial-gradient(ellipse 60% 74% at 88% 88%, #d9f5f5 0%, transparent 73%),
+    radial-gradient(ellipse 54% 70% at 70% 37%, var(--flare), transparent), var(--paper);
+}
+.urna .topic {color:#007c78}
+.urna .scene h1 em {font-style: normal}
+.urna .scene p {max-width: min(96%, 20em);color:#384767;}
+.urna .illustration img {mask-image:none; width:min(103cqw,94cqh)}
+.urna .scene .primary svg {fill:none;}
+.urna .scene .secondary {background:#ffffffab;}
+.urna .scene .secondary:hover {background:white}
+@media(max-aspect-ratio:1/1) {
+  .project .urna {background:radial-gradient(ellipse 85% 40% at center, #dfe5ff,transparent),var(--paper)}
+  .urna .scene p {max-width:min(99%,25em)}
+  .urna .illustration img {width:min(104cqw,103cqh)}
+}
+@media (max-width: 360px) {
+  .urna .scene .actions svg {display:none}
+}

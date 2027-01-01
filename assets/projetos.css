@@ -641,10 +641,26 @@
   .catalog dialog#conselho {
     --app-art: linear-gradient(136deg, #091d60, #2567ea, #4ab8fa);
   }
-  .catalog [data-info="urna"],
-  .catalog dialog#urna {
-    --app-art: linear-gradient(136deg, #055b68, #009f91, #68dec9);
+  .tiles .urna-tile {
+    --tone: #4942c4;
   }
+  :is(.catalog, .profile) .tiles .card.urna-tile .visual {
+    background: linear-gradient(125deg, #e3e4ff, #f6f8ff 48%, #c5efef);
+  }
+  :is(.catalog, .profile) .tiles .card.urna-tile .visual img {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 96%;
+    height: 96%;
+    object-fit: contain;
+  }
+  .profile #sistemas h3 a {
+    text-decoration: underline;
+    text-decoration-color: #b4bffa;
+    text-underline-offset: 0.18em;
+  }
+  .profile #sistemas h3 a:is(:hover, :focus-visible) { color: #4942c4; }
   .catalog [data-info="nexo"],
   .catalog dialog#nexo {
     --app-art: linear-gradient(136deg, #3e1968, #8154dc, #b790ff);

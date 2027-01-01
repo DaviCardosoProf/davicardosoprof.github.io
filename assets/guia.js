@@ -3,7 +3,7 @@ export function openGuide(guide, folder, onClose, action) {
   const { name, title, slides, accent, bg, glow } = guide;
   const panel = document.createElement("dialog");
   panel.className = "dc-guide";
-  if(name.startsWith("Show do Burrão")||name==="Stop Algébrico"||name==="Jogo da Vida"||name==="Explorador de Fractais"||name==="Formiga de Langton"||name==="Círculos de Fourier"||name==="Círculo Ártico"||name==="Jogo do Caos"||name==="Jogo da Velha Topológico") panel.classList.add("dc-pips");
+  if(guide.pips||name.startsWith("Show do Burrão")||name==="Stop Algébrico"||name==="Jogo da Vida"||name==="Explorador de Fractais"||name==="Formiga de Langton"||name==="Círculos de Fourier"||name==="Círculo Ártico"||name==="Jogo do Caos"||name==="Jogo da Velha Topológico") panel.classList.add("dc-pips");
   panel.setAttribute("aria-label", title + " · " + name);
   panel.style.setProperty("--g-accent", accent);
   panel.style.setProperty("--g-bg", bg);

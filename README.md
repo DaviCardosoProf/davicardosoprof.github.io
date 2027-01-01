@@ -47,6 +47,10 @@ Cada guia apresenta uma ação por vez, com capturas reais. Use as setas, desliz
 
 [Comparar superfícies](https://davicardosoprof.github.io/jogo-da-velha-topologico/) · [Guia visual](https://davicardosoprof.github.io/jogo-da-velha-topologico/#como-usar)
 
+## Urna Estudantil
+
+A [apresentação da Urna Estudantil](https://davicardosoprof.github.io/urna-estudantil/) traz um [guia com nove telas](https://davicardosoprof.github.io/urna-estudantil/#como-usar) de uma eleição fictícia. A escola pode [abrir a Urna](https://urna-estudantil-oficial.vercel.app/) ou [testar os equipamentos](https://urna-estudantil-oficial.vercel.app/validacao) antes da votação. O [código-fonte](https://github.com/DaviCardosoProf/urna-estudantil) inclui os testes e as instruções para rodar o sistema localmente.
+
 ## Nagi Desktop
 
 O [Nagi Desktop](https://davicardosoprof.github.io/Nagi-Desktop/) reúne leitura, reprodução de mídias, consulta a dicionários e revisão espaçada para o estudo de japonês. A página inclui capturas do aplicativo, instruções de uso e acesso ao instalador para Windows. O [repositório do Nagi](https://github.com/DaviCardosoProf/Nagi-Desktop) publica a apresentação pela branch `gh-pages`.
